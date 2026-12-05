@@ -142308,7 +142308,7 @@ window.PORTAL_DATA = {
     "approved_staging": 0,
     "total_recruitments": 0,
     "active_watchdogs": 25,
-    "last_crawl": "2026-12-04 12:34 IST (SarkariResult.com Live Sync)"
+    "last_crawl": "2026-12-05 05:43 IST (SarkariResult.com Live Sync)"
   },
   "stagingPending": [],
   "stagingApproved": []
