@@ -517,8 +517,11 @@ def serve_detail_html():
     detail_file = BASE_DIR / "detail.html"
     return FileResponse(detail_file, headers=NO_CACHE_HEADERS)
 
-@app.get("/detail/{item_id}")
-def serve_detail_by_id(item_id: int):
+@app.get("/detail/{item_slug}")
+def serve_detail_by_slug(item_slug: str):
+    prerendered = BASE_DIR / "detail" / f"{item_slug}.html"
+    if prerendered.exists():
+        return FileResponse(prerendered, headers=NO_CACHE_HEADERS)
     detail_file = BASE_DIR / "detail.html"
     return FileResponse(detail_file, headers=NO_CACHE_HEADERS)
 

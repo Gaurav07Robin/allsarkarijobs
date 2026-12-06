@@ -40,7 +40,7 @@ jobs:
         run: |
           git config --global user.name "github-actions[bot]"
           git config --global user.email "github-actions[bot]@users.noreply.github.com"
-          git add portal_data.js sitemap.xml robots.txt jobs/ admit-card/ admit-cards/ answer-keys/ latest-jobs/ results/ syllabus/
+          git add portal_data.js sitemap.xml robots.txt index.html detail/ jobs/ admit-card/ admit-cards/ answer-keys/ latest-jobs/ results/ syllabus/
           if git diff --staged --quiet; then
             echo "No changes to commit. All portal data and sitemaps are already up to date."
           else

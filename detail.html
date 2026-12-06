@@ -14,6 +14,7 @@
 <meta property="og:site_name" content="AllSarkariJobs">
 <meta property="og:title" id="ogTitle" content="All Sarkari Jobs – Notification Details & Official PDF 2026">
 <meta property="og:description" id="ogDesc" content="Check official government exam notification details, eligibility, important dates, application fee, candidate login and download official PDF on All Sarkari Jobs.">
+<meta property="og:url" id="ogUrl" content="https://www.allsarkarijobs.online/detail">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
@@ -561,10 +562,16 @@ async function loadDetail() {
       return (t || '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/(^-|-$)+/g, '').substring(0, 70);
     }
     const itemSlug = item.slug || makeItemSlug(item.title);
-    const itemCanonicalUrl = `https://www.allsarkarijobs.online/detail/${item.id}-${itemSlug}`;
+    const canonicalPath = `/detail/${item.id}-${itemSlug}`;
+    const itemCanonicalUrl = `https://www.allsarkarijobs.online${canonicalPath}`;
 
     const canonicalEl = document.getElementById('canonicalLink');
     if (canonicalEl) canonicalEl.href = itemCanonicalUrl;
+    const ogUrlEl = document.getElementById('ogUrl');
+    if (ogUrlEl) ogUrlEl.content = itemCanonicalUrl;
+    if (window.history && window.history.replaceState && (window.location.search.includes('id=') || window.location.pathname !== canonicalPath)) {
+      try { window.history.replaceState(null, '', canonicalPath); } catch (e) {}
+    }
 
     // Dynamic 3-Tier Keywords
     const pageKeywordsEl = document.getElementById('pageKeywords');
@@ -1195,6 +1202,7 @@ async function loadDetail() {
     // Append additional curated links from sarkariresult.com (e.g. Cutoff PDF, Multi-List Result PDFs, Syllabus PDF, Corrigendum)
     if (Array.isArray(meta.important_links) && meta.important_links.length && rowOfficialEl && rowOfficialEl.parentNode) {
       const tbody = rowOfficialEl.parentNode;
+      tbody.querySelectorAll('.extra-scraped-link-row').forEach(el => el.remove());
       const shownUrls = new Set([
         primaryUrl,
         directPdfUrl,
@@ -1212,6 +1220,7 @@ async function loadDetail() {
 
         row.links.forEach(lk => { if (lk.url) shownUrls.add(lk.url); });
         const tr = document.createElement('tr');
+        tr.className = 'extra-scraped-link-row';
         const btnsHtml = row.links.map(lk => {
           const btnClass = lk.is_pdf ? 'click-btn secondary' : 'click-btn';
           const iconClass = lk.is_pdf ? 'fa-file-pdf' : 'fa-up-right-from-square';

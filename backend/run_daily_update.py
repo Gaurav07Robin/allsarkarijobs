@@ -30,7 +30,7 @@ def audit_competitor_links():
     print(f"[{datetime.now().strftime('%Y-%m-%d %H:%M:%S')}] Auditing competitor links...")
     from pathlib import Path
     base = Path(__file__).resolve().parent.parent
-    check_files = [base / "portal_data.js", base / "sitemap.xml", base / "detail.html"]
+    check_files = [base / "portal_data.js", base / "sitemap.xml", base / "detail.html", base / "index.html"]
     violations = 0
     for cf in check_files:
         if cf.exists():
@@ -50,13 +50,16 @@ def main():
     # Step 1: Scrape authoritative portals and sync portal_data.js
     run_step("Live Recruitment Crawl & Portal Data Sync", "backend.scrape_sarkariresult")
     
-    # Step 2: Regenerate 20 programmatic SEO landing pages in jobs/*/ with static FAQPage schema
+    # Step 2: Pre-render all static detail pages (/detail/{id}-{slug}.html) & homepage columns
+    run_step("Static Detail Pages & Homepage Pre-Rendering", "backend.generate_detail_pages")
+
+    # Step 3: Regenerate 20 programmatic SEO landing pages in jobs/*/ & core hubs with notice cards + FAQPage schema
     run_step("Programmatic SEO Pages Generation", "backend.generate_programmatic_seo")
     
-    # Step 3: Regenerate authoritative sitemap.xml with updated timestamps
+    # Step 4: Regenerate authoritative sitemap.xml with updated timestamps
     run_step("Sitemap & Robots.txt Generation", "backend.generate_sitemap")
     
-    # Step 4: Strict competitor link blacklist audit
+    # Step 5: Strict competitor link blacklist audit
     audit_competitor_links()
     
     print(f"=== PIPELINE COMPLETED SUCCESSFULLY AT {datetime.now().strftime('%Y-%m-%d %H:%M:%S')} ===")

@@ -757,22 +757,24 @@ def ensure_database_seeded(conn):
         if col_name not in existing_cols:
             c.execute(f"ALTER TABLE updates ADD COLUMN {col_name} TEXT")
 
-    c.execute("SELECT COUNT(*) FROM updates")
-    count_updates = c.fetchone()[0] or 0
-    if count_updates == 0:
-        try:
-            from backend.config import BASE_DIR
-            portal_data_path = BASE_DIR / "portal_data.js"
-            if portal_data_path.exists():
-                c_txt = portal_data_path.read_text(encoding="utf-8")
-                start_m = "window.PORTAL_DATA = "
-                s_idx = c_txt.find(start_m)
-                end_m = "// Sync any notices approved"
-                e_idx = c_txt.find(end_m)
-                if s_idx != -1 and e_idx != -1:
-                    raw_json = c_txt[s_idx + len(start_m) : e_idx].strip().rstrip(";").strip()
-                    p_data = json.loads(raw_json)
-                    for u in p_data.get("updates", []):
+    c.execute("SELECT MAX(id) FROM updates")
+    db_max_id = c.fetchone()[0] or 0
+    try:
+        from backend.config import BASE_DIR
+        portal_data_path = BASE_DIR / "portal_data.js"
+        if portal_data_path.exists():
+            c_txt = portal_data_path.read_text(encoding="utf-8")
+            start_m = "window.PORTAL_DATA = "
+            s_idx = c_txt.find(start_m)
+            end_m = "// Sync any notices approved"
+            e_idx = c_txt.find(end_m)
+            if s_idx != -1 and e_idx != -1:
+                raw_json = c_txt[s_idx + len(start_m) : e_idx].strip().rstrip(";").strip()
+                p_data = json.loads(raw_json)
+                p_updates = p_data.get("updates", [])
+                p_max_id = max((u.get("id") or 0) for u in p_updates) if p_updates else 0
+                if db_max_id == 0 or p_max_id > db_max_id:
+                    for u in p_updates:
                         u_meta = json.dumps(u.get("meta") or {})
                         c.execute(
                             """
@@ -794,9 +796,9 @@ def ensure_database_seeded(conn):
                             )
                         )
                     conn.commit()
-                    print(f"Seeded {len(p_data.get('updates', []))} existing notices from portal_data.js into database.")
-        except Exception as seed_err:
-            print(f"Warning: could not seed from portal_data.js: {seed_err}")
+                    print(f"Synced {len(p_updates)} notices from portal_data.js into database (max_id {db_max_id} -> {p_max_id}).")
+    except Exception as seed_err:
+        print(f"Warning: could not seed from portal_data.js: {seed_err}")
 
 
 def scrape_all_from_sarkariresult():
@@ -852,11 +854,20 @@ def scrape_all_from_sarkariresult():
         # Preserve existing primary key IDs so Google URLs (/detail/{id}-{slug}) stay permanent forever
         existing_by_url = {}
         existing_by_title = {}
-        for r in c.execute("SELECT id, title, source_url FROM updates").fetchall():
+        existing_by_feed_id = {}
+        for r in c.execute("SELECT id, category, title, source_url, meta_json FROM updates").fetchall():
             if r["source_url"]:
                 existing_by_url[r["source_url"].strip().lower()] = r["id"]
             if r["title"]:
                 existing_by_title[r["title"].strip().lower()] = r["id"]
+            if r["meta_json"]:
+                try:
+                    m_obj = json.loads(r["meta_json"])
+                    fid = (m_obj.get("source_feed_id") or "").strip().lower()
+                    if fid:
+                        existing_by_feed_id[(r["category"], fid)] = r["id"]
+                except Exception:
+                    pass
 
         max_id_row = c.execute("SELECT MAX(id) FROM updates").fetchone()
         next_id = (max_id_row[0] or 0) + 1 if max_id_row and max_id_row[0] else 1
@@ -890,6 +901,7 @@ def scrape_all_from_sarkariresult():
                 else:
                     tag = "Direct"
 
+                feed_id = post_url.rstrip("/").split("/")[-1]
                 meta_obj = {
                     "full_title": parsed.get("full_title") or title,
                     "post_date": parsed.get("post_date") or "October 2026",
@@ -899,13 +911,17 @@ def scrape_all_from_sarkariresult():
                     "age_limit": parsed.get("age_limit") or [],
                     "total_vacancy": parsed.get("total_vacancy") or "",
                     "important_links": parsed.get("important_links") or [],
-                    "source_feed_id": post_url.rstrip("/").split("/")[-1],
+                    "source_feed_id": feed_id,
                 }
 
                 from datetime import datetime
                 ts = datetime.now().strftime("%Y-%m-%d %H:%M:%S")
 
-                existing_id = existing_by_url.get(post_url.strip().lower()) or existing_by_title.get(title.strip().lower())
+                existing_id = (
+                    existing_by_feed_id.get((cat, feed_id.strip().lower()))
+                    or existing_by_url.get(post_url.strip().lower())
+                    or existing_by_title.get(title.strip().lower())
+                )
                 assigned_id = existing_id if existing_id else next_id
                 if not existing_id:
                     next_id += 1

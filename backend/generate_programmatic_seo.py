@@ -1,7 +1,9 @@
+import html as html_lib
 import re
 import json
 from pathlib import Path
 from backend.config import BASE_DIR
+from backend.generate_detail_pages import load_portal_updates, make_slug, replace_element_inner_by_id, esc
 
 LANDING_PAGES = [
     # Qualifications
@@ -260,25 +262,107 @@ PORTAL_HUBS = [
     }
 ]
 
-def render_page(template, title, desc, keywords, heading, canonical_url, category, filter_pill, search_term):
+def _matches_hub_filter(item: dict, category: str, filter_pill: str, search_term: str) -> bool:
+    if (item.get("category") or "LATEST_JOB") != category:
+        return False
+    title = (item.get("title") or "").lower()
+    q = (item.get("qualification_level") or item.get("qualification") or "").lower()
+    sec = (item.get("sector") or "").lower()
+    st = (item.get("state") or "").lower()
+    portal = (item.get("source_portal") or "").lower()
+
+    if search_term:
+        sv = search_term.lower().strip()
+        if not any(sv in field for field in (title, sec, st, portal, q)):
+            return False
+
+    if filter_pill == "10th":
+        return any(k in q or k in title for k in ("10th", "12th", "10+2", "chsl", "mts", "constable", "apprentice", "gd"))
+    if filter_pill == "graduate":
+        return "graduate" in q or any(k in title for k in ("cgl", "degree", "po", "assistant", "officer", "inspector"))
+    if filter_pill == "railway":
+        return "railway" in sec or "railway" in portal or "ssc" in portal or any(k in title for k in ("rrb", "rrc", "ssc", "cgl", "ntpc"))
+    if filter_pill == "police":
+        return "police" in sec or "defence" in sec or "police" in portal or "defence" in portal or any(k in title for k in ("police", "army", "navy", "constable", "agniveer"))
+    if filter_pill == "teaching":
+        return "teaching" in sec or "education" in sec or "teaching" in portal or any(k in title for k in ("tet", "teacher", "pgt", "tgt"))
+    if filter_pill == "up":
+        return "uttar pradesh" in st or "up " in title or "upsssc" in title or "up " in portal or "uttar pradesh" in portal
+    if filter_pill == "bihar":
+        return "bihar" in st or "bihar" in portal or any(k in title for k in ("bpsc", "csbc", "bssc"))
+    return True
+
+
+def _render_notice_cards_html(items: list, category: str) -> str:
+    btn_map = {
+        "RESULT": "View Result & Scorecard",
+        "ADMIT_CARD": "Download Admit Card",
+        "ANSWER_KEY": "Download Answer Key",
+        "SYLLABUS": "View Syllabus PDF",
+        "ADMISSION": "Apply Online",
+        "LATEST_JOB": "Apply Online & View PDF",
+    }
+    btn_text = btn_map.get(category, "View Details")
+    if not items:
+        return '<div style="background:#fff;border:1px solid var(--border);border-radius:8px;padding:30px;text-align:center;color:var(--muted)">Updated daily from official commission portals. Use filters above to explore active notices.</div>'
+
+    cards = []
+    for item in items:
+        title = item.get("title") or ""
+        slug = item.get("slug") or make_slug(title)
+        target_url = f"/detail/{item['id']}-{slug}" if slug else f"/detail?id={item['id']}"
+        tag = (item.get("tag") or "").strip()
+        tag_html = ""
+        if tag:
+            cls = "tag-hot" if tag.lower() == "hot" else ("tag-live" if tag.lower() == "live" else "tag-new")
+            tag_html = f'<span class="notice-tag {cls}">{esc(tag.upper())}</span>'
+        rel_date = (item.get("created_at") or "Active Today")[:10]
+        qual = item.get("qualification_level") or item.get("qualification") or "All Candidates"
+        state_val = item.get("state") or "All India"
+        sector_val = item.get("sector") or "Central Govt"
+        cards.append(
+            f'<div class="notice-card"><div class="notice-main">'
+            f'<div class="notice-tag-wrap">{tag_html}<span class="notice-org"><i class="fa-solid fa-building-columns"></i> {esc(sector_val)} &bull; {esc(state_val)}</span></div>'
+            f'<a href="{target_url}" class="notice-heading" style="text-decoration:none;display:block">{esc(title)}</a>'
+            f'<div class="notice-meta"><span><i class="fa-regular fa-calendar-check"></i> {esc(rel_date)}</span>'
+            f'<span><i class="fa-solid fa-graduation-cap"></i> {esc(qual)}</span>'
+            f'<span><i class="fa-solid fa-location-dot"></i> {esc(state_val)}</span></div>'
+            f'</div><a href="{target_url}" class="notice-action-btn">{esc(btn_text)} <i class="fa-solid fa-arrow-right"></i></a></div>'
+        )
+    return "\n    ".join(cards)
+
+
+def render_page(template, title, desc, keywords, heading, canonical_url, category, filter_pill, search_term, updates=None):
     page_html = template
 
     # Replace Title
-    page_html = re.sub(r'<title[^>]*>.*?</title>', f'<title id="metaTitle">{title}</title>', page_html)
+    page_html = re.sub(r'<title[^>]*>.*?</title>', f'<title id="metaTitle">{esc(title)}</title>', page_html)
     # Replace Meta Description
-    page_html = re.sub(r'<meta[^>]*name="description"[^>]*>', f'<meta name="description" id="metaDesc" content="{desc}">', page_html)
+    page_html = re.sub(r'<meta[^>]*name="description"[^>]*>', f'<meta name="description" id="metaDesc" content="{esc(desc)}">', page_html)
     # Replace Meta Keywords
-    page_html = re.sub(r'<meta[^>]*name="keywords"[^>]*>', f'<meta name="keywords" id="metaKeywords" content="{keywords}">', page_html)
+    page_html = re.sub(r'<meta[^>]*name="keywords"[^>]*>', f'<meta name="keywords" id="metaKeywords" content="{esc(keywords)}">', page_html)
     # Replace Canonical
     page_html = re.sub(r'<link[^>]*rel="canonical"[^>]*>', f'<link rel="canonical" id="canonicalLink" href="{canonical_url}">', page_html)
     # Replace OG Tags
-    page_html = re.sub(r'<meta[^>]*property="og:title"[^>]*>', f'<meta property="og:title" id="ogTitle" content="{title}">', page_html)
-    page_html = re.sub(r'<meta[^>]*property="og:description"[^>]*>', f'<meta property="og:description" id="ogDesc" content="{desc}">', page_html)
+    page_html = re.sub(r'<meta[^>]*property="og:title"[^>]*>', f'<meta property="og:title" id="ogTitle" content="{esc(title)}">', page_html)
+    page_html = re.sub(r'<meta[^>]*property="og:description"[^>]*>', f'<meta property="og:description" id="ogDesc" content="{esc(desc)}">', page_html)
     page_html = re.sub(r'<meta[^>]*property="og:url"[^>]*>', f'<meta property="og:url" content="{canonical_url}">', page_html)
 
     # Replace H1 heading and breadcrumb text in initial HTML
-    page_html = page_html.replace('Loading Category...', heading)
-    page_html = page_html.replace('Official government notices, direct links, and verified application portals.', desc)
+    page_html = page_html.replace('Loading Category...', esc(heading))
+    page_html = page_html.replace('Official government notices, direct links, and verified application portals.', esc(desc))
+    page_html = replace_element_inner_by_id(page_html, "strong", "bcCategoryName", esc(heading))
+
+    # Pre-render static notice cards & links for Googlebot first-pass indexing
+    if updates is not None:
+        matched = [u for u in updates if _matches_hub_filter(u, category, filter_pill, search_term)]
+        if not matched and search_term:
+            # Fallback for specialized hub filters: include all items matching search_term across any category
+            sv = search_term.lower().strip()
+            matched = [u for u in updates if sv in (u.get("title") or "").lower() or sv in (u.get("state") or "").lower() or sv in (u.get("source_portal") or "").lower()]
+        page_html = replace_element_inner_by_id(page_html, "span", "catCount", f"({len(matched)} Active Notices)")
+        cards_html = _render_notice_cards_html(matched, category)
+        page_html = replace_element_inner_by_id(page_html, "section", "noticesContainer", "\n    " + cards_html + "\n  ")
 
     # Inject FAQPage schema and default filter state script right before </head>
     faq_schema = {
@@ -312,6 +396,13 @@ def render_page(template, title, desc, keywords, heading, canonical_url, categor
         ]
     }
     faq_json_str = json.dumps(faq_schema, ensure_ascii=False)
+    visible_faq_html = "".join(
+        f'<details style="margin-bottom:10px;border:1px solid var(--border);border-radius:6px;padding:10px 14px;background:#f8fafc;">'
+        f'<summary style="font-weight:700;cursor:pointer;color:var(--navy)">{esc(q["name"])}</summary>'
+        f'<p style="margin-top:8px;font-size:13.5px;color:#475569">{esc(q["acceptedAnswer"]["text"])}</p></details>'
+        for q in faq_schema["mainEntity"]
+    )
+    page_html = replace_element_inner_by_id(page_html, "div", "catFaqContainer", visible_faq_html)
 
     preset_script = f"""
   <script type="application/ld+json">
@@ -337,7 +428,9 @@ def generate_all_pages():
     with open(template_path, "r", encoding="utf-8") as f:
         template = f.read()
 
-    # 1. Generate 16 Programmatic Sub-pages in jobs/*/
+    updates = load_portal_updates()
+
+    # 1. Generate 20 Programmatic Sub-pages in jobs/*/
     for item in LANDING_PAGES:
         slug = item["slug"]
         out_dir = BASE_DIR / "jobs" / slug
@@ -354,7 +447,8 @@ def generate_all_pages():
             canonical_url=canonical_url,
             category="LATEST_JOB",
             filter_pill=item["filter_pill"],
-            search_term=item["search_term"]
+            search_term=item["search_term"],
+            updates=updates,
         )
         with open(out_file, "w", encoding="utf-8") as f:
             f.write(html)
@@ -377,7 +471,8 @@ def generate_all_pages():
             canonical_url=canonical_url,
             category=hub["category"],
             filter_pill=hub["filter_pill"],
-            search_term=hub["search_term"]
+            search_term=hub["search_term"],
+            updates=updates,
         )
         with open(out_file, "w", encoding="utf-8") as f:
             f.write(html)
