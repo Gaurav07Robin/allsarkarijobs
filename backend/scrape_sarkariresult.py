@@ -203,6 +203,10 @@ SKIP_URL_DOMAINS = (
 
 
 REQUEST_SESSION = requests.Session()
+_proxy_url = (os.environ.get("CRAWLER_PROXY_URL") or "").strip()
+if _proxy_url:
+    REQUEST_SESSION.proxies = {"http": _proxy_url, "https": _proxy_url}
+
 BROWSER_HEADERS = {
     "User-Agent": USER_AGENT,
     "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,*/*;q=0.8",
@@ -213,19 +217,24 @@ BROWSER_HEADERS = {
 }
 
 
-def fetch_html(url: str, timeout: int = 15) -> str:
+def fetch_html(url: str, timeout: int = 15, raise_on_error: bool = False) -> str:
+    last_err = ""
     try:
         resp = REQUEST_SESSION.get(url, headers=BROWSER_HEADERS, timeout=timeout)
         if resp.status_code == 200 and resp.text:
             return resp.text
-    except Exception:
-        pass
+        last_err = f"HTTP {resp.status_code} from requests for {url}"
+    except Exception as e:
+        last_err = f"requests error for {url}: {e}"
     try:
         req = urllib.request.Request(url, headers={"User-Agent": USER_AGENT})
         with urllib.request.urlopen(req, timeout=timeout) as resp:
             return resp.read().decode("utf-8", "ignore")
-    except Exception:
-        return ""
+    except Exception as e:
+        last_err = f"{last_err}; urllib error: {e}" if last_err else f"urllib error for {url}: {e}"
+    if raise_on_error:
+        raise RuntimeError(last_err)
+    return ""
 
 
 def resolve_shortlink(url: str) -> str:
@@ -812,10 +821,11 @@ def scrape_all_from_sarkariresult():
     c = conn.cursor()
 
     total_inserted = 0
+    crawl_error_msg = ""
 
     try:
         print(f"Fetching {HOMEPAGE_URL} ...")
-        homepage_html = fetch_html(HOMEPAGE_URL)
+        homepage_html = fetch_html(HOMEPAGE_URL, raise_on_error=True)
         soup = BeautifulSoup(homepage_html, "html.parser")
 
         # Extract the 6 main section lists on the homepage
@@ -994,16 +1004,28 @@ def scrape_all_from_sarkariresult():
         conn.commit()
 
     except Exception as crawl_err:
-        print(f"Notice: Live portal scraping encountered: {crawl_err}. Using existing verified database & portal_data.js records.")
+        crawl_error_msg = str(crawl_err)
+        print(f"::warning::Live SarkariResult crawl failed: {crawl_error_msg}")
 
     c.execute("SELECT COUNT(*) FROM updates")
     count_final = c.fetchone()[0] or 0
     conn.close()
 
-    export_portal_data_js()
-    from backend.generate_sitemap import generate_sitemap
-    generate_sitemap()
-    print(f"Successfully processed {count_final} notices in {DB_PATH}, synced portal_data.js and sitemap.xml.")
+    from backend.config import BASE_DIR
+    portal_exists = (BASE_DIR / "portal_data.js").exists()
+
+    if total_inserted > 0 or not portal_exists:
+        export_portal_data_js()
+        from backend.generate_sitemap import generate_sitemap
+        generate_sitemap()
+        print(f"Successfully processed {count_final} notices ({total_inserted} live-synced) in {DB_PATH}, synced portal_data.js and sitemap.xml.")
+    else:
+        print(
+            "::warning::0 live notices fetched from SarkariResult (likely HTTP 403 block on cloud IP). "
+            "Preserving existing portal_data.js & sitemap.xml without timestamp-only fake commits."
+        )
+        if os.environ.get("REQUIRE_LIVE_SCRAPE") == "1":
+            raise SystemExit(f"Live scrape required but failed: {crawl_error_msg or '0 items extracted'}")
     return count_final
 
 

@@ -33,6 +33,7 @@ jobs:
       - name: Run Crawler & Programmatic SEO Pipeline
         env:
           PYTHONPATH: .
+          CRAWLER_PROXY_URL: ${{ secrets.CRAWLER_PROXY_URL }}
         run: |
           python -m backend.run_daily_update
 

@@ -14,3 +14,4 @@ env/
 *token*.json
 data/gsc_export/
 data/gsc_full_export/
+data/*.log
