@@ -2,6 +2,170 @@
 window.PORTAL_DATA = {
   "updates": [
     {
+      "id": 585,
+      "recruitment_id": null,
+      "category": "ADMIT_CARD",
+      "title": "Rajasthan RSSB LDC / Junior Assistant Typing Test Exam Schedule 2026",
+      "tag": "New",
+      "action_url": "https://recruitment.rajasthan.gov.in/",
+      "is_featured": 1,
+      "featured_badge": "Live",
+      "created_at": "2026-12-11 11:02:39",
+      "source_portal": "Rajasthan Staff Selection Board RSSB RSMSSB",
+      "source_url": "https://rssb.rajasthan.gov.in/",
+      "pdf_url": "https://rssb.rajasthan.gov.in/storage/advertisement_item/1768228435.pdf",
+      "qualification_level": "Graduate",
+      "sector": "Defence",
+      "state": "Rajasthan",
+      "registration_url": "https://sso.rajasthan.gov.in/",
+      "login_url": "https://recruitment.rajasthan.gov.in/",
+      "cutoff_pdf_url": "",
+      "slug": "rajasthan-rssb-ldc-junior-assistant-typing-test-exam-schedule-2026",
+      "meta": {
+        "full_title": "Rajasthan Staff Selection Board RSSB LDC / Junior Assistant Recruitment 2026 Typing Test Exam Schedule",
+        "post_date": "10 December 2026 | 06:34 PM",
+        "short_info": "Rajasthan Staff Selection Board RSSB RSMSSB has released the LDC / Junior Assistant Notification 2026. Those candidates who are Enrolled in this Rajasthan LDC / Junior Assistant Recruitment 2026 Exam can Download Typing Exam Schedule. Read the notification for RSSSB LDC / Jr. Assistant Exam, eligibility, Subject Details information, Document Required, age limit, How to Apply and all other information.",
+        "important_dates": [
+          "Application Begin :",
+          "15/01/2026",
+          "Last Date for Apply Online :",
+          "13/02/2026",
+          "Last Date Pay Exam Fee :",
+          "13/02/2026",
+          "Exam Date :",
+          "05 July 2026",
+          "Exam City Available :",
+          "26/06/2026"
+        ],
+        "application_fee": [
+          "General / OBC:",
+          "600/",
+          "OBC NCL / SC / ST :",
+          "400/",
+          "Correction Fee :",
+          "300/",
+          "Pay the Examination Fee Through Cast at E Challan or Debit Card, Credit Card, Net Banking"
+        ],
+        "age_limit": [
+          "RSSB LDC / Jr Assistant Notification 2026 :",
+          "Minimum Age :",
+          "18 Years",
+          "Maximum Age :",
+          "40 Years",
+          "Age Relaxation Extra as per RSSB LDC / Jr Assistant Recruitment Rules."
+        ],
+        "total_vacancy": "10644 Post",
+        "important_links": [
+          {
+            "label": "Download Admit Card",
+            "links": [
+              {
+                "text": "Link will be Activate on 14/12/2026",
+                "url": "https://recruitment.rajasthan.gov.in/",
+                "is_pdf": false
+              }
+            ]
+          },
+          {
+            "label": "Download Typing Test Schedule",
+            "links": [
+              {
+                "text": "Click Here",
+                "url": "https://rssb.rajasthan.gov.in/storage/news_item/1796901648.pdf",
+                "is_pdf": true
+              }
+            ]
+          },
+          {
+            "label": "Download Result",
+            "links": [
+              {
+                "text": "Non TSP",
+                "url": "https://www.india.gov.in/",
+                "is_pdf": false
+              },
+              {
+                "text": "TSP",
+                "url": "https://www.india.gov.in/",
+                "is_pdf": false
+              },
+              {
+                "text": "Cutoff",
+                "url": "https://www.india.gov.in/",
+                "is_pdf": false
+              }
+            ]
+          },
+          {
+            "label": "Download Primary Answer Key",
+            "links": [
+              {
+                "text": "Click Here",
+                "url": "https://rssb.rajasthan.gov.in/answerkeys",
+                "is_pdf": false
+              }
+            ]
+          },
+          {
+            "label": "Download Admit Card",
+            "links": [
+              {
+                "text": "Server 1",
+                "url": "https://recruitment.rajasthan.gov.in/rectlogingetadmitcard",
+                "is_pdf": false
+              },
+              {
+                "text": "Server 2",
+                "url": "https://sso.rajasthan.gov.in/",
+                "is_pdf": false
+              }
+            ]
+          },
+          {
+            "label": "Download Exam Schedule",
+            "links": [
+              {
+                "text": "Click Here",
+                "url": "https://www.india.gov.in/",
+                "is_pdf": false
+              }
+            ]
+          },
+          {
+            "label": "Apply Online",
+            "links": [
+              {
+                "text": "Click Here",
+                "url": "https://sso.rajasthan.gov.in/",
+                "is_pdf": false
+              }
+            ]
+          },
+          {
+            "label": "Download Notification",
+            "links": [
+              {
+                "text": "Click Here",
+                "url": "https://rssb.rajasthan.gov.in/storage/advertisement_item/1768228435.pdf",
+                "is_pdf": true
+              }
+            ]
+          },
+          {
+            "label": "Official Website",
+            "links": [
+              {
+                "text": "Click Here",
+                "url": "https://rssb.rajasthan.gov.in/",
+                "is_pdf": false
+              }
+            ]
+          }
+        ],
+        "source_feed_id": "rssb-ldc-jr-asst-04-2026"
+      }
+    },
+    {
       "id": 584,
       "recruitment_id": null,
       "category": "ANSWER_KEY",
@@ -10,7 +174,7 @@ window.PORTAL_DATA = {
       "action_url": "https://sso.rajasthan.gov.in/",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Rajasthan Public Service Commission (RPSC)",
       "source_url": "https://rpsc.rajasthan.gov.in/news",
       "pdf_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/5E5D728E-CF01-4EC1-B2CD-90BB089CA685.pdf",
@@ -159,7 +323,7 @@ window.PORTAL_DATA = {
       "action_url": "https://sso.rajasthan.gov.in/",
       "is_featured": 1,
       "featured_badge": "Live",
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Rajasthan Public Service Commission (RPSC)",
       "source_url": "https://rpsc.rajasthan.gov.in/news",
       "pdf_url": "https://rpsc.rajasthan.gov.in/Static/Result/ED163D5FEE7C49D8866167D1C00CE0C0.pdf",
@@ -308,7 +472,7 @@ window.PORTAL_DATA = {
       "action_url": "https://consortiumofnlus.ac.in/clat-2027/",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Consortium of National Law Universities",
       "source_url": "https://consortiumofnlus.ac.in/",
       "pdf_url": "https://s3.ap-south-1.amazonaws.com/files2027.consortiumofnlus.ac.in/sites/consortiumofnlus.ac.in/entity-uploads/notification/attachment/Attachment_e45ec3b79ed04b9889e77c41536e429c_84196.pdf",
@@ -473,7 +637,7 @@ window.PORTAL_DATA = {
       "action_url": "https://nflreg.com/",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "National Fertilizer Limited NFL",
       "source_url": "https://www.nationalfertilizers.com/index.php?option=com_content&view=article&id=344&Itemid=123",
       "pdf_url": "https://careers.nfl.co.in/uploads/upload_datails_doc/01-NFL2026-13.05.2026-management_trainee.pdf",
@@ -580,7 +744,7 @@ window.PORTAL_DATA = {
       "action_url": "https://cdn3.digialm.com/EForms/configuredHtml/31586/101679/login.html",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Government Institute of Medical Sciences (GIMS)",
       "source_url": "https://www.gims.ac.in/recruitment.html",
       "pdf_url": "https://www.india.gov.in/",
@@ -688,7 +852,7 @@ window.PORTAL_DATA = {
       "action_url": "https://rrb.digialm.com//EForms/configuredHtml/33244/103377/VCEkJmRHV2o6qDNSV4/login.html",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Railway Recruitment Boards (RRB)",
       "source_url": "https://indianrailways.gov.in/",
       "pdf_url": "https://www.india.gov.in/",
@@ -828,7 +992,7 @@ window.PORTAL_DATA = {
       "action_url": "https://www.nclcil.in/data-listing/pages/recruitment",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Northern Coalfield Limited NCL",
       "source_url": "https://www.nclcil.in/",
       "pdf_url": "https://www.nclcil.in/media/documents/Adobe_Scan_15_Jun_2026.pdf",
@@ -960,7 +1124,7 @@ window.PORTAL_DATA = {
       "action_url": "https://cdn3.digialm.com/EForms/configuredHtml/32912/100521/login.html",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Supreme Court of India SCI",
       "source_url": "https://www.sci.gov.in/",
       "pdf_url": "https://cdnbbsr.s3waas.gov.in/s3ec0490f1f4972d133619a60c30f3559e/uploads/2026/12/2026120763.pdf",
@@ -1067,7 +1231,7 @@ window.PORTAL_DATA = {
       "action_url": "https://cdn.digialm.com/EForms/configuredHtml/1258/102029/login.html",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "National Capital Region Transport Corporation (NCRTC)",
       "source_url": "https://ncrtc.in/elementor-39298/",
       "pdf_url": "https://ncrtc.in/wp-content/uploads/2026/12/Objection-Management-Note.pdf",
@@ -1204,7 +1368,7 @@ window.PORTAL_DATA = {
       "action_url": "https://cdn.digialm.com//EForms/configuredHtml/1258/103205/ZgEtN2KGsExrcV0Lqd/login.html",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Border Security Force (BSF)",
       "source_url": "https://rectt.bsf.gov.in/login",
       "pdf_url": "https://d3t79nicn48uzj.cloudfront.net/bsf/custom/1794303046.pdf",
@@ -1337,7 +1501,7 @@ window.PORTAL_DATA = {
       "action_url": "https://www.upprpb.in/",
       "is_featured": 1,
       "featured_badge": "Live",
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Uttar Pradesh Police Recruitment & Promotion Board UPPRPB",
       "source_url": "https://uppbpb.gov.in/Home/Index",
       "pdf_url": "https://uppbpb.gov.in/",
@@ -1350,7 +1514,7 @@ window.PORTAL_DATA = {
       "slug": "up-police-constable-online-form-2026",
       "meta": {
         "full_title": "UP Police UPPRPB Constable Recruitment 2026-27 Apply Online for 2954 Post",
-        "post_date": "10 December 2026 | 01:02 PM",
+        "post_date": "11 December 2026 | 08:32 PM",
         "short_info": "Uttar Pradesh Police Recruitment & Promotion Board UPPRPB has released the notification for the recruitment of UP Police Constable Recruitment 2026-27. Those Candidates Are Interested to the Following UP Police Constable (Sipahi) Recruitment 2026-2027 Vacancy Can Apply Online from 11/12/2026 to 10/01/2027 . See the advertisement for information related to age limit, syllabus, selection procedure, pay scale and all other information 2026-27.",
         "important_dates": [
           "Application Begin :",
@@ -1386,7 +1550,7 @@ window.PORTAL_DATA = {
             "label": "Apply Online (OTR)",
             "links": [
               {
-                "text": "Link Will be Activate on 11/12/2026",
+                "text": "Click Here",
                 "url": "https://www.upprpb.in/",
                 "is_pdf": false
               }
@@ -1425,7 +1589,7 @@ window.PORTAL_DATA = {
       "action_url": "https://midhani-india.in/",
       "is_featured": 1,
       "featured_badge": "Hot",
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Mishra Dhatu Nigam Limited (MDNL)",
       "source_url": "https://midhani-india.in/",
       "pdf_url": "https://midhani-india.in/WordPress-content/uploads/2018/11/Detailed-Advertisement_SRD_Final_English.pdf",
@@ -1512,7 +1676,7 @@ window.PORTAL_DATA = {
       "action_url": "https://esic.gov.in/recruitments",
       "is_featured": 1,
       "featured_badge": "New",
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Employees State Insurance Corporation (ESIC)",
       "source_url": "https://esic.gov.in/recruitments",
       "pdf_url": "https://esic.gov.in/attachments/recruitmentfile/Advertisement_for_Recruitment_of_Insurance_Medical_Officers_Grade_II_IMO_Gr_II_in_ESI_Corporation_quot_and_quot_Details_of_candidates_of_Combined_Medical_Services_Examination_2025_on_the_PRATIBHA_Setu_portal_of_UPSC_1796709134.pdf",
@@ -1597,7 +1761,7 @@ window.PORTAL_DATA = {
       "action_url": "https://www.apprenticeshipindia.gov.in/",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Jammu & Kashmir Bank",
       "source_url": "https://jkb.bank.in/career",
       "pdf_url": "https://jkb.bank.in/sites/default/files/2026-12/Annexure-B.pdf",
@@ -1691,7 +1855,7 @@ window.PORTAL_DATA = {
       "action_url": "https://ibpsreg.ibps.in/nseclnove26/",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "National Seeds Corporation Limited (NSC)",
       "source_url": "https://indiaseeds.com/current-vacancy",
       "pdf_url": "https://www.indiaseeds.com/career/2026Rec/RecAdv2026.pdf",
@@ -1778,7 +1942,7 @@ window.PORTAL_DATA = {
       "action_url": "https://bankappsweb.bankofbaroda.bank.in/Prof_Recruit_Cont/",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Bank of Baroda (BOB)",
       "source_url": "https://bankofbaroda.bank.in/career/current-opportunities",
       "pdf_url": "https://bankofbaroda.bank.in/-/media/Project/BOB/CountryWebsites/India/Career/2026/26-12/Detailed-Advertisement-07-25.pdf",
@@ -1867,7 +2031,7 @@ window.PORTAL_DATA = {
       "action_url": "https://bankappsweb.bankofbaroda.bank.in/Professional_Recruitment/",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Bank of Baroda (BOB)",
       "source_url": "https://bankofbaroda.bank.in/career/current-opportunities",
       "pdf_url": "https://bankofbaroda.bank.in/-/media/Project/BOB/CountryWebsites/India/Career/2026/26-12/Detailed-Advertisement-07-26.pdf",
@@ -1956,7 +2120,7 @@ window.PORTAL_DATA = {
       "action_url": "https://joinindiancoastguard.cdac.in/",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Join Indian Coast Guard ICG",
       "source_url": "https://joinindiancoastguard.cdac.in/",
       "pdf_url": "https://joinindiancoastguard.cdac.in/",
@@ -2023,7 +2187,7 @@ window.PORTAL_DATA = {
       "action_url": "https://bpsc.bihar.gov.in/",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Bihar Public Service Commission (BPSC)",
       "source_url": "https://bpsc.bihar.gov.in/",
       "pdf_url": "https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/Advertisement-272026-Exploration-Excavation-Officer-Art-Culture-Dept_BPSC-20261207-1oeckq.pdf",
@@ -2112,7 +2276,7 @@ window.PORTAL_DATA = {
       "action_url": "https://bpsconline.bihar.gov.in/candidate/login",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Bihar Public Service Commission (BPSC)",
       "source_url": "https://bpsc.bihar.gov.in/",
       "pdf_url": "https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/Advertisement-262026-District-Art-Culture-Officer-Art-Culture-Dept_BPSC-20261207-t6ar0e.pdf",
@@ -2200,8 +2364,8 @@ window.PORTAL_DATA = {
       "tag": "New",
       "action_url": "https://www.india.gov.in/",
       "is_featured": 1,
-      "featured_badge": "Hot",
-      "created_at": "2026-12-10 12:00:22",
+      "featured_badge": "New",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Union Public Service Commission (UPSC)",
       "source_url": "https://www.upsc.gov.in/",
       "pdf_url": "https://www.upsc.gov.in/content/extension-last-date-submission-online-application-form-assistant-provident-fund-commissioner",
@@ -2316,9 +2480,9 @@ window.PORTAL_DATA = {
       "title": "UPPSC Medical Officer and Other Post Exam City 2026",
       "tag": "New",
       "action_url": "https://uppsc.up.nic.in/CandidatePages/ExmCityDetails/ExamDistrict_InputPage.aspx?/8bFzGHgwwRxiCDmIRUj7XBVGL79lLUvFbYPw7nMLE0D7xaU6X9dLVXEiWKfk1SgSPfZPbS12Cq6qYOj7tKw4rjpSYmH06hjmTA0LYTIzoGzEcmSkm2wKk0aO7gjMv4578mGua1vwT9G3pPqZNfZF1JBJciiixm49FGaiGEXAXWqwvTDIZx6FJeh13R96s7qiJZiMnI3a9o=",
-      "is_featured": 1,
-      "featured_badge": "New",
-      "created_at": "2026-12-10 12:00:22",
+      "is_featured": 0,
+      "featured_badge": null,
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Uttar Pradesh Public Service Commission UPPSC",
       "source_url": "https://uppsc.up.nic.in/",
       "pdf_url": "https://tinyurl.com/4jucnfse",
@@ -2432,7 +2596,7 @@ window.PORTAL_DATA = {
       "action_url": "https://uppsc.up.nic.in/CandidatePages/ExmCityDetails/ExamDistrict_InputPage.aspx?/8bFzGHgwwT1cw3dDFn/LPi6iFEBIeSmhNHlYJQvJcV6Y292SvZ3ps05532+6Zj5NgtQOHs11sQNeXK3V2qF4SfTyGkkuijk2DmXCKFt3+7NrT17I3PcEVgUBYaC3o0S7S3wurOaWytRnGaiD/lFoyEhJ+N3Dnx+qkxjGTNkDGA8t/dRRmeuFgv40Ghov8u5aK7kNDNMTRI=",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Uttar Pradesh Public Service Commission (UPPSC)",
       "source_url": "https://uppsc.up.nic.in/",
       "pdf_url": "https://uppsc.up.nic.in/Open_PDF.aspx?I4PnQ0tBagmNKfqXmoSUnj3RSz4YcAsN",
@@ -2576,7 +2740,7 @@ window.PORTAL_DATA = {
       "action_url": "https://cdn.digialm.com/EForms/configuredHtml/33192/102813/o0zKIYO3CqWa8uMPmN/login.html",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Bharat Heavy Electrical Limited BHEL",
       "source_url": "https://careers.bhel.in/index.jsp",
       "pdf_url": "https://careers.bhel.in/ar_2027/Artisan_Detailed%20AD.pdf",
@@ -2675,7 +2839,7 @@ window.PORTAL_DATA = {
       "action_url": "https://www.biharsimultala.com/login",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Simultala Awasiya Vidyalaya SAV",
       "source_url": "https://savbihar.ac.in/",
       "pdf_url": "https://api.biharsimultala.com/files/others/simultala-sixth/KV_1038_2026_Dt_28_11_2026.pdf",
@@ -2819,7 +2983,7 @@ window.PORTAL_DATA = {
       "action_url": "https://www.india.gov.in/",
       "is_featured": 1,
       "featured_badge": "New",
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Rajasthan Staff Selection Board (RSSB)",
       "source_url": "https://www.india.gov.in/",
       "pdf_url": "https://www.india.gov.in/",
@@ -2851,7 +3015,7 @@ window.PORTAL_DATA = {
       "action_url": "https://www.india.gov.in/",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Union Public Service Commission (UPSC)",
       "source_url": "https://upsc.gov.in/whats-new",
       "pdf_url": "https://www.upsc.gov.in/sites/default/files/WR-RollList-IES-Exam-26-Engl-040826.pdf",
@@ -3015,7 +3179,7 @@ window.PORTAL_DATA = {
       "action_url": "https://ibpsreg.ibps.in/niiclsep26/oecla_oct26/login.php?appid=c602c9b6ca7899f8000a41ac0dba0e41",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "National Insurance Company Limited NICL",
       "source_url": "https://nationalinsurance.nic.co.in/",
       "pdf_url": "https://nationalinsurance.nic.co.in/sites/default/files/2026-12/LIST%20OF%20ROLL%20NUMBERS%20OF%20PROVISIONALLY%20SHORTLISTED%20CANDIDATES%20FOR%20PHASE%20II%20%28MAIN%29%20EXAMINATION%20-%20%28Administrative%20Officers%202026-27%29.pdf",
@@ -3122,7 +3286,7 @@ window.PORTAL_DATA = {
       "action_url": "https://skau.eapplynow.com/Pages/AdmitCard01Login7.aspx",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Shri Krishna Ayush University (SKAU)",
       "source_url": "https://skau.ac.in/",
       "pdf_url": "https://skau.eapplynow.com/PDFs/DV/01_WT_List_SN.pdf",
@@ -3262,7 +3426,7 @@ window.PORTAL_DATA = {
       "action_url": "https://www.india.gov.in/",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Government Recruitment Commission",
       "source_url": "https://upcisb.upsdc.gov.in/",
       "pdf_url": "https://drive.google.com/file/d/1MjO3a2iZmsCdf7B1Et3bD-dB17Seq8Ih/view",
@@ -3431,7 +3595,7 @@ window.PORTAL_DATA = {
       "action_url": "https://www.india.gov.in/",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Government Recruitment Commission",
       "source_url": "https://www.india.gov.in/",
       "pdf_url": "https://www.india.gov.in/",
@@ -3463,7 +3627,7 @@ window.PORTAL_DATA = {
       "action_url": "https://admissions.nic.in/JEECUP/Applicant/root/home.aspx?enc=k5U5Gp8NR6abhZ8Lld4oWhG8zHLvKrrpD40ei4JpQDPbFKvjTuTNZgy9u3Odc1wqJLDZLRjWq7NPpNhpeK+nqw==",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "UP Joint Entrance Examination",
       "source_url": "https://jeecup.admissions.nic.in/",
       "pdf_url": "https://cdnbbsr.s3waas.gov.in/s325db67c5657914454081c6a18e93d6dd/uploads/2026/11/20261130479036053.pdf",
@@ -3565,12 +3729,12 @@ window.PORTAL_DATA = {
       "id": 552,
       "recruitment_id": null,
       "category": "ADMISSION",
-      "title": "BSEB Bihar DELED Admission Online Form 2027",
+      "title": "BSEB Bihar DELED Admission Online Form 2027 | Date Extended",
       "tag": "New",
       "action_url": "https://deledregistration.cbrt.co.in./",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Bihar School Examination Board (BSEB) DELED Admission",
       "source_url": "https://www.bsebdeled.com/login",
       "pdf_url": "https://deledregistration.cbrt.co.in./DElEd%202027%20Advt%20English.pdf",
@@ -3580,16 +3744,16 @@ window.PORTAL_DATA = {
       "registration_url": "https://deledregistration.cbrt.co.in./",
       "login_url": "https://deledregistration.cbrt.co.in./",
       "cutoff_pdf_url": "",
-      "slug": "bseb-bihar-deled-admission-online-form-2027",
+      "slug": "bseb-bihar-deled-admission-online-form-2027-date-extended",
       "meta": {
         "full_title": "BSEB Bihar DELED Diploma in Elementary Education Admission Online Form 2027-29",
-        "post_date": "01 December 2026 | 11:07 AM",
-        "short_info": "Bihar School Examination Board (BSEB) DELED Admission has released the DELED Diploma in Elementary Education online application for admission 2027-29 will start from 01 December 2026 and the last date to apply will be 10 December 2026 . Various College are participating in Bihar DELED 2027, candidates should read the information brochure for all the information related to the entrance exam like syllabus, eligibility, age limit, placement, fees, college information and other types of information and then apply.",
+        "post_date": "10 December 2026 | 05:55 PM",
+        "short_info": "Bihar School Examination Board (BSEB) DELED Admission has released the DELED Diploma in Elementary Education online application for admission 2027-29 will start from 01 December 2026 and the last date to apply will be 16 December 2026 . Various College are participating in Bihar DELED 2027, candidates should read the information brochure for all the information related to the entrance exam like syllabus, eligibility, age limit, placement, fees, college information and other types of information and then apply.",
         "important_dates": [
           "Application Begin :",
           "01/12/2026",
           "Last Date for Apply :",
-          "10/12/2026",
+          "16/12/2026 Extended",
           "Fee Payment Last Date :",
           "10/12/2026",
           "Exam Date :",
@@ -3657,7 +3821,7 @@ window.PORTAL_DATA = {
       "action_url": "https://rpsc.rajasthan.gov.in/admitcardnew?Pie=RAS_PRE_2026",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Rajasthan Public Service Commission",
       "source_url": "https://rpsc.rajasthan.gov.in/advertisements",
       "pdf_url": "https://rpsc.rajasthan.gov.in/Static/PreviousQuestionPaper/2D0E8EFA-D5E1-485E-BF68-094C883E46C7.pdf",
@@ -3822,7 +3986,7 @@ window.PORTAL_DATA = {
       "action_url": "https://stetqrs.cbrt.co.in/",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Bihar School Examination Board (BSEB)",
       "source_url": "https://biharboardonline.com/",
       "pdf_url": "https://www.india.gov.in/",
@@ -3962,7 +4126,7 @@ window.PORTAL_DATA = {
       "action_url": "https://rssb.rajasthan.gov.in/news",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Rajasthan Staff Selection Board (RSSB)",
       "source_url": "https://rssb.rajasthan.gov.in/",
       "pdf_url": "https://www.india.gov.in/",
@@ -4097,7 +4261,7 @@ window.PORTAL_DATA = {
       "action_url": "https://www.upessc.net/upesscdec2026supertetQC/NotOpen.aspx",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Uttar Pradesh Education Service Selection Commission (UPESSC)",
       "source_url": "https://upessc.up.gov.in/",
       "pdf_url": "https://www.upessc.up.gov.in/Notice/7d40-9825-44f9-3ff9-66b7.pdf",
@@ -4461,7 +4625,7 @@ window.PORTAL_DATA = {
       "action_url": "https://ssc.gov.in/login",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Staff Selection Commission SSC",
       "source_url": "https://ssc.gov.in/",
       "pdf_url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Writeup_tentative_04122026.pdf",
@@ -4746,7 +4910,7 @@ window.PORTAL_DATA = {
       "action_url": "https://cdn.digialm.com//EForms/configuredHtml/1258/103242/y4tDwHLgKSH0m7qEmL/login.html",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Central Industrial Security Force (CISF)",
       "source_url": "https://cisfrectt.in/",
       "pdf_url": "https://cisfrectt.cisf.gov.in/file_open.php?fnm=zy59kv5iSNgzpzLTtsnMM_CtF4wAhcAobbHD7X7Qt96ypQpsxRlvpzJ5jG8TL5Z46qtcdNQpHyBsTn4mSQ2Gm6VL_XI4MpPH1HGICx5DZio",
@@ -4888,7 +5052,7 @@ window.PORTAL_DATA = {
       "action_url": "https://pscuk.net.in/",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Uttarakhand Public Service Commission (UKPSC)",
       "source_url": "https://psc.uk.gov.in/",
       "pdf_url": "https://psc.uk.gov.in/public/uploads/answerkey/687026138.pdf",
@@ -5017,7 +5181,7 @@ window.PORTAL_DATA = {
       "action_url": "https://cdn.digialm.com/EForms/configuredHtml/32842/101262/login.html",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "IIM Indian Institute of Management IIM",
       "source_url": "https://iimcat.ac.in/",
       "pdf_url": "https://g03.tcsion.com//per/g03/pub/726/EForms/image/ImageDocUpload/71161/7/2002639871.pdf",
@@ -5127,7 +5291,7 @@ window.PORTAL_DATA = {
       "action_url": "https://aibe.digivarsity.online/WebApp/Forms/UserAuthentication.aspx",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "All India Bar Examination AIBE 22nd",
       "source_url": "https://www.allindiabarexamination.com/",
       "pdf_url": "https://aibe.digivarsity.online/NoticeFiles/Objection/AIBE-XXII/Provisonal_AnswerKeys.pdf",
@@ -5240,7 +5404,7 @@ window.PORTAL_DATA = {
       "action_url": "https://upsssc.gov.in/upssscadmitcard/admitCard.aspx?ID=MAIN",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Uttar Pradesh Subordinate Service Selection Commission (UPSSSC)",
       "source_url": "https://upsssc.gov.in//default.aspx",
       "pdf_url": "https://drive.google.com/file/d/1yE1uCz2m5C_PWnNLVWEGx-pMts3AFIya/view",
@@ -5419,7 +5583,7 @@ window.PORTAL_DATA = {
       "action_url": "https://upsssc.gov.in/upssscadmitcard/admitCard.aspx?ID=MAIN",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Uttar Pradesh Subordinate Service Selection Commission (UPSSSC)",
       "source_url": "http://upsssc.gov.in/Default.aspx",
       "pdf_url": "https://drive.google.com/file/d/1MB_o3RV-iAQc0HVtz2mRqxueg6k4fyzm/view?usp=sharing",
@@ -5608,7 +5772,7 @@ window.PORTAL_DATA = {
       "action_url": "https://www.apprenticeshipindia.gov.in/",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Indian Oil Corporation Limited IOCL",
       "source_url": "https://www.iocl.com/",
       "pdf_url": "https://iocl.com/admin/img/Apprenticeships/Files/c69ecbd244a54f77af469dd89ac12bcd.pdf",
@@ -5710,7 +5874,7 @@ window.PORTAL_DATA = {
       "action_url": "https://web.nlcindia.in/rec092026/index.php",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Neyveli Lignite Corporation NLC India Limited",
       "source_url": "https://www.nlcindia.in/website/en/",
       "pdf_url": "https://www.nlcindia.in/nlcilapi/cmp/static/downloadfile/99406",
@@ -5797,7 +5961,7 @@ window.PORTAL_DATA = {
       "action_url": "https://www.upprpb.in/",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Uttar Pradesh Police Recruitment & Promotion Board UPPRPB",
       "source_url": "https://uppbpb.gov.in/Home/Index",
       "pdf_url": "https://uppbpb.gov.in/",
@@ -5895,7 +6059,7 @@ window.PORTAL_DATA = {
       "action_url": "https://ibpsreg.ibps.in/psbltoct26/",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Government Recruitment Commission",
       "source_url": "https://punjabandsind.bank.in/",
       "pdf_url": "https://punjabandsind.bank.in/system/uploads/recruitment/7932_2026113023010497554.pdf",
@@ -5983,7 +6147,7 @@ window.PORTAL_DATA = {
       "action_url": "https://ibpsreg.ibps.in/rbiocsgaug26/",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Reserve Bank of India (RBI)",
       "source_url": "https://rbi.org.in/",
       "pdf_url": "https://www.india.gov.in/",
@@ -6072,7 +6236,7 @@ window.PORTAL_DATA = {
       "action_url": "https://www.nml.res.in/",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Government Recruitment Commission",
       "source_url": "https://www.nml.res.in/",
       "pdf_url": "https://nml.res.in/sites/default/files/Gr%20II%20Advertisement%20Bilingual_0.pdf",
@@ -6162,7 +6326,7 @@ window.PORTAL_DATA = {
       "action_url": "https://www.apprenticeshipindia.gov.in/",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Central Coalfields Limited, Ranchi (CCL)",
       "source_url": "https://www.centralcoalfields.in/ccl/",
       "pdf_url": "https://www.centralcoalfields.in/ccl/dp_val.php?file=MTQwMzE1MzUzMC5wZGY=&token=afa6847eeb6c97a7a28dc2119710edc0c01795e4f238cf4e6ec94835996f8336&yer=MjAyNi0yMDI3",
@@ -6251,7 +6415,7 @@ window.PORTAL_DATA = {
       "action_url": "https://rrcweb.tech/scouts",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "RRC Prayagraj North Central Railway NCR",
       "source_url": "https://rrcpryj.org/",
       "pdf_url": "https://rrcpryj.org/wp-content/uploads/2026/12/Employment-Notice-No.-S-GQ_03_2026_27.pdf",
@@ -6339,7 +6503,7 @@ window.PORTAL_DATA = {
       "action_url": "https://dshm.delhi.gov.in/mis/(S(texyzl0kwumx2v51molyjcm2))/VaccinationSite/RegistrationForm.aspx",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Delhi State Health Mission (DSHM)",
       "source_url": "https://dshm.delhi.gov.in/default.aspx",
       "pdf_url": "https://dshm.delhi.gov.in/PDF/052026_PMABHIM.pdf",
@@ -6429,7 +6593,7 @@ window.PORTAL_DATA = {
       "action_url": "https://upsconline.nic.in/candidate/realms/candidate-portal/protocol/openid-connect/auth?client_id=account&redirect_uri=https%3A%2F%2Fupsconline.nic.in%2Fcandidate%2Frealms%2Fcandidate-portal%2Faccount%2Flogin-redirect&state=0%2F5c027453-1c54-7a1e-96bd-31d9195e86b3&response_type=code&scope=openid",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Union Public Service Commission (UPSC)",
       "source_url": "https://www.upsc.gov.in/home/",
       "pdf_url": "https://www.india.gov.in/",
@@ -6519,7 +6683,7 @@ window.PORTAL_DATA = {
       "action_url": "https://upsconline.nic.in/candidate/realms/candidate-portal/protocol/openid-connect/auth?client_id=account&redirect_uri=https%3A%2F%2Fupsconline.nic.in%2Fcandidate%2Frealms%2Fcandidate-portal%2Faccount%2Flogin-redirect&state=0%2F7b19fe4c-2337-23e3-f13b-1becc8f900e7&response_type=code&scope=openid",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Union Public Service Commission (UPSC)",
       "source_url": "https://www.upsc.gov.in/home/",
       "pdf_url": "https://www.india.gov.in/",
@@ -6609,7 +6773,7 @@ window.PORTAL_DATA = {
       "action_url": "https://iforms.mponline.gov.in/",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Government Recruitment Commission",
       "source_url": "https://www.nhmmp.gov.in/",
       "pdf_url": "https://iforms.mponline.gov.in/Form/ViewDocs?rt=RuleBooks/288",
@@ -6697,7 +6861,7 @@ window.PORTAL_DATA = {
       "action_url": "https://iiitlnt.samarth.edu.in/index.php/site/login",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Government Recruitment Commission",
       "source_url": "https://iiitl.ac.in/",
       "pdf_url": "https://iiitl.ac.in/wp-content/uploads/2026/11/Non-Teaching-Advt.pdf",
@@ -6802,7 +6966,7 @@ window.PORTAL_DATA = {
       "action_url": "https://bpsconline.bihar.gov.in/candidate/login",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Bihar Public Service Commission (BPSC)",
       "source_url": "https://bpsc.bihar.gov.in/",
       "pdf_url": "https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/Advertisement-222026-Assistant-Govt.-Sandigdha-lekhya-Parikshak_BPSC-20261127-5vos9t.pdf",
@@ -6892,7 +7056,7 @@ window.PORTAL_DATA = {
       "action_url": "https://ibpsreg.ibps.in/sbirajmoct26/",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "State Bank of India (SBI)",
       "source_url": "https://sbi.bank.in/web/careers/current-openings",
       "pdf_url": "https://sbi.bank.in/documents/77530/57941334/30112026_Detail_+ADV_CRPD_SCO_2026_27_32.pdf/d805baf5-13d7-3374-429c-f72596f259b1?t=1796019459598",
@@ -6979,7 +7143,7 @@ window.PORTAL_DATA = {
       "action_url": "https://ukssscrecruitment.in/",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Staff Selection Commission (SSC)",
       "source_url": "https://sssc.uk.gov.in/",
       "pdf_url": "https://cdnbbsr.s3waas.gov.in/s34ffd0e19d2069412274bd3025b0e176c/uploads/2026/11/202611251036354999.pdf",
@@ -7068,7 +7232,7 @@ window.PORTAL_DATA = {
       "action_url": "https://npcrecruitments.in/",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "National Productivity Council",
       "source_url": "https://npcindia.gov.in/career",
       "pdf_url": "https://npcindia.gov.in/api/v1/careers/files/career_20261130063322_c35ee6eeeb0747b6b780383e9ebc8805.pdf",
@@ -7158,7 +7322,7 @@ window.PORTAL_DATA = {
       "action_url": "https://recruitment.igib.res.in/",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "CSIR Institute of Genomics and Integrative Biology IGIB Delhi",
       "source_url": "https://www.igib.res.in/PermanentPositions",
       "pdf_url": "https://www.igib.res.in/adv/Technician_1_Final_Advertisement.pdf",
@@ -7248,7 +7412,7 @@ window.PORTAL_DATA = {
       "action_url": "https://prsunivrec.samarth.edu.in/index.php/site/index",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Government Recruitment Commission",
       "source_url": "https://www.prsuniv.ac.in/",
       "pdf_url": "https://prsuniv.ac.in/Attachment/General_Intruction%20for%20Teaching%20Positions%202026-new.pdf",
@@ -7333,7 +7497,7 @@ window.PORTAL_DATA = {
       "action_url": "https://cisfrectt.cisf.gov.in/file_open.php?fnm=b-040wM7vG7Eu63XHnGrglH81WtV-bbQeQcMliW-1QWJwZSqxAbEVDIhiUCDLa3q1Y30ird4pmSYx1MesstgMib5hqDuDHwLH3fMZphU4ag",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "CISF Paramedical Staff",
       "source_url": "https://cisfrectt.cisf.gov.in/",
       "pdf_url": "https://cisfrectt.cisf.gov.in/file_open.php?fnm=b-040wM7vG7Eu63XHnGrglH81WtV-bbQeQcMliW-1QWJwZSqxAbEVDIhiUCDLa3q1Y30ird4pmSYx1MesstgMib5hqDuDHwLH3fMZphU4ag",
@@ -7430,7 +7594,7 @@ window.PORTAL_DATA = {
       "action_url": "https://recruitment.crpf.gov.in/login",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Central Reserve Police Force CRPF",
       "source_url": "https://rect.crpf.gov.in/",
       "pdf_url": "https://rect.crpf.gov.in/Upload/Recruitment/Admit_Cards_for_the_post_of_Constable_Tech_&_Tradesmen_and_Pioneer_Examination_2026-174.pdf",
@@ -7552,7 +7716,7 @@ window.PORTAL_DATA = {
       "action_url": "https://apply.upessc.org/login",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Uttar Pradesh Education Service Selection Commission (UPESSC)",
       "source_url": "https://upessc.up.gov.in/",
       "pdf_url": "https://ssc.gov.in/",
@@ -7721,7 +7885,7 @@ window.PORTAL_DATA = {
       "action_url": "https://ibpsreg.ibps.in/crppoxvijun26/intcla_nove26/login.php?appid=df2c4d47a33e8a7ef438c4057fe33cc1",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Institute of Banking Personnel Selection (IBPS)",
       "source_url": "https://www.ibps.in/",
       "pdf_url": "https://www.ibps.in/wp-content/uploads/IMPORTANT-NOTICE_Edit_Window_28.07.26.pdf",
@@ -7928,7 +8092,7 @@ window.PORTAL_DATA = {
       "action_url": "https://upsssc.gov.in/upssscadmitcard/admitCard.aspx?ID=INTRIM",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Uttar Pradesh Subordinate Service Selection Commission (UPSSSC)",
       "source_url": "https://upsssc.gov.in/",
       "pdf_url": "https://upsssc.gov.in/ViewPdf.aspx?gNpENB7hIBMtmvANaxaQr8XCVFm5D3chJ09yEnvfB30=",
@@ -8172,7 +8336,7 @@ window.PORTAL_DATA = {
       "action_url": "https://ukssscrecruitment.in/UKSSSC_PAGES/Instructions.aspx",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Staff Selection Commission (SSC)",
       "source_url": "https://sssc.uk.gov.in/",
       "pdf_url": "https://cdnbbsr.s3waas.gov.in/s34ffd0e19d2069412274bd3025b0e176c/uploads/2026/12/202612011682249489.pdf",
@@ -8271,7 +8435,7 @@ window.PORTAL_DATA = {
       "action_url": "https://cdn3.digialm.com/EForms/configuredHtml/32912/102864/14v7jBxcoPI08LH2vw/login.html",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Supreme Court of India SCI",
       "source_url": "https://www.sci.gov.in/",
       "pdf_url": "https://cdnbbsr.s3waas.gov.in/s3ec0490f1f4972d133619a60c30f3559e/uploads/2026/10/2026101325.pdf",
@@ -8378,7 +8542,7 @@ window.PORTAL_DATA = {
       "action_url": "https://cdn3.digialm.com/EForms/configuredHtml/32912/103070/3vdM5J33Gl951V40kH/login.html",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Supreme Court of India SCI",
       "source_url": "https://www.sci.gov.in/",
       "pdf_url": "https://cdnbbsr.s3waas.gov.in/s3ec0490f1f4972d133619a60c30f3559e/uploads/2026/10/2026101664.pdf",
@@ -8475,7 +8639,7 @@ window.PORTAL_DATA = {
       "action_url": "https://hssc.gov.in/file/ac1f23cd-a1e2-1e66-81a2-331c4689001f/publicNotice",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Staff Selection Commission (SSC)",
       "source_url": "https://hssc.gov.in/",
       "pdf_url": "https://hssc.gov.in/file/ac1f23cd-a1e2-1e66-81a2-331c4689001f/publicNotice",
@@ -8595,7 +8759,7 @@ window.PORTAL_DATA = {
       "action_url": "https://hssc.gov.in/file/ac1f23cd-a1e2-1e66-81a2-331c4689001f/publicNotice",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Haryana Staff Selection Commission HSSC",
       "source_url": "https://hssc.gov.in/",
       "pdf_url": "https://hssc.gov.in/file/ac1f23cd-a1e2-1e66-81a2-331c4689001f/publicNotice",
@@ -8715,7 +8879,7 @@ window.PORTAL_DATA = {
       "action_url": "https://hppsconline.hp.gov.in/HPPSC/ApplicantRegistration/Home/Login",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Himachal Pradesh Public Service Commission (HPPSC)",
       "source_url": "https://hppsc.hp.gov.in/",
       "pdf_url": "https://hppsc.hp.gov.in/CommonControls/ViewCMSFile?qs=KI3gZ53zz1wSGo29lXLTBfw1DHezN8KfEg%2BrikZhi%2FLLqiZME0%2BQRfdkGlH8WWht0iKPkwyOq4mYhqswYrg1T3w0krHv2UpXnG2aLF9rk6c%3D",
@@ -8820,7 +8984,7 @@ window.PORTAL_DATA = {
       "action_url": "https://upsssc.gov.in//AllNotifications.aspx",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Uttar Pradesh Subordinate Service Selection Commission (UPSSSC)",
       "source_url": "https://upsssc.gov.in/",
       "pdf_url": "https://upsssc.gov.in/ViewPdf.aspx?Y4xbAdM1Qk3NFZsKvFUIS5GrgH7FqWWLlUWSnON7Kjw=",
@@ -8964,7 +9128,7 @@ window.PORTAL_DATA = {
       "action_url": "https://upsssc.gov.in//AllNotifications.aspx",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Uttar Pradesh Subordinate Service Selection Commission (UPSSSC)",
       "source_url": "https://upsssc.gov.in/",
       "pdf_url": "https://upsssc.gov.in/ViewPdf.aspx?Y4xbAdM1Qk3LVYO8KZLbg0TRB/mCKrGKQNGqrHViKeU=",
@@ -9753,11 +9917,11 @@ window.PORTAL_DATA = {
       "recruitment_id": null,
       "category": "ADMIT_CARD",
       "title": "Railway RRB NTPC 10+2 Under Graduate Exam Date 2026",
-      "tag": "New",
+      "tag": "Live",
       "action_url": "https://rrb.indianrailways.gov.in/-/image/1796730227276Tentative_schedule_notice_for_CBT_-1_under_CEN__07-2026__Hindi_(1).pdf/examsDocuments",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Railway Recruitment Boards (RRB)",
       "source_url": "https://www.rrbapply.gov.in/#/auth/landing",
       "pdf_url": "https://rrb.indianrailways.gov.in/-/image/1796730227276Tentative_schedule_notice_for_CBT_-1_under_CEN__07-2026__Hindi_(1).pdf/examsDocuments",
@@ -9924,7 +10088,7 @@ window.PORTAL_DATA = {
       "action_url": "https://www.india.gov.in/",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Central Board of Secondary Education (CBSE)",
       "source_url": "https://www.cbse.gov.in/cbsenew/cbse.html",
       "pdf_url": "https://www.cbse.gov.in/cbsenew/documents/KVS_NVS_Recruitment_2025_Press_Note_17082026.pdf",
@@ -10219,7 +10383,7 @@ window.PORTAL_DATA = {
       "action_url": "https://ibpsreg.ibps.in/ubijul26/oecla_aug26/login.php?appid=e86e69203d8c7f71a2897baeeb2fcd5c",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Government Recruitment Commission",
       "source_url": "https://www.unionbankofindia.bank.in/en/home",
       "pdf_url": "https://www.unionbankofindia.bank.in/pdf/qualified-candidates-in-online-written-examination-for-scale-ii-and-iii.pdf",
@@ -10328,7 +10492,7 @@ window.PORTAL_DATA = {
       "action_url": "https://bsf.gov.in/",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Border Security Force (BSF)",
       "source_url": "https://bsf.gov.in/",
       "pdf_url": "https://d3t79nicn48uzj.cloudfront.net/bsf/custom/1796360673.pdf",
@@ -10443,7 +10607,7 @@ window.PORTAL_DATA = {
       "action_url": "https://www.india.gov.in/",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "National Board of Examination (NBE)",
       "source_url": "https://natboard.edu.in/",
       "pdf_url": "https://natboard.edu.in/viewNotice.php?NBE=SE44bEQ1NkExaGdCcDRvL3pRYk0zUT09",
@@ -10583,7 +10747,7 @@ window.PORTAL_DATA = {
       "action_url": "https://www.india.gov.in/",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Bihar School Examination Board (BSEB)",
       "source_url": "https://biharboardonline.com/",
       "pdf_url": "https://bseh.org.in/uploads/files/31f4e20d09c588f2fd4356c6ecaf28ee.pdf",
@@ -10683,7 +10847,7 @@ window.PORTAL_DATA = {
       "action_url": "https://www.digialm.com/EForms/configuredHtml/1258/100936/login.html",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Government Recruitment Commission",
       "source_url": "https://cotcorp.org.in/",
       "pdf_url": "https://cotcorp.org.in/storage/recruitments-documents/recruitment_1792765489_Merit_list_dated_23102026_English.pdf",
@@ -10820,7 +10984,7 @@ window.PORTAL_DATA = {
       "action_url": "https://www.ibps.in/index.php/clerical-cadre-xvi/",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Institute of Banking Personnel Selection (IBPS)",
       "source_url": "https://www.ibps.in/",
       "pdf_url": "https://www.ibps.in/wp-content/uploads/Corrigendum-for-extension_CRP_CSA_XVI.pdf",
@@ -10946,7 +11110,7 @@ window.PORTAL_DATA = {
       "action_url": "https://www.india.gov.in/",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Government Recruitment Commission",
       "source_url": "https://www.india.gov.in/",
       "pdf_url": "https://www.india.gov.in/",
@@ -10978,7 +11142,7 @@ window.PORTAL_DATA = {
       "action_url": "https://ssc.gov.in/",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Staff Selection Commission (SSC)",
       "source_url": "https://upsssc.gov.in/",
       "pdf_url": "https://upsssc.gov.in/ViewPdf.aspx?3Fpv4yEMpLXa+3rBWLEtNMOj+x7Hm3NKmCdRxVL4Qyo=",
@@ -11157,7 +11321,7 @@ window.PORTAL_DATA = {
       "action_url": "https://www.india.gov.in/",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Government Recruitment Commission",
       "source_url": "http://www.ssbrectt.gov.in/default.aspx",
       "pdf_url": "https://www.india.gov.in/",
@@ -11366,7 +11530,7 @@ window.PORTAL_DATA = {
       "action_url": "https://upsssc.gov.in/",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Staff Selection Commission (SSC)",
       "source_url": "https://upsssc.gov.in/",
       "pdf_url": "https://upsssc.gov.in/",
@@ -11398,7 +11562,7 @@ window.PORTAL_DATA = {
       "action_url": "https://dsssb.delhi.gov.in/",
       "is_featured": 1,
       "featured_badge": "Hot",
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Delhi Subordinate Service Selection Board",
       "source_url": "http://dsssb.delhi.gov.in",
       "pdf_url": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/universal-tab/notice_no_394.pdf",
@@ -13214,7 +13378,7 @@ window.PORTAL_DATA = {
       "action_url": "https://www.biharsimultala.com/login",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Simultala Awasiya Vidyalaya SAV",
       "source_url": "https://savbihar.ac.in/",
       "pdf_url": "https://api.biharsimultala.com/files/others/boy-selected.pdf",
@@ -13358,7 +13522,7 @@ window.PORTAL_DATA = {
       "action_url": "https://www.joinindianarmy.nic.in/final-result.htm",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Join Indian Army",
       "source_url": "https://joinindianarmy.nic.in/",
       "pdf_url": "https://www.joinindianarmy.nic.in/final-result.htm",
@@ -13485,7 +13649,7 @@ window.PORTAL_DATA = {
       "action_url": "https://examinationservices.nic.in/JeeMaink2027/root/CandidateLogin.aspx?enc=Ei4cajBkK1gZSfgr53ImFVj34FesvYg1WX45sPjGXBr/RK0fiT9U+NCx0+00pns5",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "National Testing Agency NTA",
       "source_url": "https://jeemain.nta.nic.in/",
       "pdf_url": "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/11/20261127653356155.pdf",
@@ -13601,7 +13765,7 @@ window.PORTAL_DATA = {
       "action_url": "https://examinationservices.nic.in/ExamSys27/root/Home.aspx?enc=Ei4cajBkK1gZSfgr53ImFU3Rihn/LCw46teQC5bcj4oiu/CnFSdpnIlae3eSeer3",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "National Testing Agency NTA",
       "source_url": "https://cmat.nta.nic.in/",
       "pdf_url": "https://cdnbbsr.s3waas.gov.in/s3a381c2c35c9157f6b67fd07d5a200ae1/uploads/2026/11/202611231540740915.pdf",
@@ -13684,7 +13848,7 @@ window.PORTAL_DATA = {
       "action_url": "https://rrb.digialm.com//EForms/configuredHtml/1181/101565/login.html",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Container Corporation of India Limited (CONCOR)",
       "source_url": "https://www.concorindia.co.in/?lang=en",
       "pdf_url": "https://cms.concorindia.co.in:8000/uploads/cms/pdf/Asf6Xc3Mnw5BWdp_FinalAdvertisement-18thAug2026(Published).pdf",
@@ -13804,7 +13968,7 @@ window.PORTAL_DATA = {
       "action_url": "https://cdn.digialm.com//EForms/configuredHtml/772/101789/login.html",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "High Court of Madhya Pradesh (MPHC)",
       "source_url": "https://portal.mphc.gov.in/",
       "pdf_url": "https://portal.mphc.gov.in/PDF/web_pdf/RE/Notification%20alongwith%20Proposed%20Model%20Answer%20AG-III%20-2026.pdf",
@@ -13936,7 +14100,7 @@ window.PORTAL_DATA = {
       "action_url": "https://cdn.digialm.com/EForms/configuredHtml/1258/102944/9dlmYL0z4WFsfsU6zM/login.html",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Delhi Subordinate Services Selection Board (DSSSB)",
       "source_url": "http://dsssb.delhi.gov.in",
       "pdf_url": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/img_0001_10.pdf",
@@ -14496,7 +14660,7 @@ window.PORTAL_DATA = {
       "action_url": "https://upsssc.gov.in/upssscadmitcard/admitCard.aspx?ID=MAIN",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Uttar Pradesh Subordinate Service Selection Commission (UPSSSC)",
       "source_url": "https://upsssc.gov.in//default.aspx",
       "pdf_url": "https://drive.google.com/file/d/1vMp_jSfDltooG5h6SWrqo5uI-of9ocgt/view",
@@ -14655,7 +14819,7 @@ window.PORTAL_DATA = {
       "action_url": "https://upsssc.gov.in/upssscadmitcard/admitCard.aspx?ID=MAIN",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "UPSSSC Platoon Commander, Block Organizer",
       "source_url": "https://upessc.up.gov.in/",
       "pdf_url": "https://drive.google.com/file/d/1xfLR6cal2Qm5fY-dpc3sNTTxlpsuz4rK/view",
@@ -14819,7 +14983,7 @@ window.PORTAL_DATA = {
       "action_url": "https://subestenoasi2026.cbtexam.in/Candidate04F/ObjectionExistingUser.aspx",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Madhya Pradesh Employee Selection Board (MPESB)",
       "source_url": "https://esb.mp.gov.in/e_default.html",
       "pdf_url": "https://esb.mp.gov.in/Rulebooks/RB_2026/Steno_ASI_2026_Rulebook_17092026.pdf",
@@ -14928,7 +15092,7 @@ window.PORTAL_DATA = {
       "action_url": "https://www.upessc.net/ap042026qc/Login.aspx",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Uttar Pradesh Education Service Selection Commission (UPESSC)",
       "source_url": "https://upessc.up.gov.in/",
       "pdf_url": "https://upessc.up.gov.in/Notice/9009-0130-431e-566b-572c.pdf",
@@ -15338,7 +15502,7 @@ window.PORTAL_DATA = {
       "action_url": "https://bpsconline.bihar.gov.in/candidate/login",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Bihar Public Service Commission (BPSC)",
       "source_url": "https://bpsc.bihar.gov.in/",
       "pdf_url": "https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/AEDO-Advt-No.-16-2026_BPSC-20261126-d39c5b.pdf",
@@ -16570,7 +16734,7 @@ window.PORTAL_DATA = {
       "action_url": "https://cnr.nic.in/ExamDocumentsPortal/login?moduleId=60&appFormId=XaGK8MGVpU1xzsgqfNiewg%3D%3D&examAttempt=01",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "National Testing Agency (NTA)",
       "source_url": "https://csirnet.nta.nic.in/",
       "pdf_url": "https://cdnbbsr.s3waas.gov.in/s3efdf562ce2fb0ad460fd8e9d33e57f57/uploads/2026/11/20261120931917201.pdf",
@@ -16815,8 +16979,8 @@ window.PORTAL_DATA = {
       "tag": "New",
       "action_url": "https://examinationservices.nic.in/examsysctet/downloadadmitcard/LoginCTET.aspx?enc=Ei4cajBkK1gZSfgr53ImFfEytN2I3LFrLvNrMJcZJNmO/XE3+xNuu3rFt9agQvt0",
       "is_featured": 1,
-      "featured_badge": "Live",
-      "created_at": "2026-12-10 12:00:22",
+      "featured_badge": "Hot",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Central Board of Secondary Education (CBSE)",
       "source_url": "https://ctet.nic.in/",
       "pdf_url": "https://cdnbbsr.s3waas.gov.in/s3443dec3062d0286986e21dc0631734c9/uploads/2026/09/20260914325514446.pdf",
@@ -17009,7 +17173,7 @@ window.PORTAL_DATA = {
       "action_url": "https://uppsc.up.nic.in/CandidatePages/Advertismentwise_DownloadDocument.aspx?inptprmtr=ac",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Uttar Pradesh Public Service Commission UPPSC",
       "source_url": "https://uppsc.up.nic.in/",
       "pdf_url": "https://uppsc.up.nic.in/Open_PDF_DB.aspx?I4PnQ0tBagldjThZjoT+RsnWHAqahrS4",
@@ -17159,11 +17323,11 @@ window.PORTAL_DATA = {
       "recruitment_id": null,
       "category": "ADMIT_CARD",
       "title": "Allahabad High Court RO / ARO, Computer Assistant Admit Card 2026",
-      "tag": "Live",
+      "tag": "Direct",
       "action_url": "https://cdn.digialm.com/EForms/configuredHtml/970/103540/IKuiiRXVDxSIXpGK42/login.html",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Allahabad High Court",
       "source_url": "https://www.allahabadhighcourt.in/",
       "pdf_url": "https://allahabadhighcourt.in/event/event_27753_04-12-2026.pdf",
@@ -17710,7 +17874,7 @@ window.PORTAL_DATA = {
       "action_url": "https://cnr.nic.in/ExamDocumentsPortal/login?moduleId=06&appFormId=rdUmL6PNexWcC3CaEX87Ig%3D%3D&examAttempt=01",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "National Testing Agency NTA Rashtriya Military School Common Entrance Test (RMS CET)",
       "source_url": "https://exams.nta.nic.in/rmscet/",
       "pdf_url": "https://cdnbbsr.s3waas.gov.in/s388a839f2f6f1427879fc33ee4acf4f66/uploads/2026/12/20261208967057101.pdf",
@@ -17964,7 +18128,7 @@ window.PORTAL_DATA = {
       "action_url": "https://rpsc.rajasthan.gov.in/admitcardnew?Pie=RAS_PRE_2026",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Rajasthan Public Service Commission",
       "source_url": "https://rpsc.rajasthan.gov.in/advertisements",
       "pdf_url": "https://rpsc.rajasthan.gov.in/Static/PressNotes/9A68E694-81CD-47AB-8458-766D4D829EBB.pdf",
@@ -18246,7 +18410,7 @@ window.PORTAL_DATA = {
       "action_url": "https://www.india.gov.in/",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Railway Recruitment Boards (RRB)",
       "source_url": "https://www.rrbapply.gov.in/#/auth/landing",
       "pdf_url": "https://www.india.gov.in/",
@@ -18391,7 +18555,7 @@ window.PORTAL_DATA = {
       "action_url": "https://examinationservices.nic.in/AdmitCardServicex27/Admitcardview/Login?enc=LH/Iqy2lIvm6yfwjd7BOsFwajUDamFOqMZTiUcfMqmg=",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "National Testing Agency (NTA)",
       "source_url": "https://ugcnet.nta.nic.in/",
       "pdf_url": "https://cdnbbsr.s3waas.gov.in/s301eee509ee2f68dc6014898c309e86bf/uploads/2026/12/20261208672015002.pdf",
@@ -18819,7 +18983,7 @@ window.PORTAL_DATA = {
       "action_url": "https://ibpsreg.ibps.in/rrvunljun26/joecla_nov26/downloadstart.php",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Government Recruitment Commission",
       "source_url": "https://energy.rajasthan.gov.in/",
       "pdf_url": "https://jankalyanfile.rajasthan.gov.in/WebMyWayFiles/DepartmentMaster/183/2026/Oct/30409/183c9350bd1-0990-44ea-b75f-f5ab6dc473c0.pdf",
@@ -20022,7 +20186,7 @@ window.PORTAL_DATA = {
       "action_url": "https://ssc.gov.in/login",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Staff Selection Commission SSC",
       "source_url": "https://ssc.gov.in/",
       "pdf_url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/notice_23112026.pdf",
@@ -20152,7 +20316,7 @@ window.PORTAL_DATA = {
       "action_url": "https://esb.mp.gov.in/tacs/tac_2026/PCRT_TAC26/default_tac.htm",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Madhya Pradesh Employee Selection Board (MPESB)",
       "source_url": "https://esb.mp.gov.in/e_default.html",
       "pdf_url": "https://esb.mp.gov.in/Rulebooks/RB_2026/PCRT_2026_NOTICE_ExamDATEChange_23112026.pdf",
@@ -20417,7 +20581,7 @@ window.PORTAL_DATA = {
       "action_url": "https://apply.upessc.org/login",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Uttar Pradesh Education Service Selection Commission (UPESSC)",
       "source_url": "https://upessc.up.gov.in/",
       "pdf_url": "https://www.upessc.up.gov.in/Notice/7d40-9825-44f9-3ff9-66b7.pdf",
@@ -21341,7 +21505,7 @@ window.PORTAL_DATA = {
       "action_url": "https://ibpsreg.ibps.in/crpspxvimy26/rstfa_dece26/login.php?appid=1bd91b91e0149ce2829532bed6e2e499",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Institute of Banking Personnel Selection (IBPS)",
       "source_url": "https://www.ibps.in/",
       "pdf_url": "https://www.ibps.in/wp-content/uploads/IMPORTANT-NOTICE_Edit_Window_28.07.26.pdf",
@@ -21548,7 +21712,7 @@ window.PORTAL_DATA = {
       "action_url": "https://upsssc.gov.in/ResultsDire.aspx",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Uttar Pradesh Subordinate Service Selection Commission (UPSSSC)",
       "source_url": "http://upsssc.gov.in/Default.aspx",
       "pdf_url": "https://upsssc.gov.in//ViewPdf.aspx?fLOxCwysx4IsP0rZdPoEsYfd1JDQJayXi2fuxP4aZRY=",
@@ -21757,7 +21921,7 @@ window.PORTAL_DATA = {
       "action_url": "https://sbi.bank.in/web/careers/ja-spldrive-pre-2026",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "State Bank of India SBI",
       "source_url": "https://sbi.bank.in/",
       "pdf_url": "https://sbi.bank.in/webfiles/uploads/files_2627/11/Junior_Associates-SPLDRIVE-2025-26-RESULT-15_FORMAT.pdf",
@@ -21914,7 +22078,7 @@ window.PORTAL_DATA = {
       "action_url": "https://www.india.gov.in/",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "State Bank of India (SBI)",
       "source_url": "https://www.india.gov.in/",
       "pdf_url": "https://www.india.gov.in/",
@@ -21946,7 +22110,7 @@ window.PORTAL_DATA = {
       "action_url": "https://recruitment.rajasthan.gov.in/rectlogingetadmitcard",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Rajasthan Public Service Commission (RPSC)",
       "source_url": "https://rpsc.rajasthan.gov.in/news",
       "pdf_url": "https://rpsc.rajasthan.gov.in/Static/Result/6411D187FEEC42308AFD4ED5B272E0CD.pdf",
@@ -22215,7 +22379,7 @@ window.PORTAL_DATA = {
       "action_url": "https://recruitment.rajasthan.gov.in/postdetailgetresultservlet",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "University of Kota Rajasthan",
       "source_url": "https://uok.ac.in/category.php?catid=89&pageid=721&page=SET%20Examination%202026",
       "pdf_url": "https://uok.ac.in/pdf/set2026/UOK_SET_RESULT_2026.pdf",
@@ -22421,7 +22585,7 @@ window.PORTAL_DATA = {
       "action_url": "https://upsssc.gov.in/Online_App/Results.aspx?ID=175&Result_Type=M&Exam_Code=5&Advt_Code=572&Dept_Code=603&Post_Code=1&OnlyIntview=No",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Uttar Pradesh Subordinate Service Selection Commission (UPSSSC)",
       "source_url": "https://upsssc.gov.in/",
       "pdf_url": "https://upsssc.gov.in/ViewPdf.aspx?QFHwbPyQvtrT3ahL7W5OPZiHo3iNYA1tTbj4St3Oim8=",
@@ -22665,7 +22829,7 @@ window.PORTAL_DATA = {
       "action_url": "https://bpsc.bihar.gov.in/",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Bihar Public Service Commission (BPSC)",
       "source_url": "https://bpsc.bihar.gov.in/",
       "pdf_url": "https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/Results-Written-382025-Dist.-Statistical-Officer_BPSC-20260810-bfsp83.pdf",
@@ -22774,7 +22938,7 @@ window.PORTAL_DATA = {
       "action_url": "http://ibpsreg.ibps.in/nicljul26/scddb_nov26/login.php?appid=89dab2b8f5b52942ff792b773cb40eaf",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "National Insurance Company Limited (NICL)",
       "source_url": "https://nationalinsurance.nic.co.in/",
       "pdf_url": "https://nationalinsurance.nic.co.in/sites/default/files/2026-10/List%20of%20Roll%20Numbers%20of%20Provisionally%20Shortlisted%20Candidates.pdf",
@@ -23159,7 +23323,7 @@ window.PORTAL_DATA = {
       "action_url": "https://upsssc.gov.in/ResultsDire.aspx",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Uttar Pradesh Subordinate Service Selection Commission (UPSSSC)",
       "source_url": "https://upsssc.gov.in/",
       "pdf_url": "https://upsssc.gov.in/ViewPdf.aspx?odSdC9yivdTZ7KPFboEmQU/4B64bR1hafjFNjRKraZ4=",
@@ -23789,8 +23953,8 @@ window.PORTAL_DATA = {
       "source_portal": "Uttar Pradesh Subordinate Service Selection Commission (UPSSSC)",
       "source_url": "https://upsssc.gov.in/",
       "pdf_url": "https://upsssc.gov.in//ViewPdf.aspx?APVifkSIbpLnTocGqeeI4kEOXU/XE3awkeAfWdv5x2Q=",
-      "qualification_level": "Medical / Nursing",
-      "sector": "Central Govt",
+      "qualification_level": "Graduate",
+      "sector": "State",
       "state": "Uttar Pradesh",
       "registration_url": "https://upsssc.gov.in/",
       "login_url": "https://upsssc.gov.in/ResultsDire.aspx",
@@ -24053,7 +24217,7 @@ window.PORTAL_DATA = {
       "action_url": "https://avs.upbocw.in/",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Government Recruitment Commission",
       "source_url": "https://prayagraj.nic.in/",
       "pdf_url": "https://www.india.gov.in/",
@@ -24805,7 +24969,7 @@ window.PORTAL_DATA = {
       "action_url": "https://www.upessc.net/specialTETresultsnov2026/Login.aspx",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Uttar Pradesh Education Service Selection Commission (UPESSC)",
       "source_url": "https://upessc.up.gov.in/",
       "pdf_url": "https://upessc.up.gov.in/Notice/fb6e-2112-4a1d-b1d7-22f8.pdf",
@@ -25218,7 +25382,7 @@ window.PORTAL_DATA = {
       "action_url": "https://examinationservices.nic.in/ExamSys27/root/Home.aspx?enc=Ei4cajBkK1gZSfgr53ImFbmsWIFp8cP+EcNin38f52oS3UsiWAPZA/Er8UiK3Jum",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "National Testing Agency (NTA)",
       "source_url": "https://exams.nta.nic.in/shreshta/",
       "pdf_url": "https://cdnbbsr.s3waas.gov.in/s388a839f2f6f1427879fc33ee4acf4f66/uploads/2026/11/202611142125034006.pdf",
@@ -25314,7 +25478,7 @@ window.PORTAL_DATA = {
       "action_url": "https://examinationservices.nic.in/ExamSys27/root/CandidateLogin.aspx?enc=Ei4cajBkK1gZSfgr53ImFeJo/GYzQNCJSjiL7nIGKIwiAxh45fzHSO4Rk3U/r1Gx",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "National Testing Agency NTA",
       "source_url": "https://exams.nta.nic.in/niftee/",
       "pdf_url": "https://cdnbbsr.s3waas.gov.in/s388a839f2f6f1427879fc33ee4acf4f66/uploads/2026/11/20261114479976305.pdf",
@@ -25421,7 +25585,7 @@ window.PORTAL_DATA = {
       "action_url": "https://examinationservices.nic.in/ExamSys27/root/Home.aspx?enc=Ei4cajBkK1gZSfgr53ImFfIReqOof7MN8tkaESfXyg/s7G78rXRxW2Yu2swQwi3h",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "National Testing Agency (NTA)",
       "source_url": "https://exams.nta.nic.in/acccee/",
       "pdf_url": "https://cdnbbsr.s3waas.gov.in/s388a839f2f6f1427879fc33ee4acf4f66/uploads/2026/12/202612022037761754.pdf",
@@ -25527,7 +25691,7 @@ window.PORTAL_DATA = {
       "action_url": "https://examinationservices.nic.in/ExamSys27/root/CandidateLogin.aspx?enc=Ei4cajBkK1gZSfgr53ImFW8P1Xap7O/lqTK2sIa/rRALVvvLMEYCALOMg/Z5nuRz",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "National Testing Agency (NTA)",
       "source_url": "https://exams.nta.nic.in/sainik-school-society/",
       "pdf_url": "https://nta.ac.in/Download/Notice/Notice_20261210140310.pdf",
@@ -25656,7 +25820,7 @@ window.PORTAL_DATA = {
       "action_url": "https://aibe.digivarsity.online/WebApp/Forms/UserAuthentication.aspx",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "All India Bar Examination AIBE 22nd",
       "source_url": "https://www.allindiabarexamination.com/",
       "pdf_url": "https://aibe.digivarsity.online/NoticeFiles/Objection/AIBE-XXII/Provisonal_AnswerKeys.pdf",
@@ -25865,7 +26029,7 @@ window.PORTAL_DATA = {
       "action_url": "https://scholarship.up.gov.in/Popup.aspx",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "UP SWD Social Welfare Department, Uttar Pradesh",
       "source_url": "https://scholarship.up.gov.in/",
       "pdf_url": "https://scholarship.up.gov.in/pdfs/92-2026-1940-26-3-2026-1513982%20Mail.pdf",
@@ -25991,7 +26155,7 @@ window.PORTAL_DATA = {
       "action_url": "https://goaps.iitm.ac.in/login",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Indian Institute of Technology IIT Madras",
       "source_url": "https://gate2027.iitm.ac.in/",
       "pdf_url": "https://gate2027.iitm.ac.in/static/doc/IB/GATE2027-IB_v1.pdf",
@@ -26090,7 +26254,7 @@ window.PORTAL_DATA = {
       "action_url": "https://jam.iitkgp.ac.in/index.html",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Indian Institute of Technology IIT Kharagpur",
       "source_url": "https://jam.iitkgp.ac.in/",
       "pdf_url": "https://jam.iitkgp.ac.in/docs/Info_Brochure.pdf",
@@ -26183,7 +26347,7 @@ window.PORTAL_DATA = {
       "action_url": "https://uprtouphd.co.in/api/phdentrance/",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Government Recruitment Commission",
       "source_url": "https://uprtou.ac.in/",
       "pdf_url": "https://uprtouphd.co.in/api/phdentrance/phd_Info_brochure_2026-27.pdf",
@@ -26270,7 +26434,7 @@ window.PORTAL_DATA = {
       "action_url": "https://iimcat.ac.in/",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "IIM Indian Institute of Management IIM",
       "source_url": "https://iimcat.ac.in/",
       "pdf_url": "https://g03.tcsion.com//per/g03/pub/726/EForms/image/ImageDocUpload/71161/7/2002639871.pdf",
@@ -26380,7 +26544,7 @@ window.PORTAL_DATA = {
       "action_url": "https://sletregistration.cbrt.co.in/",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Bihar School Examination Board (BSEB)",
       "source_url": "https://biharboardonline.com/",
       "pdf_url": "https://www.india.gov.in/",
@@ -26476,7 +26640,7 @@ window.PORTAL_DATA = {
       "action_url": "https://examinationservices.nic.in/ExamSys26Part2/Root/Home.aspx?enc=Ei4cajBkK1gZSfgr53ImFQBut9oTMxhETt9bNm6zcP2ghS+a59eor30/A5h2io4z",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "National Testing Agency (NTA)",
       "source_url": "https://exams.nta.nic.in/",
       "pdf_url": "https://cdnbbsr.s3waas.gov.in/s388a839f2f6f1427879fc33ee4acf4f66/uploads/2026/11/202611301546907231.pdf",
@@ -26612,7 +26776,7 @@ window.PORTAL_DATA = {
       "action_url": "https://aupravesh2026.cbtexam.in/Home/Applicationform.aspx",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Government Recruitment Commission",
       "source_url": "https://allduniv.ac.in/",
       "pdf_url": "https://allduniv.ac.in/upload/file_collection/PhD%20Admission%20Brochure-2026.pdf",
@@ -26701,7 +26865,7 @@ window.PORTAL_DATA = {
       "action_url": "https://updeled.gov.in/Registration/DReghomeD.aspx",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Government Recruitment Commission",
       "source_url": "https://updeled.gov.in/",
       "pdf_url": "https://updeled.gov.in/PDFFile/Press_Release_07082026.pdf",
@@ -26841,7 +27005,7 @@ window.PORTAL_DATA = {
       "action_url": "https://cbseitms.rcil.gov.in/nvs/Index/Registration",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Jawahar Navodaya Vidyalaya JNV",
       "source_url": "https://cbseitms.rcil.gov.in/nvs/",
       "pdf_url": "https://cbseitms.rcil.gov.in/nvs/assets/pdf/Final_Prospectus_2027.pdf",
@@ -26936,7 +27100,7 @@ window.PORTAL_DATA = {
       "action_url": "https://examinationservices.nic.in/neetc2026/root/Home.aspx?enc=Ei4cajBkK1gZSfgr53ImFcFR+natXIEjJ1rCf6DMgOr0FO08ClwO9m4YYQvMGcVT",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "National Testing Agency NTA",
       "source_url": "https://mcc.nic.in/ug-medical-counselling/",
       "pdf_url": "https://cdnbbsr.s3waas.gov.in/s3e0f7a4d0ef9b84b83b693bbf3feb8e6e/uploads/2026/08/20260801170630.pdf",
@@ -27381,7 +27545,7 @@ window.PORTAL_DATA = {
       "action_url": "https://www.biharsimultala.com/login",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Simultala Awasiya Vidyalaya SAV",
       "source_url": "https://savbihar.ac.in/",
       "pdf_url": "https://d1jc693cg4vn2g.cloudfront.net/simultala-sixth/simultala-6-noti-18-08-26.pdf",
@@ -27525,7 +27689,7 @@ window.PORTAL_DATA = {
       "action_url": "https://admissionscvtup.in/apps/frmTraineeRegistration.aspx",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "State Council for Vocational Training, UP",
       "source_url": "https://scvtup.in/en",
       "pdf_url": "https://admissionscvtup.in/allotmentresult/General/FrmchkAllotedStudent.aspx",
@@ -27637,7 +27801,7 @@ window.PORTAL_DATA = {
       "action_url": "https://consortiumofnlus.ac.in/clat-2027/",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Consortium of National Law Universities",
       "source_url": "https://consortiumofnlus.ac.in/",
       "pdf_url": "https://s3.ap-south-1.amazonaws.com/files2027.consortiumofnlus.ac.in/sites/consortiumofnlus.ac.in/entity-uploads/notification/attachment/Attachment_e45ec3b79ed04b9889e77c41536e429c_84196.pdf",
@@ -27802,7 +27966,7 @@ window.PORTAL_DATA = {
       "action_url": "https://uppsc.up.nic.in/",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Uttar Pradesh Public Service Commission UPPSC",
       "source_url": "https://uppsc.up.nic.in/",
       "pdf_url": "https://www.india.gov.in/",
@@ -27906,7 +28070,7 @@ window.PORTAL_DATA = {
       "action_url": "https://upsssc.gov.in/Interface/Pet_Applicant_Login.aspx?XypFBQE4iV1c253zIzQf/1bfpwtafzhKkoX7oscb7lw=",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Uttar Pradesh Subordinate Service Selection Commission (UPSSSC)",
       "source_url": "https://upsssc.gov.in/",
       "pdf_url": "https://ssc.gov.in/",
@@ -28025,7 +28189,7 @@ window.PORTAL_DATA = {
       "action_url": "https://apply.upessc.org/login",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Uttar Pradesh Education Service Selection Commission (UPESSC)",
       "source_url": "https://upessc.up.gov.in/",
       "pdf_url": "https://www.upessc.up.gov.in/Notice/7d40-9825-44f9-3ff9-66b7.pdf",
@@ -28389,7 +28553,7 @@ window.PORTAL_DATA = {
       "action_url": "https://ssc.gov.in/login",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Staff Selection Commission SSC",
       "source_url": "https://ssc.gov.in/",
       "pdf_url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/notice_23112026.pdf",
@@ -28519,7 +28683,7 @@ window.PORTAL_DATA = {
       "action_url": "https://ssc.gov.in/login",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Staff Selection Commission SSC",
       "source_url": "https://ssc.gov.in/",
       "pdf_url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/JE_Telecommunication_tentative_answer%20key_09122026.pdf",
@@ -28709,7 +28873,7 @@ window.PORTAL_DATA = {
       "action_url": "https://upessc.up.gov.in/",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Staff Selection Commission (SSC)",
       "source_url": "https://upessc.up.gov.in/",
       "pdf_url": "https://ssc.gov.in/",
@@ -28789,7 +28953,7 @@ window.PORTAL_DATA = {
       "action_url": "https://upsssc.gov.in/",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Uttar Pradesh Subordinate Service Selection Commission (UPSSSC)",
       "source_url": "https://upsssc.gov.in/",
       "pdf_url": "https://upsssc.gov.in/ViewPdf.aspx?F8Dh6e4k/8WAfA+y6hhRGOBu1wa/ODBNqBcEvU5JpvI=",
@@ -28928,7 +29092,7 @@ window.PORTAL_DATA = {
       "action_url": "https://upsssc.gov.in/AllNotifications.aspx",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Uttar Pradesh Subordinate Service Selection Commission (UPSSSC)",
       "source_url": "https://upsssc.gov.in/",
       "pdf_url": "https://upsssc.gov.in/ViewPdf.aspx?F8Dh6e4k/8VSvZjGtY8DefrgJvyMPq/fzvK8R1tQ/b8=",
@@ -29067,7 +29231,7 @@ window.PORTAL_DATA = {
       "action_url": "https://upsssc.gov.in//AllNotifications.aspx",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Uttar Pradesh Subordinate Service Selection Commission (UPSSSC)",
       "source_url": "https://upsssc.gov.in/",
       "pdf_url": "https://upsssc.gov.in/ViewPdf.aspx?sW91nE7NciLdHO1e8e0+/nDq8f/eUYUtQ+d+3wwM2mw=",
@@ -29256,7 +29420,7 @@ window.PORTAL_DATA = {
       "action_url": "https://upessc.up.gov.in/",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Uttar Pradesh Education Service Selection Commission (UPESSC)",
       "source_url": "https://upessc.up.gov.in/",
       "pdf_url": "https://upessc.up.gov.in/",
@@ -29656,7 +29820,7 @@ window.PORTAL_DATA = {
       "action_url": "https://upsssc.gov.in/Online_App/SearchRefNo.aspx",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Uttar Pradesh Subordinate Service Selection Commission (UPSSSC)",
       "source_url": "https://upsssc.gov.in/",
       "pdf_url": "https://upsssc.gov.in//ViewPdf.aspx?TkC8ZsZcTGug9kOyEK2hNa1dulW7i8MRKIUh0C2a+UY=",
@@ -29945,7 +30109,7 @@ window.PORTAL_DATA = {
       "action_url": "https://consortiumofnlus.ac.in/clat-2027/",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Consortium of National Law Universities",
       "source_url": "https://consortiumofnlus.ac.in/",
       "pdf_url": "https://s3.ap-south-1.amazonaws.com/files2027.consortiumofnlus.ac.in/sites/consortiumofnlus.ac.in/entity-uploads/notification/attachment/Attachment_e45ec3b79ed04b9889e77c41536e429c_84196.pdf",
@@ -30110,7 +30274,7 @@ window.PORTAL_DATA = {
       "action_url": "https://principalhe.upessc.org/otr/",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Uttar Pradesh Education Service Selection Commission UPESSC",
       "source_url": "https://upessc.up.gov.in/",
       "pdf_url": "https://upessc.up.gov.in/Notice/6d11-84f1-45db-c3a5-6f3c.pdf",
@@ -30275,7 +30439,7 @@ window.PORTAL_DATA = {
       "action_url": "https://bit.ly/3sJgPmO",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Uttar Pradesh Subordinate Service Selection Commission (UPSSSC)",
       "source_url": "http://upsssc.gov.in/Default.aspx",
       "pdf_url": "https://upsssc.gov.in//ViewPdf.aspx?qs4jfxk1AT7h9/b/e9nM4SXA6Kysnc2R0gwiRtPemMU=",
@@ -30464,7 +30628,7 @@ window.PORTAL_DATA = {
       "action_url": "https://sso.rajasthan.gov.in/",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Rajasthan Staff Selection Board (RSSB)",
       "source_url": "https://rssb.rajasthan.gov.in/",
       "pdf_url": "https://www.india.gov.in/",
@@ -30564,7 +30728,7 @@ window.PORTAL_DATA = {
       "action_url": "https://cdn.digialm.com/EForms/configuredHtml/970/103300/0y8mziEd1Eo3Ftg5pK/login.html",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "High Court of Judicature at Allahabad",
       "source_url": "https://www.allahabadhighcourt.in/",
       "pdf_url": "https://www.allahabadhighcourt.in/event/event_27613_20-11-2026.pdf",
@@ -30694,7 +30858,7 @@ window.PORTAL_DATA = {
       "action_url": "https://ssc.gov.in/login",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Staff Selection Commission SSC",
       "source_url": "https://ssc.gov.in/",
       "pdf_url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/JE_Telecommunication_tentative_answer%20key_09122026.pdf",
@@ -32949,7 +33113,7 @@ window.PORTAL_DATA = {
       "action_url": "https://ssc.gov.in/",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Uttar Pradesh Subordinate Service Selection Commission (UPSSSC)",
       "source_url": "http://upsssc.gov.in/Default.aspx",
       "pdf_url": "https://drive.google.com/file/d/1m-NpfwvfkSTdh7B-wMbcN-ib5gku4Oyc/view",
@@ -34066,7 +34230,7 @@ window.PORTAL_DATA = {
       "action_url": "https://uppsc.up.nic.in/",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Uttar Pradesh Public Service Commission UPPSC",
       "source_url": "https://uppsc.up.nic.in/",
       "pdf_url": "https://www.india.gov.in/",
@@ -34170,7 +34334,7 @@ window.PORTAL_DATA = {
       "action_url": "https://apply.upessc.org/register",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Uttar Pradesh Education Service Selection Commission (UPESSC)",
       "source_url": "https://upessc.up.gov.in/",
       "pdf_url": "https://upessc.up.gov.in/Notice/3b60-2875-44ae-ea9b-0d5f.pdf",
@@ -34370,7 +34534,7 @@ window.PORTAL_DATA = {
       "action_url": "https://apps.cbexams.com/AsrbT3T4jkljReg2026/Default.aspx",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "The Agricultural Scientists Recruitment Board (ASRB) (ICAR)",
       "source_url": "https://asrb.gov.in/",
       "pdf_url": "https://asrb.gov.in/asset/pdf/netSyllabus/T3T4%20Syllabus.pdf",
@@ -34697,7 +34861,7 @@ window.PORTAL_DATA = {
       "action_url": "https://ukssscrecruitment.in/",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Staff Selection Commission (SSC)",
       "source_url": "https://sssc.uk.gov.in/",
       "pdf_url": "https://cdnbbsr.s3waas.gov.in/s34ffd0e19d2069412274bd3025b0e176c/uploads/2026/12/20261204656404950.pdf",
@@ -34883,7 +35047,7 @@ window.PORTAL_DATA = {
       "action_url": "https://upsssc.gov.in/Interface/Pet_Applicant_Login.aspx?XypFBQE4iV1c253zIzQf/1bfpwtafzhKkoX7oscb7lw=",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Uttar Pradesh Subordinate Service Selection Commission (UPSSSC)",
       "source_url": "https://upsssc.gov.in/",
       "pdf_url": "https://ssc.gov.in/",
@@ -43765,11 +43929,10 @@ window.PORTAL_DATA = {
       "qualification_level": "Graduate",
       "sector": "Central",
       "state": "Delhi",
-      "registration_url": "",
-      "login_url": "",
-      "cutoff_pdf_url": "",
-      "slug": "delhi-high-court-senior-personal-assistant-spa-pa-stage-ii-skill-test",
-      "meta": {}
+      "registration_url": null,
+      "login_url": null,
+      "cutoff_pdf_url": null,
+      "slug": "delhi-high-court-senior-personal-assistant-spa-pa-stage-ii-skill-test"
     },
     {
       "id": 282,
@@ -43787,11 +43950,10 @@ window.PORTAL_DATA = {
       "qualification_level": "12th/Graduate",
       "sector": "Teaching",
       "state": "All India",
-      "registration_url": "",
-      "login_url": "",
-      "cutoff_pdf_url": "",
-      "slug": "cbse-central-teacher-eligibility-test-ctet-december-2026-paper-i-ii-ex",
-      "meta": {}
+      "registration_url": null,
+      "login_url": null,
+      "cutoff_pdf_url": null,
+      "slug": "cbse-central-teacher-eligibility-test-ctet-december-2026-paper-i-ii-ex"
     },
     {
       "id": 281,
@@ -43809,11 +43971,10 @@ window.PORTAL_DATA = {
       "qualification_level": "Graduate",
       "sector": "State",
       "state": "Rajasthan",
-      "registration_url": "",
-      "login_url": "",
-      "cutoff_pdf_url": "",
-      "slug": "rajasthan-rsmssb-patwari-vdo-junior-instructor-final-result-cutoff-mar",
-      "meta": {}
+      "registration_url": null,
+      "login_url": null,
+      "cutoff_pdf_url": null,
+      "slug": "rajasthan-rsmssb-patwari-vdo-junior-instructor-final-result-cutoff-mar"
     },
     {
       "id": 280,
@@ -43831,11 +43992,10 @@ window.PORTAL_DATA = {
       "qualification_level": "10th/12th",
       "sector": "Defence",
       "state": "All India",
-      "registration_url": "",
-      "login_url": "",
-      "cutoff_pdf_url": "",
-      "slug": "indian-army-technical-entry-scheme-tes-56-tgc-143-shortlisted-cutoff-s",
-      "meta": {}
+      "registration_url": null,
+      "login_url": null,
+      "cutoff_pdf_url": null,
+      "slug": "indian-army-technical-entry-scheme-tes-56-tgc-143-shortlisted-cutoff-s"
     },
     {
       "id": 279,
@@ -43853,11 +44013,10 @@ window.PORTAL_DATA = {
       "qualification_level": "10th/12th",
       "sector": "Defence",
       "state": "All India",
-      "registration_url": "",
-      "login_url": "",
-      "cutoff_pdf_url": "",
-      "slug": "indian-navy-agniveer-ssr-mr-01-2027-batch-online-form-stage-i-exam-dat",
-      "meta": {}
+      "registration_url": null,
+      "login_url": null,
+      "cutoff_pdf_url": null,
+      "slug": "indian-navy-agniveer-ssr-mr-01-2027-batch-online-form-stage-i-exam-dat"
     },
     {
       "id": 278,
@@ -43875,11 +44034,10 @@ window.PORTAL_DATA = {
       "qualification_level": "Graduate",
       "sector": "State",
       "state": "All India",
-      "registration_url": "",
-      "login_url": "",
-      "cutoff_pdf_url": "",
-      "slug": "ukpsc-lower-pcs-naib-tehsildar-deputy-jailor-2026-official-notificatio",
-      "meta": {}
+      "registration_url": null,
+      "login_url": null,
+      "cutoff_pdf_url": null,
+      "slug": "ukpsc-lower-pcs-naib-tehsildar-deputy-jailor-2026-official-notificatio"
     },
     {
       "id": 277,
@@ -43897,11 +44055,10 @@ window.PORTAL_DATA = {
       "qualification_level": "12th/Graduate",
       "sector": "State",
       "state": "Madhya Pradesh",
-      "registration_url": "",
-      "login_url": "",
-      "cutoff_pdf_url": "",
-      "slug": "mppsc-state-service-examination-sse-2026-prelims-answer-key-objection",
-      "meta": {}
+      "registration_url": null,
+      "login_url": null,
+      "cutoff_pdf_url": null,
+      "slug": "mppsc-state-service-examination-sse-2026-prelims-answer-key-objection"
     },
     {
       "id": 276,
@@ -43919,11 +44076,10 @@ window.PORTAL_DATA = {
       "qualification_level": "Graduate",
       "sector": "State",
       "state": "Bihar",
-      "registration_url": "",
-      "login_url": "",
-      "cutoff_pdf_url": "",
-      "slug": "bihar-police-sub-inspector-daroga-prohibition-vigilance-mains-result-2",
-      "meta": {}
+      "registration_url": null,
+      "login_url": null,
+      "cutoff_pdf_url": null,
+      "slug": "bihar-police-sub-inspector-daroga-prohibition-vigilance-mains-result-2"
     },
     {
       "id": 275,
@@ -43941,11 +44097,10 @@ window.PORTAL_DATA = {
       "qualification_level": "Graduate",
       "sector": "State",
       "state": "Bihar",
-      "registration_url": "",
-      "login_url": "",
-      "cutoff_pdf_url": "",
-      "slug": "bihar-police-constable-21-391-posts-physical-efficiency-test-pet-admit",
-      "meta": {}
+      "registration_url": null,
+      "login_url": null,
+      "cutoff_pdf_url": null,
+      "slug": "bihar-police-constable-21-391-posts-physical-efficiency-test-pet-admit"
     },
     {
       "id": 274,
@@ -43963,11 +44118,10 @@ window.PORTAL_DATA = {
       "qualification_level": "Graduate",
       "sector": "Banking",
       "state": "All India",
-      "registration_url": "",
-      "login_url": "",
-      "cutoff_pdf_url": "",
-      "slug": "lic-assistant-administrative-officer-aao-ado-2026-notification-1-250-p",
-      "meta": {}
+      "registration_url": null,
+      "login_url": null,
+      "cutoff_pdf_url": null,
+      "slug": "lic-assistant-administrative-officer-aao-ado-2026-notification-1-250-p"
     },
     {
       "id": 273,
@@ -43985,11 +44139,10 @@ window.PORTAL_DATA = {
       "qualification_level": "Graduate",
       "sector": "Banking",
       "state": "All India",
-      "registration_url": "",
-      "login_url": "",
-      "cutoff_pdf_url": "",
-      "slug": "nabard-assistant-manager-grade-a-rdbs-rajbhasha-prelims-result-2026",
-      "meta": {}
+      "registration_url": null,
+      "login_url": null,
+      "cutoff_pdf_url": null,
+      "slug": "nabard-assistant-manager-grade-a-rdbs-rajbhasha-prelims-result-2026"
     },
     {
       "id": 272,
@@ -44007,11 +44160,10 @@ window.PORTAL_DATA = {
       "qualification_level": "Graduate",
       "sector": "Central",
       "state": "All India",
-      "registration_url": "",
-      "login_url": "",
-      "cutoff_pdf_url": "",
-      "slug": "upsc-epfo-enforcement-officer-eo-ao-apfc-2026-e-admit-card-exam-instru",
-      "meta": {}
+      "registration_url": null,
+      "login_url": null,
+      "cutoff_pdf_url": null,
+      "slug": "upsc-epfo-enforcement-officer-eo-ao-apfc-2026-e-admit-card-exam-instru"
     },
     {
       "id": 271,
@@ -44029,11 +44181,10 @@ window.PORTAL_DATA = {
       "qualification_level": "Graduate",
       "sector": "Central",
       "state": "All India",
-      "registration_url": "",
-      "login_url": "",
-      "cutoff_pdf_url": "",
-      "slug": "aiims-norcet-8-nursing-officer-recruitment-common-eligibility-test-202",
-      "meta": {}
+      "registration_url": null,
+      "login_url": null,
+      "cutoff_pdf_url": null,
+      "slug": "aiims-norcet-8-nursing-officer-recruitment-common-eligibility-test-202"
     },
     {
       "id": 270,
@@ -44051,11 +44202,10 @@ window.PORTAL_DATA = {
       "qualification_level": "10th/12th/Graduate",
       "sector": "Defence",
       "state": "All India",
-      "registration_url": "",
-      "login_url": "",
-      "cutoff_pdf_url": "",
-      "slug": "drdo-ceptam-11-senior-technical-assistant-b-sta-b-technician-a-online",
-      "meta": {}
+      "registration_url": null,
+      "login_url": null,
+      "cutoff_pdf_url": null,
+      "slug": "drdo-ceptam-11-senior-technical-assistant-b-sta-b-technician-a-online"
     },
     {
       "id": 269,
@@ -44073,11 +44223,10 @@ window.PORTAL_DATA = {
       "qualification_level": "Graduate",
       "sector": "PSU",
       "state": "All India",
-      "registration_url": "",
-      "login_url": "",
-      "cutoff_pdf_url": "",
-      "slug": "isro-scientist-engineer-sc-electronics-mechanical-computer-science-rec",
-      "meta": {}
+      "registration_url": null,
+      "login_url": null,
+      "cutoff_pdf_url": null,
+      "slug": "isro-scientist-engineer-sc-electronics-mechanical-computer-science-rec"
     },
     {
       "id": 268,
@@ -44095,11 +44244,10 @@ window.PORTAL_DATA = {
       "qualification_level": "Post Graduate",
       "sector": "Teaching",
       "state": "All India",
-      "registration_url": "",
-      "login_url": "",
-      "cutoff_pdf_url": "",
-      "slug": "nta-ugc-net-december-2026-cycle-online-registration-information-bullet",
-      "meta": {}
+      "registration_url": null,
+      "login_url": null,
+      "cutoff_pdf_url": null,
+      "slug": "nta-ugc-net-december-2026-cycle-online-registration-information-bullet"
     },
     {
       "id": 267,
@@ -44117,11 +44265,10 @@ window.PORTAL_DATA = {
       "qualification_level": "Graduate",
       "sector": "Banking",
       "state": "All India",
-      "registration_url": "",
-      "login_url": "",
-      "cutoff_pdf_url": "",
-      "slug": "rbi-grade-b-officers-dr-general-depr-dsim-phase-ii-admit-card-phase-i",
-      "meta": {}
+      "registration_url": null,
+      "login_url": null,
+      "cutoff_pdf_url": null,
+      "slug": "rbi-grade-b-officers-dr-general-depr-dsim-phase-ii-admit-card-phase-i"
     },
     {
       "id": 266,
@@ -44139,11 +44286,10 @@ window.PORTAL_DATA = {
       "qualification_level": "Graduate",
       "sector": "Teaching",
       "state": "Rajasthan",
-      "registration_url": "",
-      "login_url": "",
-      "cutoff_pdf_url": "",
-      "slug": "rpsc-senior-teacher-grade-ii-secondary-education-2026-answer-key-objec",
-      "meta": {}
+      "registration_url": null,
+      "login_url": null,
+      "cutoff_pdf_url": null,
+      "slug": "rpsc-senior-teacher-grade-ii-secondary-education-2026-answer-key-objec"
     },
     {
       "id": 265,
@@ -44161,11 +44307,10 @@ window.PORTAL_DATA = {
       "qualification_level": "12th/Graduate",
       "sector": "State",
       "state": "Madhya Pradesh",
-      "registration_url": "",
-      "login_url": "",
-      "cutoff_pdf_url": "",
-      "slug": "mpesb-madhya-pradesh-primary-school-teacher-eligibility-test-mp-tet-va",
-      "meta": {}
+      "registration_url": null,
+      "login_url": null,
+      "cutoff_pdf_url": null,
+      "slug": "mpesb-madhya-pradesh-primary-school-teacher-eligibility-test-mp-tet-va"
     },
     {
       "id": 264,
@@ -44183,11 +44328,10 @@ window.PORTAL_DATA = {
       "qualification_level": "Graduate",
       "sector": "Bank",
       "state": "All India",
-      "registration_url": "",
-      "login_url": "",
-      "cutoff_pdf_url": "",
-      "slug": "ibps-rrb-xv-office-assistant-officer-scale-i-ii-iii-mains-admit-card-2",
-      "meta": {}
+      "registration_url": null,
+      "login_url": null,
+      "cutoff_pdf_url": null,
+      "slug": "ibps-rrb-xv-office-assistant-officer-scale-i-ii-iii-mains-admit-card-2"
     },
     {
       "id": 263,
@@ -44205,11 +44349,10 @@ window.PORTAL_DATA = {
       "qualification_level": "Graduate",
       "sector": "State",
       "state": "Uttar Pradesh",
-      "registration_url": "",
-      "login_url": "",
-      "cutoff_pdf_url": "",
-      "slug": "upsssc-rajasva-lekhpal-junior-assistant-mains-2026-shortlisting-cutoff",
-      "meta": {}
+      "registration_url": null,
+      "login_url": null,
+      "cutoff_pdf_url": null,
+      "slug": "upsssc-rajasva-lekhpal-junior-assistant-mains-2026-shortlisting-cutoff"
     },
     {
       "id": 262,
@@ -44227,11 +44370,10 @@ window.PORTAL_DATA = {
       "qualification_level": "10th/12th/Graduate",
       "sector": "Railway",
       "state": "All India",
-      "registration_url": "",
-      "login_url": "",
-      "cutoff_pdf_url": "",
-      "slug": "railway-rrb-paramedical-categories-cen-04-2026-cbt-exam-city-e-call-le",
-      "meta": {}
+      "registration_url": null,
+      "login_url": null,
+      "cutoff_pdf_url": null,
+      "slug": "railway-rrb-paramedical-categories-cen-04-2026-cbt-exam-city-e-call-le"
     },
     {
       "id": 261,
@@ -44249,11 +44391,10 @@ window.PORTAL_DATA = {
       "qualification_level": "Graduate",
       "sector": "Central",
       "state": "All India",
-      "registration_url": "",
-      "login_url": "",
-      "cutoff_pdf_url": "",
-      "slug": "upsc-nda-na-ii-2026-written-examination-result-with-name-roll-number",
-      "meta": {}
+      "registration_url": null,
+      "login_url": null,
+      "cutoff_pdf_url": null,
+      "slug": "upsc-nda-na-ii-2026-written-examination-result-with-name-roll-number"
     },
     {
       "id": 260,
@@ -44271,11 +44412,10 @@ window.PORTAL_DATA = {
       "qualification_level": "10th",
       "sector": "Defence",
       "state": "All India",
-      "registration_url": "",
-      "login_url": "",
-      "cutoff_pdf_url": "",
-      "slug": "ssc-constable-gd-in-capfs-ssf-rifleman-gd-in-assam-rifles-2027-notific",
-      "meta": {}
+      "registration_url": null,
+      "login_url": null,
+      "cutoff_pdf_url": null,
+      "slug": "ssc-constable-gd-in-capfs-ssf-rifleman-gd-in-assam-rifles-2027-notific"
     },
     {
       "id": 259,
@@ -44293,11 +44433,10 @@ window.PORTAL_DATA = {
       "qualification_level": "Graduate",
       "sector": "State",
       "state": "Bihar",
-      "registration_url": "",
-      "login_url": "",
-      "cutoff_pdf_url": "",
-      "slug": "bpsc-72nd-combined-competitive-examination-cce-2026-notification-1-280",
-      "meta": {}
+      "registration_url": null,
+      "login_url": null,
+      "cutoff_pdf_url": null,
+      "slug": "bpsc-72nd-combined-competitive-examination-cce-2026-notification-1-280"
     },
     {
       "id": 258,
@@ -44315,11 +44454,10 @@ window.PORTAL_DATA = {
       "qualification_level": "12th",
       "sector": "Central",
       "state": "All India",
-      "registration_url": "",
-      "login_url": "",
-      "cutoff_pdf_url": "",
-      "slug": "nta-jee-main-2027-session-i-online-application-form-information-bullet",
-      "meta": {}
+      "registration_url": null,
+      "login_url": null,
+      "cutoff_pdf_url": null,
+      "slug": "nta-jee-main-2027-session-i-online-application-form-information-bullet"
     },
     {
       "id": 257,
@@ -44337,11 +44475,10 @@ window.PORTAL_DATA = {
       "qualification_level": "10th/12th/Graduate",
       "sector": "Railway",
       "state": "All India",
-      "registration_url": "",
-      "login_url": "",
-      "cutoff_pdf_url": "",
-      "slug": "rrb-group-d-ntpc-2026-revised-cbt-exam-pattern-official-syllabus-pdf",
-      "meta": {}
+      "registration_url": null,
+      "login_url": null,
+      "cutoff_pdf_url": null,
+      "slug": "rrb-group-d-ntpc-2026-revised-cbt-exam-pattern-official-syllabus-pdf"
     },
     {
       "id": 256,
@@ -44359,11 +44496,10 @@ window.PORTAL_DATA = {
       "qualification_level": "12th",
       "sector": "Central",
       "state": "All India",
-      "registration_url": "",
-      "login_url": "",
-      "cutoff_pdf_url": "",
-      "slug": "ssc-chsl-2026-tier-i-final-answer-key-question-paper-response-sheet",
-      "meta": {}
+      "registration_url": null,
+      "login_url": null,
+      "cutoff_pdf_url": null,
+      "slug": "ssc-chsl-2026-tier-i-final-answer-key-question-paper-response-sheet"
     },
     {
       "id": 255,
@@ -44381,11 +44517,10 @@ window.PORTAL_DATA = {
       "qualification_level": "12th/Graduate",
       "sector": "Teaching",
       "state": "Delhi",
-      "registration_url": "",
-      "login_url": "",
-      "cutoff_pdf_url": "",
-      "slug": "dsssb-delhi-tgt-prt-assistant-teacher-patwari-recruitment-2026-5-118-p",
-      "meta": {}
+      "registration_url": null,
+      "login_url": null,
+      "cutoff_pdf_url": null,
+      "slug": "dsssb-delhi-tgt-prt-assistant-teacher-patwari-recruitment-2026-5-118-p"
     },
     {
       "id": 254,
@@ -44403,11 +44538,10 @@ window.PORTAL_DATA = {
       "qualification_level": "Graduate",
       "sector": "State",
       "state": "Uttar Pradesh",
-      "registration_url": "",
-      "login_url": "",
-      "cutoff_pdf_url": "",
-      "slug": "uppsc-review-officer-ro-assistant-review-officer-aro-2026-online-form",
-      "meta": {}
+      "registration_url": null,
+      "login_url": null,
+      "cutoff_pdf_url": null,
+      "slug": "uppsc-review-officer-ro-assistant-review-officer-aro-2026-online-form"
     },
     {
       "id": 253,
@@ -44425,11 +44559,10 @@ window.PORTAL_DATA = {
       "qualification_level": "Graduate",
       "sector": "Bank",
       "state": "All India",
-      "registration_url": "",
-      "login_url": "",
-      "cutoff_pdf_url": "",
-      "slug": "sbi-specialist-cadre-officers-sco-assistant-manager-system-2026-online",
-      "meta": {}
+      "registration_url": null,
+      "login_url": null,
+      "cutoff_pdf_url": null,
+      "slug": "sbi-specialist-cadre-officers-sco-assistant-manager-system-2026-online"
     },
     {
       "id": 252,
@@ -44447,11 +44580,10 @@ window.PORTAL_DATA = {
       "qualification_level": "Graduate",
       "sector": "Bank",
       "state": "All India",
-      "registration_url": "",
-      "login_url": "",
-      "cutoff_pdf_url": "",
-      "slug": "ibps-specialist-officer-crp-spl-xvi-it-agriculture-law-officer-online",
-      "meta": {}
+      "registration_url": null,
+      "login_url": null,
+      "cutoff_pdf_url": null,
+      "slug": "ibps-specialist-officer-crp-spl-xvi-it-agriculture-law-officer-online"
     },
     {
       "id": 251,
@@ -44469,11 +44601,10 @@ window.PORTAL_DATA = {
       "qualification_level": "10th/12th/Graduate",
       "sector": "Railway",
       "state": "All India",
-      "registration_url": "",
-      "login_url": "",
-      "cutoff_pdf_url": "",
-      "slug": "railway-rrb-group-d-level-1-track-maintainer-pointsman-cen-09-2026-onl",
-      "meta": {}
+      "registration_url": null,
+      "login_url": null,
+      "cutoff_pdf_url": null,
+      "slug": "railway-rrb-group-d-level-1-track-maintainer-pointsman-cen-09-2026-onl"
     },
     {
       "id": 250,
@@ -44491,11 +44622,10 @@ window.PORTAL_DATA = {
       "qualification_level": "Diploma/Graduate",
       "sector": "Central",
       "state": "All India",
-      "registration_url": "",
-      "login_url": "",
-      "cutoff_pdf_url": "",
-      "slug": "ssc-junior-engineer-civil-mechanical-electrical-je-2026-online-form",
-      "meta": {}
+      "registration_url": null,
+      "login_url": null,
+      "cutoff_pdf_url": null,
+      "slug": "ssc-junior-engineer-civil-mechanical-electrical-je-2026-online-form"
     },
     {
       "id": 249,
@@ -44513,11 +44643,10 @@ window.PORTAL_DATA = {
       "qualification_level": "Graduate",
       "sector": "Central",
       "state": "All India",
-      "registration_url": "",
-      "login_url": "",
-      "cutoff_pdf_url": "",
-      "slug": "upsc-combined-medical-services-cms-ies-iss-examination-2026-online-for",
-      "meta": {}
+      "registration_url": null,
+      "login_url": null,
+      "cutoff_pdf_url": null,
+      "slug": "upsc-combined-medical-services-cms-ies-iss-examination-2026-online-for"
     },
     {
       "id": 248,
@@ -44535,11 +44664,10 @@ window.PORTAL_DATA = {
       "qualification_level": "Post Graduate",
       "sector": "Teaching",
       "state": "All India",
-      "registration_url": "",
-      "login_url": "",
-      "cutoff_pdf_url": "",
-      "slug": "nta-csir-ugc-net-october-2026-session-city-intimation-admit-card",
-      "meta": {}
+      "registration_url": null,
+      "login_url": null,
+      "cutoff_pdf_url": null,
+      "slug": "nta-csir-ugc-net-october-2026-session-city-intimation-admit-card"
     },
     {
       "id": 247,
@@ -44557,11 +44685,10 @@ window.PORTAL_DATA = {
       "qualification_level": "Graduate",
       "sector": "State",
       "state": "Rajasthan",
-      "registration_url": "",
-      "login_url": "",
-      "cutoff_pdf_url": "",
-      "slug": "rpsc-ras-rts-combined-competitive-prelims-2026-exam-city-admit-card",
-      "meta": {}
+      "registration_url": null,
+      "login_url": null,
+      "cutoff_pdf_url": null,
+      "slug": "rpsc-ras-rts-combined-competitive-prelims-2026-exam-city-admit-card"
     },
     {
       "id": 246,
@@ -44579,11 +44706,10 @@ window.PORTAL_DATA = {
       "qualification_level": "12th",
       "sector": "Police",
       "state": "Uttar Pradesh",
-      "registration_url": "",
-      "login_url": "",
-      "cutoff_pdf_url": "",
-      "slug": "up-police-sub-inspector-confidential-asi-typing-test-admit-card-2026",
-      "meta": {}
+      "registration_url": null,
+      "login_url": null,
+      "cutoff_pdf_url": null,
+      "slug": "up-police-sub-inspector-confidential-asi-typing-test-admit-card-2026"
     },
     {
       "id": 245,
@@ -44601,11 +44727,10 @@ window.PORTAL_DATA = {
       "qualification_level": "Graduate",
       "sector": "Bank",
       "state": "All India",
-      "registration_url": "",
-      "login_url": "",
-      "cutoff_pdf_url": "",
-      "slug": "ibps-clerk-crp-xvi-mains-call-letter-2026-download",
-      "meta": {}
+      "registration_url": null,
+      "login_url": null,
+      "cutoff_pdf_url": null,
+      "slug": "ibps-clerk-crp-xvi-mains-call-letter-2026-download"
     },
     {
       "id": 244,
@@ -44623,11 +44748,10 @@ window.PORTAL_DATA = {
       "qualification_level": "10th/12th/Graduate",
       "sector": "Railway",
       "state": "All India",
-      "registration_url": "",
-      "login_url": "",
-      "cutoff_pdf_url": "",
-      "slug": "rrb-rpf-sub-inspector-constable-pet-pmt-hall-ticket-2026",
-      "meta": {}
+      "registration_url": null,
+      "login_url": null,
+      "cutoff_pdf_url": null,
+      "slug": "rrb-rpf-sub-inspector-constable-pet-pmt-hall-ticket-2026"
     },
     {
       "id": 243,
@@ -44645,11 +44769,10 @@ window.PORTAL_DATA = {
       "qualification_level": "Graduate",
       "sector": "Central",
       "state": "All India",
-      "registration_url": "",
-      "login_url": "",
-      "cutoff_pdf_url": "",
-      "slug": "upsc-engineering-services-ese-mains-2026-e-admit-card-out",
-      "meta": {}
+      "registration_url": null,
+      "login_url": null,
+      "cutoff_pdf_url": null,
+      "slug": "upsc-engineering-services-ese-mains-2026-e-admit-card-out"
     },
     {
       "id": 242,
@@ -44667,11 +44790,10 @@ window.PORTAL_DATA = {
       "qualification_level": "12th",
       "sector": "Central",
       "state": "All India",
-      "registration_url": "",
-      "login_url": "",
-      "cutoff_pdf_url": "",
-      "slug": "ssc-mts-havaldar-cbic-cbn-2026-tier-i-e-admit-card-city-intimation",
-      "meta": {}
+      "registration_url": null,
+      "login_url": null,
+      "cutoff_pdf_url": null,
+      "slug": "ssc-mts-havaldar-cbic-cbn-2026-tier-i-e-admit-card-city-intimation"
     },
     {
       "id": 241,
@@ -44689,11 +44811,10 @@ window.PORTAL_DATA = {
       "qualification_level": "Graduate",
       "sector": "Bank",
       "state": "All India",
-      "registration_url": "",
-      "login_url": "",
-      "cutoff_pdf_url": "",
-      "slug": "sbi-clerk-junior-associates-final-waitlist-scorecard-2026",
-      "meta": {}
+      "registration_url": null,
+      "login_url": null,
+      "cutoff_pdf_url": null,
+      "slug": "sbi-clerk-junior-associates-final-waitlist-scorecard-2026"
     },
     {
       "id": 240,
@@ -44711,11 +44832,10 @@ window.PORTAL_DATA = {
       "qualification_level": "12th/Graduate",
       "sector": "State",
       "state": "Delhi",
-      "registration_url": "",
-      "login_url": "",
-      "cutoff_pdf_url": "",
-      "slug": "dsssb-nursing-officer-pharmacist-ldc-result-notice-2026",
-      "meta": {}
+      "registration_url": null,
+      "login_url": null,
+      "cutoff_pdf_url": null,
+      "slug": "dsssb-nursing-officer-pharmacist-ldc-result-notice-2026"
     },
     {
       "id": 239,
@@ -44733,11 +44853,10 @@ window.PORTAL_DATA = {
       "qualification_level": "12th",
       "sector": "Police",
       "state": "Haryana",
-      "registration_url": "",
-      "login_url": "",
-      "cutoff_pdf_url": "",
-      "slug": "hssc-haryana-police-constable-gd-2026-physical-screening-test-pst-resu",
-      "meta": {}
+      "registration_url": null,
+      "login_url": null,
+      "cutoff_pdf_url": null,
+      "slug": "hssc-haryana-police-constable-gd-2026-physical-screening-test-pst-resu"
     },
     {
       "id": 238,
@@ -44755,11 +44874,10 @@ window.PORTAL_DATA = {
       "qualification_level": "Graduate",
       "sector": "State",
       "state": "Uttar Pradesh",
-      "registration_url": "",
-      "login_url": "",
-      "cutoff_pdf_url": "",
-      "slug": "uppsc-combined-state-upper-subordinate-pcs-2026-prelims-result",
-      "meta": {}
+      "registration_url": null,
+      "login_url": null,
+      "cutoff_pdf_url": null,
+      "slug": "uppsc-combined-state-upper-subordinate-pcs-2026-prelims-result"
     },
     {
       "id": 237,
@@ -44777,11 +44895,10 @@ window.PORTAL_DATA = {
       "qualification_level": "Graduate",
       "sector": "Bank",
       "state": "All India",
-      "registration_url": "",
-      "login_url": "",
-      "cutoff_pdf_url": "",
-      "slug": "ibps-po-mt-crp-xvi-prelims-scorecard-cutoff-marks-2026",
-      "meta": {}
+      "registration_url": null,
+      "login_url": null,
+      "cutoff_pdf_url": null,
+      "slug": "ibps-po-mt-crp-xvi-prelims-scorecard-cutoff-marks-2026"
     },
     {
       "id": 236,
@@ -44799,11 +44916,10 @@ window.PORTAL_DATA = {
       "qualification_level": "10th/12th/Graduate",
       "sector": "Railway",
       "state": "All India",
-      "registration_url": "",
-      "login_url": "",
-      "cutoff_pdf_url": "",
-      "slug": "rrb-technician-grade-i-iii-cen-02-2025-document-verification-result-20",
-      "meta": {}
+      "registration_url": null,
+      "login_url": null,
+      "cutoff_pdf_url": null,
+      "slug": "rrb-technician-grade-i-iii-cen-02-2025-document-verification-result-20"
     },
     {
       "id": 235,
@@ -44821,11 +44937,10 @@ window.PORTAL_DATA = {
       "qualification_level": "Graduate",
       "sector": "Central",
       "state": "All India",
-      "registration_url": "",
-      "login_url": "",
-      "cutoff_pdf_url": "",
-      "slug": "ssc-cgl-2026-tier-i-final-marks-qualifying-cutoff-list",
-      "meta": {}
+      "registration_url": null,
+      "login_url": null,
+      "cutoff_pdf_url": null,
+      "slug": "ssc-cgl-2026-tier-i-final-marks-qualifying-cutoff-list"
     },
     {
       "id": 234,
@@ -44843,11 +44958,10 @@ window.PORTAL_DATA = {
       "qualification_level": "Graduate",
       "sector": "Central",
       "state": "All India",
-      "registration_url": "",
-      "login_url": "",
-      "cutoff_pdf_url": "",
-      "slug": "upsc-civil-services-mains-2026-written-result-interview-schedule",
-      "meta": {}
+      "registration_url": null,
+      "login_url": null,
+      "cutoff_pdf_url": null,
+      "slug": "upsc-civil-services-mains-2026-written-result-interview-schedule"
     },
     {
       "id": 149,
@@ -44858,7 +44972,7 @@ window.PORTAL_DATA = {
       "action_url": "https://bit.ly/3pA3Wgj",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Uttar Pradesh Subordinate Service Selection Commission (UPSSSC)",
       "source_url": "http://upsssc.gov.in/Default.aspx",
       "pdf_url": "https://upsssc.gov.in/ViewPdf.aspx?o3zvZdcK2dQwmfnZQx07jiRfeUEF/gbivozqXZZS/SA=",
@@ -45067,7 +45181,7 @@ window.PORTAL_DATA = {
       "action_url": "https://sso.rajasthan.gov.in/",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Rajasthan Staff Selection Board (RSSB)",
       "source_url": "https://rssb.rajasthan.gov.in/",
       "pdf_url": "https://www.india.gov.in/",
@@ -45202,7 +45316,7 @@ window.PORTAL_DATA = {
       "action_url": "https://upsssc.gov.in//AllNotifications.aspx",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Uttar Pradesh Subordinate Service Selection Commission (UPSSSC)",
       "source_url": "https://upsssc.gov.in/",
       "pdf_url": "https://upsssc.gov.in/ViewPdf.aspx?Y4xbAdM1Qk3LVYO8KZLbg0TRB/mCKrGKQNGqrHViKeU=",
@@ -45371,7 +45485,7 @@ window.PORTAL_DATA = {
       "action_url": "https://examinationservices.nic.in/recsys2026/root/Home.aspx?enc=Ei4cajBkK1gZSfgr53ImFdjoojMEdElwjdIyoUFL7zFG0/iUe3TLUpr8BDubooUX",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Allahabad High Court",
       "source_url": "https://www.allahabadhighcourt.in/",
       "pdf_url": "https://allahabadhighcourt.in/event/event_27753_04-12-2026.pdf",
@@ -45520,7 +45634,7 @@ window.PORTAL_DATA = {
       "action_url": "https://upsssc.gov.in//AllNotifications.aspx",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Uttar Pradesh Subordinate Service Selection Commission (UPSSSC)",
       "source_url": "https://upsssc.gov.in/",
       "pdf_url": "https://upsssc.gov.in/ViewPdf.aspx?Y4xbAdM1Qk3NFZsKvFUIS5GrgH7FqWWLlUWSnON7Kjw=",
@@ -45664,7 +45778,7 @@ window.PORTAL_DATA = {
       "action_url": "https://esb.mponline.gov.in/Portal/Examinations/Vyapam/examsList.aspx",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Madhya Pradesh Employees Selection Board (MPESB)",
       "source_url": "https://esb.mp.gov.in/e_default.html",
       "pdf_url": "https://www.india.gov.in/",
@@ -45783,7 +45897,7 @@ window.PORTAL_DATA = {
       "action_url": "https://phc-recruitment.com/",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Patna High Court PHC",
       "source_url": "https://patnahighcourt.gov.in/",
       "pdf_url": "https://www.india.gov.in/",
@@ -45882,7 +45996,7 @@ window.PORTAL_DATA = {
       "action_url": "https://jactetonline.com/",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Jharkhand Academic Council",
       "source_url": "https://jacexamportal.in/",
       "pdf_url": "https://jac-projects.s3.ap-south-1.amazonaws.com/JHTET_2026/PRODUCTION_CANDIDATE_DOCS/NOTICES/1790664361_6bff44bde7.pdf?response-content-type=application%2Fpdf&response-content-disposition=inline&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAYBPIGXBXP63UTJ4E%2F20261029%2Fap-south-1%2Fs3%2Faws4_request&X-Amz-Date=20261029T080644Z&X-Amz-SignedHeaders=host&X-Amz-Expires=3600&X-Amz-Signature=b063dc11ce600ff9deb765ffc91d348703495884828aee8caad705ee70913f4d",
@@ -46015,7 +46129,7 @@ window.PORTAL_DATA = {
       "action_url": "https://uptet.upessc.org/otr/",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Uttar Pradesh Education Service Selection Commission (UPESSC)",
       "source_url": "https://upessc.up.gov.in/",
       "pdf_url": "https://upessc.up.gov.in/Notice/f098-447d-4906-08fa-259b.pdf",
@@ -46527,7 +46641,7 @@ window.PORTAL_DATA = {
       "source_url": "https://upsssc.gov.in//default.aspx",
       "pdf_url": "https://upsssc.gov.in//ViewPdf.aspx?LeBgLPSGPet1MyfO0eOSuUd3gj2eAtZLFvkka1uXyPo=",
       "qualification_level": "Graduate",
-      "sector": "Central Govt",
+      "sector": "State",
       "state": "Uttar Pradesh",
       "registration_url": "https://upsssc.gov.in/Interface/Pet_Applicant_Login.aspx?XypFBQE4iV1c253zIzQf/1bfpwtafzhKkoX7oscb7lw=",
       "login_url": "https://ssc.gov.in/",
@@ -47337,7 +47451,7 @@ window.PORTAL_DATA = {
       "action_url": "https://cdn3.digialm.com/EForms/configuredHtml/32912/102864/14v7jBxcoPI08LH2vw/login.html",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Supreme Court of India SCI",
       "source_url": "https://www.sci.gov.in/",
       "pdf_url": "https://cdnbbsr.s3waas.gov.in/s3ec0490f1f4972d133619a60c30f3559e/uploads/2026/10/2026101325.pdf",
@@ -57838,7 +57952,7 @@ window.PORTAL_DATA = {
       "action_url": "https://cdn.digialm.com//EForms/configuredHtml/1258/103242/y4tDwHLgKSH0m7qEmL/login.html",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Central Industrial Security Force (CISF)",
       "source_url": "https://cisfrectt.in/",
       "pdf_url": "https://cisfrectt.cisf.gov.in/file_open.php?fnm=zy59kv5iSNgzpzLTtsnMM_CtF4wAhcAobbHD7X7Qt96ypQpsxRlvpzJ5jG8TL5Z46qtcdNQpHyBsTn4mSQ2Gm6VL_XI4MpPH1HGICx5DZio",
@@ -58005,7 +58119,7 @@ window.PORTAL_DATA = {
       "action_url": "https://cdn.digialm.com//EForms/configuredHtml/1258/103242/y4tDwHLgKSH0m7qEmL/login.html",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Central Industrial Security Force (CISF)",
       "source_url": "https://cisfrectt.cisf.gov.in/",
       "pdf_url": "https://cisfrectt.cisf.gov.in/file_open.php?fnm=zy59kv5iSNgzpzLTtsnMM_CtF4wAhcAobbHD7X7Qt96ypQpsxRlvpzJ5jG8TL5Z46qtcdNQpHyBsTn4mSQ2Gm6VL_XI4MpPH1HGICx5DZio",
@@ -60794,7 +60908,7 @@ window.PORTAL_DATA = {
       "action_url": "http://ibpsreg.ibps.in/rrboaxvaug26/opyexcla_nov26/login.php?appid=938356007e1899e1dcd222a992f77ba0",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Railway Recruitment Boards (RRB)",
       "source_url": "https://ibps.in/",
       "pdf_url": "https://www.ibps.in/wp-content/uploads/IMPORTANT-NOTICE_Edit_Window_RRBs.pdf",
@@ -61287,7 +61401,7 @@ window.PORTAL_DATA = {
       "action_url": "https://applyssb.com/admitcards_dme_hcmin/applicationAfterIndex",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Government Recruitment Commission",
       "source_url": "http://www.ssbrectt.gov.in/default.aspx",
       "pdf_url": "https://www.india.gov.in/",
@@ -61496,12 +61610,12 @@ window.PORTAL_DATA = {
       "action_url": "https://stetregistration.cbrt.co.in/",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-10 13:55:15",
       "source_portal": "Bihar School Examination Board (BSEB)",
       "source_url": "https://biharboardonline.com/",
       "pdf_url": "https://www.india.gov.in/",
-      "qualification_level": "12th Pass",
-      "sector": "Defence",
+      "qualification_level": "Graduate",
+      "sector": "State",
       "state": "Bihar",
       "registration_url": "https://stetregistration.cbrt.co.in/",
       "login_url": "https://stetregistration.cbrt.co.in/",
@@ -65693,7 +65807,7 @@ window.PORTAL_DATA = {
       "action_url": "https://www.india.gov.in/",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Government Recruitment Commission",
       "source_url": "https://upcisb.upsdc.gov.in/",
       "pdf_url": "https://www.india.gov.in/",
@@ -70473,7 +70587,7 @@ window.PORTAL_DATA = {
       "action_url": "https://www.india.gov.in/",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Government Recruitment Commission",
       "source_url": "https://upcisb.upsdc.gov.in/",
       "pdf_url": "https://www.india.gov.in/",
@@ -74680,12 +74794,12 @@ window.PORTAL_DATA = {
       "action_url": "https://stetregistration.cbrt.co.in/",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-10 13:55:15",
       "source_portal": "Bihar School Examination Board (BSEB)",
       "source_url": "https://biharboardonline.com/",
       "pdf_url": "https://www.india.gov.in/",
-      "qualification_level": "12th Pass",
-      "sector": "Defence",
+      "qualification_level": "Graduate",
+      "sector": "State",
       "state": "Bihar",
       "registration_url": "https://stetregistration.cbrt.co.in/",
       "login_url": "https://stetregistration.cbrt.co.in/",
@@ -74820,7 +74934,7 @@ window.PORTAL_DATA = {
       "action_url": "https://applyssb.com/admitcards_dme_hcmin/applicationAfterIndex",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Government Recruitment Commission",
       "source_url": "http://www.ssbrectt.gov.in/default.aspx",
       "pdf_url": "https://www.india.gov.in/",
@@ -75375,7 +75489,7 @@ window.PORTAL_DATA = {
       "action_url": "http://ibpsreg.ibps.in/rrboaxvaug26/opyexcla_nov26/login.php?appid=938356007e1899e1dcd222a992f77ba0",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Railway Recruitment Boards (RRB)",
       "source_url": "https://ibps.in/",
       "pdf_url": "https://www.ibps.in/wp-content/uploads/IMPORTANT-NOTICE_Edit_Window_RRBs.pdf",
@@ -78162,7 +78276,7 @@ window.PORTAL_DATA = {
       "action_url": "https://cdn.digialm.com//EForms/configuredHtml/1258/103242/y4tDwHLgKSH0m7qEmL/login.html",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Central Industrial Security Force (CISF)",
       "source_url": "https://cisfrectt.cisf.gov.in/",
       "pdf_url": "https://cisfrectt.cisf.gov.in/file_open.php?fnm=zy59kv5iSNgzpzLTtsnMM_CtF4wAhcAobbHD7X7Qt96ypQpsxRlvpzJ5jG8TL5Z46qtcdNQpHyBsTn4mSQ2Gm6VL_XI4MpPH1HGICx5DZio",
@@ -78311,7 +78425,7 @@ window.PORTAL_DATA = {
       "action_url": "https://cdn.digialm.com//EForms/configuredHtml/1258/103242/y4tDwHLgKSH0m7qEmL/login.html",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Central Industrial Security Force (CISF)",
       "source_url": "https://cisfrectt.in/",
       "pdf_url": "https://cisfrectt.cisf.gov.in/file_open.php?fnm=zy59kv5iSNgzpzLTtsnMM_CtF4wAhcAobbHD7X7Qt96ypQpsxRlvpzJ5jG8TL5Z46qtcdNQpHyBsTn4mSQ2Gm6VL_XI4MpPH1HGICx5DZio",
@@ -88872,7 +88986,7 @@ window.PORTAL_DATA = {
       "action_url": "https://cdn3.digialm.com/EForms/configuredHtml/32912/102864/14v7jBxcoPI08LH2vw/login.html",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Supreme Court of India SCI",
       "source_url": "https://www.sci.gov.in/",
       "pdf_url": "https://cdnbbsr.s3waas.gov.in/s3ec0490f1f4972d133619a60c30f3559e/uploads/2026/10/2026101325.pdf",
@@ -89525,7 +89639,7 @@ window.PORTAL_DATA = {
       "source_url": "https://upsssc.gov.in//default.aspx",
       "pdf_url": "https://upsssc.gov.in//ViewPdf.aspx?LeBgLPSGPet1MyfO0eOSuUd3gj2eAtZLFvkka1uXyPo=",
       "qualification_level": "Graduate",
-      "sector": "Central Govt",
+      "sector": "State",
       "state": "Uttar Pradesh",
       "registration_url": "https://upsssc.gov.in/Interface/Pet_Applicant_Login.aspx?XypFBQE4iV1c253zIzQf/1bfpwtafzhKkoX7oscb7lw=",
       "login_url": "https://ssc.gov.in/",
@@ -90003,7 +90117,7 @@ window.PORTAL_DATA = {
       "action_url": "https://uptet.upessc.org/otr/",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Uttar Pradesh Education Service Selection Commission (UPESSC)",
       "source_url": "https://upessc.up.gov.in/",
       "pdf_url": "https://upessc.up.gov.in/Notice/f098-447d-4906-08fa-259b.pdf",
@@ -90301,7 +90415,7 @@ window.PORTAL_DATA = {
       "action_url": "https://jactetonline.com/",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Jharkhand Academic Council",
       "source_url": "https://jacexamportal.in/",
       "pdf_url": "https://jac-projects.s3.ap-south-1.amazonaws.com/JHTET_2026/PRODUCTION_CANDIDATE_DOCS/NOTICES/1790664361_6bff44bde7.pdf?response-content-type=application%2Fpdf&response-content-disposition=inline&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAYBPIGXBXP63UTJ4E%2F20261029%2Fap-south-1%2Fs3%2Faws4_request&X-Amz-Date=20261029T080644Z&X-Amz-SignedHeaders=host&X-Amz-Expires=3600&X-Amz-Signature=b063dc11ce600ff9deb765ffc91d348703495884828aee8caad705ee70913f4d",
@@ -90434,7 +90548,7 @@ window.PORTAL_DATA = {
       "action_url": "https://phc-recruitment.com/",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Patna High Court PHC",
       "source_url": "https://patnahighcourt.gov.in/",
       "pdf_url": "https://www.india.gov.in/",
@@ -90533,7 +90647,7 @@ window.PORTAL_DATA = {
       "action_url": "https://esb.mponline.gov.in/Portal/Examinations/Vyapam/examsList.aspx",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Madhya Pradesh Employees Selection Board (MPESB)",
       "source_url": "https://esb.mp.gov.in/e_default.html",
       "pdf_url": "https://www.india.gov.in/",
@@ -90652,7 +90766,7 @@ window.PORTAL_DATA = {
       "action_url": "https://upsssc.gov.in//AllNotifications.aspx",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Uttar Pradesh Subordinate Service Selection Commission (UPSSSC)",
       "source_url": "https://upsssc.gov.in/",
       "pdf_url": "https://upsssc.gov.in/ViewPdf.aspx?Y4xbAdM1Qk3NFZsKvFUIS5GrgH7FqWWLlUWSnON7Kjw=",
@@ -90796,7 +90910,7 @@ window.PORTAL_DATA = {
       "action_url": "https://examinationservices.nic.in/recsys2026/root/Home.aspx?enc=Ei4cajBkK1gZSfgr53ImFdjoojMEdElwjdIyoUFL7zFG0/iUe3TLUpr8BDubooUX",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Allahabad High Court",
       "source_url": "https://www.allahabadhighcourt.in/",
       "pdf_url": "https://allahabadhighcourt.in/event/event_27753_04-12-2026.pdf",
@@ -90945,7 +91059,7 @@ window.PORTAL_DATA = {
       "action_url": "https://upsssc.gov.in//AllNotifications.aspx",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Uttar Pradesh Subordinate Service Selection Commission (UPSSSC)",
       "source_url": "https://upsssc.gov.in/",
       "pdf_url": "https://upsssc.gov.in/ViewPdf.aspx?Y4xbAdM1Qk3LVYO8KZLbg0TRB/mCKrGKQNGqrHViKeU=",
@@ -91114,7 +91228,7 @@ window.PORTAL_DATA = {
       "action_url": "https://sso.rajasthan.gov.in/",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Rajasthan Staff Selection Board (RSSB)",
       "source_url": "https://rssb.rajasthan.gov.in/",
       "pdf_url": "https://www.india.gov.in/",
@@ -91249,7 +91363,7 @@ window.PORTAL_DATA = {
       "action_url": "https://bit.ly/3pA3Wgj",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Uttar Pradesh Subordinate Service Selection Commission (UPSSSC)",
       "source_url": "http://upsssc.gov.in/Default.aspx",
       "pdf_url": "https://upsssc.gov.in/ViewPdf.aspx?o3zvZdcK2dQwmfnZQx07jiRfeUEF/gbivozqXZZS/SA=",
@@ -91465,11 +91579,10 @@ window.PORTAL_DATA = {
       "qualification_level": "Graduate",
       "sector": "Central",
       "state": "All India",
-      "registration_url": "",
-      "login_url": "",
-      "cutoff_pdf_url": "",
-      "slug": "upsc-civil-services-mains-2026-written-result-interview-schedule",
-      "meta": {}
+      "registration_url": null,
+      "login_url": null,
+      "cutoff_pdf_url": null,
+      "slug": "upsc-civil-services-mains-2026-written-result-interview-schedule"
     },
     "235": {
       "id": 235,
@@ -91487,11 +91600,10 @@ window.PORTAL_DATA = {
       "qualification_level": "Graduate",
       "sector": "Central",
       "state": "All India",
-      "registration_url": "",
-      "login_url": "",
-      "cutoff_pdf_url": "",
-      "slug": "ssc-cgl-2026-tier-i-final-marks-qualifying-cutoff-list",
-      "meta": {}
+      "registration_url": null,
+      "login_url": null,
+      "cutoff_pdf_url": null,
+      "slug": "ssc-cgl-2026-tier-i-final-marks-qualifying-cutoff-list"
     },
     "236": {
       "id": 236,
@@ -91509,11 +91621,10 @@ window.PORTAL_DATA = {
       "qualification_level": "10th/12th/Graduate",
       "sector": "Railway",
       "state": "All India",
-      "registration_url": "",
-      "login_url": "",
-      "cutoff_pdf_url": "",
-      "slug": "rrb-technician-grade-i-iii-cen-02-2025-document-verification-result-20",
-      "meta": {}
+      "registration_url": null,
+      "login_url": null,
+      "cutoff_pdf_url": null,
+      "slug": "rrb-technician-grade-i-iii-cen-02-2025-document-verification-result-20"
     },
     "237": {
       "id": 237,
@@ -91531,11 +91642,10 @@ window.PORTAL_DATA = {
       "qualification_level": "Graduate",
       "sector": "Bank",
       "state": "All India",
-      "registration_url": "",
-      "login_url": "",
-      "cutoff_pdf_url": "",
-      "slug": "ibps-po-mt-crp-xvi-prelims-scorecard-cutoff-marks-2026",
-      "meta": {}
+      "registration_url": null,
+      "login_url": null,
+      "cutoff_pdf_url": null,
+      "slug": "ibps-po-mt-crp-xvi-prelims-scorecard-cutoff-marks-2026"
     },
     "238": {
       "id": 238,
@@ -91553,11 +91663,10 @@ window.PORTAL_DATA = {
       "qualification_level": "Graduate",
       "sector": "State",
       "state": "Uttar Pradesh",
-      "registration_url": "",
-      "login_url": "",
-      "cutoff_pdf_url": "",
-      "slug": "uppsc-combined-state-upper-subordinate-pcs-2026-prelims-result",
-      "meta": {}
+      "registration_url": null,
+      "login_url": null,
+      "cutoff_pdf_url": null,
+      "slug": "uppsc-combined-state-upper-subordinate-pcs-2026-prelims-result"
     },
     "239": {
       "id": 239,
@@ -91575,11 +91684,10 @@ window.PORTAL_DATA = {
       "qualification_level": "12th",
       "sector": "Police",
       "state": "Haryana",
-      "registration_url": "",
-      "login_url": "",
-      "cutoff_pdf_url": "",
-      "slug": "hssc-haryana-police-constable-gd-2026-physical-screening-test-pst-resu",
-      "meta": {}
+      "registration_url": null,
+      "login_url": null,
+      "cutoff_pdf_url": null,
+      "slug": "hssc-haryana-police-constable-gd-2026-physical-screening-test-pst-resu"
     },
     "240": {
       "id": 240,
@@ -91597,11 +91705,10 @@ window.PORTAL_DATA = {
       "qualification_level": "12th/Graduate",
       "sector": "State",
       "state": "Delhi",
-      "registration_url": "",
-      "login_url": "",
-      "cutoff_pdf_url": "",
-      "slug": "dsssb-nursing-officer-pharmacist-ldc-result-notice-2026",
-      "meta": {}
+      "registration_url": null,
+      "login_url": null,
+      "cutoff_pdf_url": null,
+      "slug": "dsssb-nursing-officer-pharmacist-ldc-result-notice-2026"
     },
     "241": {
       "id": 241,
@@ -91619,11 +91726,10 @@ window.PORTAL_DATA = {
       "qualification_level": "Graduate",
       "sector": "Bank",
       "state": "All India",
-      "registration_url": "",
-      "login_url": "",
-      "cutoff_pdf_url": "",
-      "slug": "sbi-clerk-junior-associates-final-waitlist-scorecard-2026",
-      "meta": {}
+      "registration_url": null,
+      "login_url": null,
+      "cutoff_pdf_url": null,
+      "slug": "sbi-clerk-junior-associates-final-waitlist-scorecard-2026"
     },
     "242": {
       "id": 242,
@@ -91641,11 +91747,10 @@ window.PORTAL_DATA = {
       "qualification_level": "12th",
       "sector": "Central",
       "state": "All India",
-      "registration_url": "",
-      "login_url": "",
-      "cutoff_pdf_url": "",
-      "slug": "ssc-mts-havaldar-cbic-cbn-2026-tier-i-e-admit-card-city-intimation",
-      "meta": {}
+      "registration_url": null,
+      "login_url": null,
+      "cutoff_pdf_url": null,
+      "slug": "ssc-mts-havaldar-cbic-cbn-2026-tier-i-e-admit-card-city-intimation"
     },
     "243": {
       "id": 243,
@@ -91663,11 +91768,10 @@ window.PORTAL_DATA = {
       "qualification_level": "Graduate",
       "sector": "Central",
       "state": "All India",
-      "registration_url": "",
-      "login_url": "",
-      "cutoff_pdf_url": "",
-      "slug": "upsc-engineering-services-ese-mains-2026-e-admit-card-out",
-      "meta": {}
+      "registration_url": null,
+      "login_url": null,
+      "cutoff_pdf_url": null,
+      "slug": "upsc-engineering-services-ese-mains-2026-e-admit-card-out"
     },
     "244": {
       "id": 244,
@@ -91685,11 +91789,10 @@ window.PORTAL_DATA = {
       "qualification_level": "10th/12th/Graduate",
       "sector": "Railway",
       "state": "All India",
-      "registration_url": "",
-      "login_url": "",
-      "cutoff_pdf_url": "",
-      "slug": "rrb-rpf-sub-inspector-constable-pet-pmt-hall-ticket-2026",
-      "meta": {}
+      "registration_url": null,
+      "login_url": null,
+      "cutoff_pdf_url": null,
+      "slug": "rrb-rpf-sub-inspector-constable-pet-pmt-hall-ticket-2026"
     },
     "245": {
       "id": 245,
@@ -91707,11 +91810,10 @@ window.PORTAL_DATA = {
       "qualification_level": "Graduate",
       "sector": "Bank",
       "state": "All India",
-      "registration_url": "",
-      "login_url": "",
-      "cutoff_pdf_url": "",
-      "slug": "ibps-clerk-crp-xvi-mains-call-letter-2026-download",
-      "meta": {}
+      "registration_url": null,
+      "login_url": null,
+      "cutoff_pdf_url": null,
+      "slug": "ibps-clerk-crp-xvi-mains-call-letter-2026-download"
     },
     "246": {
       "id": 246,
@@ -91729,11 +91831,10 @@ window.PORTAL_DATA = {
       "qualification_level": "12th",
       "sector": "Police",
       "state": "Uttar Pradesh",
-      "registration_url": "",
-      "login_url": "",
-      "cutoff_pdf_url": "",
-      "slug": "up-police-sub-inspector-confidential-asi-typing-test-admit-card-2026",
-      "meta": {}
+      "registration_url": null,
+      "login_url": null,
+      "cutoff_pdf_url": null,
+      "slug": "up-police-sub-inspector-confidential-asi-typing-test-admit-card-2026"
     },
     "247": {
       "id": 247,
@@ -91751,11 +91852,10 @@ window.PORTAL_DATA = {
       "qualification_level": "Graduate",
       "sector": "State",
       "state": "Rajasthan",
-      "registration_url": "",
-      "login_url": "",
-      "cutoff_pdf_url": "",
-      "slug": "rpsc-ras-rts-combined-competitive-prelims-2026-exam-city-admit-card",
-      "meta": {}
+      "registration_url": null,
+      "login_url": null,
+      "cutoff_pdf_url": null,
+      "slug": "rpsc-ras-rts-combined-competitive-prelims-2026-exam-city-admit-card"
     },
     "248": {
       "id": 248,
@@ -91773,11 +91873,10 @@ window.PORTAL_DATA = {
       "qualification_level": "Post Graduate",
       "sector": "Teaching",
       "state": "All India",
-      "registration_url": "",
-      "login_url": "",
-      "cutoff_pdf_url": "",
-      "slug": "nta-csir-ugc-net-october-2026-session-city-intimation-admit-card",
-      "meta": {}
+      "registration_url": null,
+      "login_url": null,
+      "cutoff_pdf_url": null,
+      "slug": "nta-csir-ugc-net-october-2026-session-city-intimation-admit-card"
     },
     "249": {
       "id": 249,
@@ -91795,11 +91894,10 @@ window.PORTAL_DATA = {
       "qualification_level": "Graduate",
       "sector": "Central",
       "state": "All India",
-      "registration_url": "",
-      "login_url": "",
-      "cutoff_pdf_url": "",
-      "slug": "upsc-combined-medical-services-cms-ies-iss-examination-2026-online-for",
-      "meta": {}
+      "registration_url": null,
+      "login_url": null,
+      "cutoff_pdf_url": null,
+      "slug": "upsc-combined-medical-services-cms-ies-iss-examination-2026-online-for"
     },
     "250": {
       "id": 250,
@@ -91817,11 +91915,10 @@ window.PORTAL_DATA = {
       "qualification_level": "Diploma/Graduate",
       "sector": "Central",
       "state": "All India",
-      "registration_url": "",
-      "login_url": "",
-      "cutoff_pdf_url": "",
-      "slug": "ssc-junior-engineer-civil-mechanical-electrical-je-2026-online-form",
-      "meta": {}
+      "registration_url": null,
+      "login_url": null,
+      "cutoff_pdf_url": null,
+      "slug": "ssc-junior-engineer-civil-mechanical-electrical-je-2026-online-form"
     },
     "251": {
       "id": 251,
@@ -91839,11 +91936,10 @@ window.PORTAL_DATA = {
       "qualification_level": "10th/12th/Graduate",
       "sector": "Railway",
       "state": "All India",
-      "registration_url": "",
-      "login_url": "",
-      "cutoff_pdf_url": "",
-      "slug": "railway-rrb-group-d-level-1-track-maintainer-pointsman-cen-09-2026-onl",
-      "meta": {}
+      "registration_url": null,
+      "login_url": null,
+      "cutoff_pdf_url": null,
+      "slug": "railway-rrb-group-d-level-1-track-maintainer-pointsman-cen-09-2026-onl"
     },
     "252": {
       "id": 252,
@@ -91861,11 +91957,10 @@ window.PORTAL_DATA = {
       "qualification_level": "Graduate",
       "sector": "Bank",
       "state": "All India",
-      "registration_url": "",
-      "login_url": "",
-      "cutoff_pdf_url": "",
-      "slug": "ibps-specialist-officer-crp-spl-xvi-it-agriculture-law-officer-online",
-      "meta": {}
+      "registration_url": null,
+      "login_url": null,
+      "cutoff_pdf_url": null,
+      "slug": "ibps-specialist-officer-crp-spl-xvi-it-agriculture-law-officer-online"
     },
     "253": {
       "id": 253,
@@ -91883,11 +91978,10 @@ window.PORTAL_DATA = {
       "qualification_level": "Graduate",
       "sector": "Bank",
       "state": "All India",
-      "registration_url": "",
-      "login_url": "",
-      "cutoff_pdf_url": "",
-      "slug": "sbi-specialist-cadre-officers-sco-assistant-manager-system-2026-online",
-      "meta": {}
+      "registration_url": null,
+      "login_url": null,
+      "cutoff_pdf_url": null,
+      "slug": "sbi-specialist-cadre-officers-sco-assistant-manager-system-2026-online"
     },
     "254": {
       "id": 254,
@@ -91905,11 +91999,10 @@ window.PORTAL_DATA = {
       "qualification_level": "Graduate",
       "sector": "State",
       "state": "Uttar Pradesh",
-      "registration_url": "",
-      "login_url": "",
-      "cutoff_pdf_url": "",
-      "slug": "uppsc-review-officer-ro-assistant-review-officer-aro-2026-online-form",
-      "meta": {}
+      "registration_url": null,
+      "login_url": null,
+      "cutoff_pdf_url": null,
+      "slug": "uppsc-review-officer-ro-assistant-review-officer-aro-2026-online-form"
     },
     "255": {
       "id": 255,
@@ -91927,11 +92020,10 @@ window.PORTAL_DATA = {
       "qualification_level": "12th/Graduate",
       "sector": "Teaching",
       "state": "Delhi",
-      "registration_url": "",
-      "login_url": "",
-      "cutoff_pdf_url": "",
-      "slug": "dsssb-delhi-tgt-prt-assistant-teacher-patwari-recruitment-2026-5-118-p",
-      "meta": {}
+      "registration_url": null,
+      "login_url": null,
+      "cutoff_pdf_url": null,
+      "slug": "dsssb-delhi-tgt-prt-assistant-teacher-patwari-recruitment-2026-5-118-p"
     },
     "256": {
       "id": 256,
@@ -91949,11 +92041,10 @@ window.PORTAL_DATA = {
       "qualification_level": "12th",
       "sector": "Central",
       "state": "All India",
-      "registration_url": "",
-      "login_url": "",
-      "cutoff_pdf_url": "",
-      "slug": "ssc-chsl-2026-tier-i-final-answer-key-question-paper-response-sheet",
-      "meta": {}
+      "registration_url": null,
+      "login_url": null,
+      "cutoff_pdf_url": null,
+      "slug": "ssc-chsl-2026-tier-i-final-answer-key-question-paper-response-sheet"
     },
     "257": {
       "id": 257,
@@ -91971,11 +92062,10 @@ window.PORTAL_DATA = {
       "qualification_level": "10th/12th/Graduate",
       "sector": "Railway",
       "state": "All India",
-      "registration_url": "",
-      "login_url": "",
-      "cutoff_pdf_url": "",
-      "slug": "rrb-group-d-ntpc-2026-revised-cbt-exam-pattern-official-syllabus-pdf",
-      "meta": {}
+      "registration_url": null,
+      "login_url": null,
+      "cutoff_pdf_url": null,
+      "slug": "rrb-group-d-ntpc-2026-revised-cbt-exam-pattern-official-syllabus-pdf"
     },
     "258": {
       "id": 258,
@@ -91993,11 +92083,10 @@ window.PORTAL_DATA = {
       "qualification_level": "12th",
       "sector": "Central",
       "state": "All India",
-      "registration_url": "",
-      "login_url": "",
-      "cutoff_pdf_url": "",
-      "slug": "nta-jee-main-2027-session-i-online-application-form-information-bullet",
-      "meta": {}
+      "registration_url": null,
+      "login_url": null,
+      "cutoff_pdf_url": null,
+      "slug": "nta-jee-main-2027-session-i-online-application-form-information-bullet"
     },
     "259": {
       "id": 259,
@@ -92015,11 +92104,10 @@ window.PORTAL_DATA = {
       "qualification_level": "Graduate",
       "sector": "State",
       "state": "Bihar",
-      "registration_url": "",
-      "login_url": "",
-      "cutoff_pdf_url": "",
-      "slug": "bpsc-72nd-combined-competitive-examination-cce-2026-notification-1-280",
-      "meta": {}
+      "registration_url": null,
+      "login_url": null,
+      "cutoff_pdf_url": null,
+      "slug": "bpsc-72nd-combined-competitive-examination-cce-2026-notification-1-280"
     },
     "260": {
       "id": 260,
@@ -92037,11 +92125,10 @@ window.PORTAL_DATA = {
       "qualification_level": "10th",
       "sector": "Defence",
       "state": "All India",
-      "registration_url": "",
-      "login_url": "",
-      "cutoff_pdf_url": "",
-      "slug": "ssc-constable-gd-in-capfs-ssf-rifleman-gd-in-assam-rifles-2027-notific",
-      "meta": {}
+      "registration_url": null,
+      "login_url": null,
+      "cutoff_pdf_url": null,
+      "slug": "ssc-constable-gd-in-capfs-ssf-rifleman-gd-in-assam-rifles-2027-notific"
     },
     "261": {
       "id": 261,
@@ -92059,11 +92146,10 @@ window.PORTAL_DATA = {
       "qualification_level": "Graduate",
       "sector": "Central",
       "state": "All India",
-      "registration_url": "",
-      "login_url": "",
-      "cutoff_pdf_url": "",
-      "slug": "upsc-nda-na-ii-2026-written-examination-result-with-name-roll-number",
-      "meta": {}
+      "registration_url": null,
+      "login_url": null,
+      "cutoff_pdf_url": null,
+      "slug": "upsc-nda-na-ii-2026-written-examination-result-with-name-roll-number"
     },
     "262": {
       "id": 262,
@@ -92081,11 +92167,10 @@ window.PORTAL_DATA = {
       "qualification_level": "10th/12th/Graduate",
       "sector": "Railway",
       "state": "All India",
-      "registration_url": "",
-      "login_url": "",
-      "cutoff_pdf_url": "",
-      "slug": "railway-rrb-paramedical-categories-cen-04-2026-cbt-exam-city-e-call-le",
-      "meta": {}
+      "registration_url": null,
+      "login_url": null,
+      "cutoff_pdf_url": null,
+      "slug": "railway-rrb-paramedical-categories-cen-04-2026-cbt-exam-city-e-call-le"
     },
     "263": {
       "id": 263,
@@ -92103,11 +92188,10 @@ window.PORTAL_DATA = {
       "qualification_level": "Graduate",
       "sector": "State",
       "state": "Uttar Pradesh",
-      "registration_url": "",
-      "login_url": "",
-      "cutoff_pdf_url": "",
-      "slug": "upsssc-rajasva-lekhpal-junior-assistant-mains-2026-shortlisting-cutoff",
-      "meta": {}
+      "registration_url": null,
+      "login_url": null,
+      "cutoff_pdf_url": null,
+      "slug": "upsssc-rajasva-lekhpal-junior-assistant-mains-2026-shortlisting-cutoff"
     },
     "264": {
       "id": 264,
@@ -92125,11 +92209,10 @@ window.PORTAL_DATA = {
       "qualification_level": "Graduate",
       "sector": "Bank",
       "state": "All India",
-      "registration_url": "",
-      "login_url": "",
-      "cutoff_pdf_url": "",
-      "slug": "ibps-rrb-xv-office-assistant-officer-scale-i-ii-iii-mains-admit-card-2",
-      "meta": {}
+      "registration_url": null,
+      "login_url": null,
+      "cutoff_pdf_url": null,
+      "slug": "ibps-rrb-xv-office-assistant-officer-scale-i-ii-iii-mains-admit-card-2"
     },
     "265": {
       "id": 265,
@@ -92147,11 +92230,10 @@ window.PORTAL_DATA = {
       "qualification_level": "12th/Graduate",
       "sector": "State",
       "state": "Madhya Pradesh",
-      "registration_url": "",
-      "login_url": "",
-      "cutoff_pdf_url": "",
-      "slug": "mpesb-madhya-pradesh-primary-school-teacher-eligibility-test-mp-tet-va",
-      "meta": {}
+      "registration_url": null,
+      "login_url": null,
+      "cutoff_pdf_url": null,
+      "slug": "mpesb-madhya-pradesh-primary-school-teacher-eligibility-test-mp-tet-va"
     },
     "266": {
       "id": 266,
@@ -92169,11 +92251,10 @@ window.PORTAL_DATA = {
       "qualification_level": "Graduate",
       "sector": "Teaching",
       "state": "Rajasthan",
-      "registration_url": "",
-      "login_url": "",
-      "cutoff_pdf_url": "",
-      "slug": "rpsc-senior-teacher-grade-ii-secondary-education-2026-answer-key-objec",
-      "meta": {}
+      "registration_url": null,
+      "login_url": null,
+      "cutoff_pdf_url": null,
+      "slug": "rpsc-senior-teacher-grade-ii-secondary-education-2026-answer-key-objec"
     },
     "267": {
       "id": 267,
@@ -92191,11 +92272,10 @@ window.PORTAL_DATA = {
       "qualification_level": "Graduate",
       "sector": "Banking",
       "state": "All India",
-      "registration_url": "",
-      "login_url": "",
-      "cutoff_pdf_url": "",
-      "slug": "rbi-grade-b-officers-dr-general-depr-dsim-phase-ii-admit-card-phase-i",
-      "meta": {}
+      "registration_url": null,
+      "login_url": null,
+      "cutoff_pdf_url": null,
+      "slug": "rbi-grade-b-officers-dr-general-depr-dsim-phase-ii-admit-card-phase-i"
     },
     "268": {
       "id": 268,
@@ -92213,11 +92293,10 @@ window.PORTAL_DATA = {
       "qualification_level": "Post Graduate",
       "sector": "Teaching",
       "state": "All India",
-      "registration_url": "",
-      "login_url": "",
-      "cutoff_pdf_url": "",
-      "slug": "nta-ugc-net-december-2026-cycle-online-registration-information-bullet",
-      "meta": {}
+      "registration_url": null,
+      "login_url": null,
+      "cutoff_pdf_url": null,
+      "slug": "nta-ugc-net-december-2026-cycle-online-registration-information-bullet"
     },
     "269": {
       "id": 269,
@@ -92235,11 +92314,10 @@ window.PORTAL_DATA = {
       "qualification_level": "Graduate",
       "sector": "PSU",
       "state": "All India",
-      "registration_url": "",
-      "login_url": "",
-      "cutoff_pdf_url": "",
-      "slug": "isro-scientist-engineer-sc-electronics-mechanical-computer-science-rec",
-      "meta": {}
+      "registration_url": null,
+      "login_url": null,
+      "cutoff_pdf_url": null,
+      "slug": "isro-scientist-engineer-sc-electronics-mechanical-computer-science-rec"
     },
     "270": {
       "id": 270,
@@ -92257,11 +92335,10 @@ window.PORTAL_DATA = {
       "qualification_level": "10th/12th/Graduate",
       "sector": "Defence",
       "state": "All India",
-      "registration_url": "",
-      "login_url": "",
-      "cutoff_pdf_url": "",
-      "slug": "drdo-ceptam-11-senior-technical-assistant-b-sta-b-technician-a-online",
-      "meta": {}
+      "registration_url": null,
+      "login_url": null,
+      "cutoff_pdf_url": null,
+      "slug": "drdo-ceptam-11-senior-technical-assistant-b-sta-b-technician-a-online"
     },
     "271": {
       "id": 271,
@@ -92279,11 +92356,10 @@ window.PORTAL_DATA = {
       "qualification_level": "Graduate",
       "sector": "Central",
       "state": "All India",
-      "registration_url": "",
-      "login_url": "",
-      "cutoff_pdf_url": "",
-      "slug": "aiims-norcet-8-nursing-officer-recruitment-common-eligibility-test-202",
-      "meta": {}
+      "registration_url": null,
+      "login_url": null,
+      "cutoff_pdf_url": null,
+      "slug": "aiims-norcet-8-nursing-officer-recruitment-common-eligibility-test-202"
     },
     "272": {
       "id": 272,
@@ -92301,11 +92377,10 @@ window.PORTAL_DATA = {
       "qualification_level": "Graduate",
       "sector": "Central",
       "state": "All India",
-      "registration_url": "",
-      "login_url": "",
-      "cutoff_pdf_url": "",
-      "slug": "upsc-epfo-enforcement-officer-eo-ao-apfc-2026-e-admit-card-exam-instru",
-      "meta": {}
+      "registration_url": null,
+      "login_url": null,
+      "cutoff_pdf_url": null,
+      "slug": "upsc-epfo-enforcement-officer-eo-ao-apfc-2026-e-admit-card-exam-instru"
     },
     "273": {
       "id": 273,
@@ -92323,11 +92398,10 @@ window.PORTAL_DATA = {
       "qualification_level": "Graduate",
       "sector": "Banking",
       "state": "All India",
-      "registration_url": "",
-      "login_url": "",
-      "cutoff_pdf_url": "",
-      "slug": "nabard-assistant-manager-grade-a-rdbs-rajbhasha-prelims-result-2026",
-      "meta": {}
+      "registration_url": null,
+      "login_url": null,
+      "cutoff_pdf_url": null,
+      "slug": "nabard-assistant-manager-grade-a-rdbs-rajbhasha-prelims-result-2026"
     },
     "274": {
       "id": 274,
@@ -92345,11 +92419,10 @@ window.PORTAL_DATA = {
       "qualification_level": "Graduate",
       "sector": "Banking",
       "state": "All India",
-      "registration_url": "",
-      "login_url": "",
-      "cutoff_pdf_url": "",
-      "slug": "lic-assistant-administrative-officer-aao-ado-2026-notification-1-250-p",
-      "meta": {}
+      "registration_url": null,
+      "login_url": null,
+      "cutoff_pdf_url": null,
+      "slug": "lic-assistant-administrative-officer-aao-ado-2026-notification-1-250-p"
     },
     "275": {
       "id": 275,
@@ -92367,11 +92440,10 @@ window.PORTAL_DATA = {
       "qualification_level": "Graduate",
       "sector": "State",
       "state": "Bihar",
-      "registration_url": "",
-      "login_url": "",
-      "cutoff_pdf_url": "",
-      "slug": "bihar-police-constable-21-391-posts-physical-efficiency-test-pet-admit",
-      "meta": {}
+      "registration_url": null,
+      "login_url": null,
+      "cutoff_pdf_url": null,
+      "slug": "bihar-police-constable-21-391-posts-physical-efficiency-test-pet-admit"
     },
     "276": {
       "id": 276,
@@ -92389,11 +92461,10 @@ window.PORTAL_DATA = {
       "qualification_level": "Graduate",
       "sector": "State",
       "state": "Bihar",
-      "registration_url": "",
-      "login_url": "",
-      "cutoff_pdf_url": "",
-      "slug": "bihar-police-sub-inspector-daroga-prohibition-vigilance-mains-result-2",
-      "meta": {}
+      "registration_url": null,
+      "login_url": null,
+      "cutoff_pdf_url": null,
+      "slug": "bihar-police-sub-inspector-daroga-prohibition-vigilance-mains-result-2"
     },
     "277": {
       "id": 277,
@@ -92411,11 +92482,10 @@ window.PORTAL_DATA = {
       "qualification_level": "12th/Graduate",
       "sector": "State",
       "state": "Madhya Pradesh",
-      "registration_url": "",
-      "login_url": "",
-      "cutoff_pdf_url": "",
-      "slug": "mppsc-state-service-examination-sse-2026-prelims-answer-key-objection",
-      "meta": {}
+      "registration_url": null,
+      "login_url": null,
+      "cutoff_pdf_url": null,
+      "slug": "mppsc-state-service-examination-sse-2026-prelims-answer-key-objection"
     },
     "278": {
       "id": 278,
@@ -92433,11 +92503,10 @@ window.PORTAL_DATA = {
       "qualification_level": "Graduate",
       "sector": "State",
       "state": "All India",
-      "registration_url": "",
-      "login_url": "",
-      "cutoff_pdf_url": "",
-      "slug": "ukpsc-lower-pcs-naib-tehsildar-deputy-jailor-2026-official-notificatio",
-      "meta": {}
+      "registration_url": null,
+      "login_url": null,
+      "cutoff_pdf_url": null,
+      "slug": "ukpsc-lower-pcs-naib-tehsildar-deputy-jailor-2026-official-notificatio"
     },
     "279": {
       "id": 279,
@@ -92455,11 +92524,10 @@ window.PORTAL_DATA = {
       "qualification_level": "10th/12th",
       "sector": "Defence",
       "state": "All India",
-      "registration_url": "",
-      "login_url": "",
-      "cutoff_pdf_url": "",
-      "slug": "indian-navy-agniveer-ssr-mr-01-2027-batch-online-form-stage-i-exam-dat",
-      "meta": {}
+      "registration_url": null,
+      "login_url": null,
+      "cutoff_pdf_url": null,
+      "slug": "indian-navy-agniveer-ssr-mr-01-2027-batch-online-form-stage-i-exam-dat"
     },
     "280": {
       "id": 280,
@@ -92477,11 +92545,10 @@ window.PORTAL_DATA = {
       "qualification_level": "10th/12th",
       "sector": "Defence",
       "state": "All India",
-      "registration_url": "",
-      "login_url": "",
-      "cutoff_pdf_url": "",
-      "slug": "indian-army-technical-entry-scheme-tes-56-tgc-143-shortlisted-cutoff-s",
-      "meta": {}
+      "registration_url": null,
+      "login_url": null,
+      "cutoff_pdf_url": null,
+      "slug": "indian-army-technical-entry-scheme-tes-56-tgc-143-shortlisted-cutoff-s"
     },
     "281": {
       "id": 281,
@@ -92499,11 +92566,10 @@ window.PORTAL_DATA = {
       "qualification_level": "Graduate",
       "sector": "State",
       "state": "Rajasthan",
-      "registration_url": "",
-      "login_url": "",
-      "cutoff_pdf_url": "",
-      "slug": "rajasthan-rsmssb-patwari-vdo-junior-instructor-final-result-cutoff-mar",
-      "meta": {}
+      "registration_url": null,
+      "login_url": null,
+      "cutoff_pdf_url": null,
+      "slug": "rajasthan-rsmssb-patwari-vdo-junior-instructor-final-result-cutoff-mar"
     },
     "282": {
       "id": 282,
@@ -92521,11 +92587,10 @@ window.PORTAL_DATA = {
       "qualification_level": "12th/Graduate",
       "sector": "Teaching",
       "state": "All India",
-      "registration_url": "",
-      "login_url": "",
-      "cutoff_pdf_url": "",
-      "slug": "cbse-central-teacher-eligibility-test-ctet-december-2026-paper-i-ii-ex",
-      "meta": {}
+      "registration_url": null,
+      "login_url": null,
+      "cutoff_pdf_url": null,
+      "slug": "cbse-central-teacher-eligibility-test-ctet-december-2026-paper-i-ii-ex"
     },
     "283": {
       "id": 283,
@@ -92543,11 +92608,10 @@ window.PORTAL_DATA = {
       "qualification_level": "Graduate",
       "sector": "Central",
       "state": "Delhi",
-      "registration_url": "",
-      "login_url": "",
-      "cutoff_pdf_url": "",
-      "slug": "delhi-high-court-senior-personal-assistant-spa-pa-stage-ii-skill-test",
-      "meta": {}
+      "registration_url": null,
+      "login_url": null,
+      "cutoff_pdf_url": null,
+      "slug": "delhi-high-court-senior-personal-assistant-spa-pa-stage-ii-skill-test"
     },
     "284": {
       "id": 284,
@@ -101314,7 +101378,7 @@ window.PORTAL_DATA = {
       "action_url": "https://upsssc.gov.in/Interface/Pet_Applicant_Login.aspx?XypFBQE4iV1c253zIzQf/1bfpwtafzhKkoX7oscb7lw=",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Uttar Pradesh Subordinate Service Selection Commission (UPSSSC)",
       "source_url": "https://upsssc.gov.in/",
       "pdf_url": "https://ssc.gov.in/",
@@ -101520,7 +101584,7 @@ window.PORTAL_DATA = {
       "action_url": "https://ukssscrecruitment.in/",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Staff Selection Commission (SSC)",
       "source_url": "https://sssc.uk.gov.in/",
       "pdf_url": "https://cdnbbsr.s3waas.gov.in/s34ffd0e19d2069412274bd3025b0e176c/uploads/2026/12/20261204656404950.pdf",
@@ -101831,7 +101895,7 @@ window.PORTAL_DATA = {
       "action_url": "https://apps.cbexams.com/AsrbT3T4jkljReg2026/Default.aspx",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "The Agricultural Scientists Recruitment Board (ASRB) (ICAR)",
       "source_url": "https://asrb.gov.in/",
       "pdf_url": "https://asrb.gov.in/asset/pdf/netSyllabus/T3T4%20Syllabus.pdf",
@@ -102034,7 +102098,7 @@ window.PORTAL_DATA = {
       "action_url": "https://apply.upessc.org/register",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Uttar Pradesh Education Service Selection Commission (UPESSC)",
       "source_url": "https://upessc.up.gov.in/",
       "pdf_url": "https://upessc.up.gov.in/Notice/3b60-2875-44ae-ea9b-0d5f.pdf",
@@ -102146,7 +102210,7 @@ window.PORTAL_DATA = {
       "action_url": "https://uppsc.up.nic.in/",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Uttar Pradesh Public Service Commission UPPSC",
       "source_url": "https://uppsc.up.nic.in/",
       "pdf_url": "https://www.india.gov.in/",
@@ -103158,7 +103222,7 @@ window.PORTAL_DATA = {
       "action_url": "https://ssc.gov.in/",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Uttar Pradesh Subordinate Service Selection Commission (UPSSSC)",
       "source_url": "http://upsssc.gov.in/Default.aspx",
       "pdf_url": "https://drive.google.com/file/d/1m-NpfwvfkSTdh7B-wMbcN-ib5gku4Oyc/view",
@@ -105432,7 +105496,7 @@ window.PORTAL_DATA = {
       "action_url": "https://ssc.gov.in/login",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Staff Selection Commission SSC",
       "source_url": "https://ssc.gov.in/",
       "pdf_url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/JE_Telecommunication_tentative_answer%20key_09122026.pdf",
@@ -105622,7 +105686,7 @@ window.PORTAL_DATA = {
       "action_url": "https://cdn.digialm.com/EForms/configuredHtml/970/103300/0y8mziEd1Eo3Ftg5pK/login.html",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "High Court of Judicature at Allahabad",
       "source_url": "https://www.allahabadhighcourt.in/",
       "pdf_url": "https://www.allahabadhighcourt.in/event/event_27613_20-11-2026.pdf",
@@ -105752,7 +105816,7 @@ window.PORTAL_DATA = {
       "action_url": "https://sso.rajasthan.gov.in/",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Rajasthan Staff Selection Board (RSSB)",
       "source_url": "https://rssb.rajasthan.gov.in/",
       "pdf_url": "https://www.india.gov.in/",
@@ -105852,7 +105916,7 @@ window.PORTAL_DATA = {
       "action_url": "https://bit.ly/3sJgPmO",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Uttar Pradesh Subordinate Service Selection Commission (UPSSSC)",
       "source_url": "http://upsssc.gov.in/Default.aspx",
       "pdf_url": "https://upsssc.gov.in//ViewPdf.aspx?qs4jfxk1AT7h9/b/e9nM4SXA6Kysnc2R0gwiRtPemMU=",
@@ -106041,7 +106105,7 @@ window.PORTAL_DATA = {
       "action_url": "https://principalhe.upessc.org/otr/",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Uttar Pradesh Education Service Selection Commission UPESSC",
       "source_url": "https://upessc.up.gov.in/",
       "pdf_url": "https://upessc.up.gov.in/Notice/6d11-84f1-45db-c3a5-6f3c.pdf",
@@ -106206,7 +106270,7 @@ window.PORTAL_DATA = {
       "action_url": "https://consortiumofnlus.ac.in/clat-2027/",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Consortium of National Law Universities",
       "source_url": "https://consortiumofnlus.ac.in/",
       "pdf_url": "https://s3.ap-south-1.amazonaws.com/files2027.consortiumofnlus.ac.in/sites/consortiumofnlus.ac.in/entity-uploads/notification/attachment/Attachment_e45ec3b79ed04b9889e77c41536e429c_84196.pdf",
@@ -106371,7 +106435,7 @@ window.PORTAL_DATA = {
       "action_url": "https://upsssc.gov.in/Online_App/SearchRefNo.aspx",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Uttar Pradesh Subordinate Service Selection Commission (UPSSSC)",
       "source_url": "https://upsssc.gov.in/",
       "pdf_url": "https://upsssc.gov.in//ViewPdf.aspx?TkC8ZsZcTGug9kOyEK2hNa1dulW7i8MRKIUh0C2a+UY=",
@@ -106660,7 +106724,7 @@ window.PORTAL_DATA = {
       "action_url": "https://upessc.up.gov.in/",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Uttar Pradesh Education Service Selection Commission (UPESSC)",
       "source_url": "https://upessc.up.gov.in/",
       "pdf_url": "https://upessc.up.gov.in/",
@@ -107060,7 +107124,7 @@ window.PORTAL_DATA = {
       "action_url": "https://upsssc.gov.in//AllNotifications.aspx",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Uttar Pradesh Subordinate Service Selection Commission (UPSSSC)",
       "source_url": "https://upsssc.gov.in/",
       "pdf_url": "https://upsssc.gov.in/ViewPdf.aspx?sW91nE7NciLdHO1e8e0+/nDq8f/eUYUtQ+d+3wwM2mw=",
@@ -107249,7 +107313,7 @@ window.PORTAL_DATA = {
       "action_url": "https://upsssc.gov.in/AllNotifications.aspx",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Uttar Pradesh Subordinate Service Selection Commission (UPSSSC)",
       "source_url": "https://upsssc.gov.in/",
       "pdf_url": "https://upsssc.gov.in/ViewPdf.aspx?F8Dh6e4k/8VSvZjGtY8DefrgJvyMPq/fzvK8R1tQ/b8=",
@@ -107388,7 +107452,7 @@ window.PORTAL_DATA = {
       "action_url": "https://upsssc.gov.in/",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Uttar Pradesh Subordinate Service Selection Commission (UPSSSC)",
       "source_url": "https://upsssc.gov.in/",
       "pdf_url": "https://upsssc.gov.in/ViewPdf.aspx?F8Dh6e4k/8WAfA+y6hhRGOBu1wa/ODBNqBcEvU5JpvI=",
@@ -107527,7 +107591,7 @@ window.PORTAL_DATA = {
       "action_url": "https://upessc.up.gov.in/",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Staff Selection Commission (SSC)",
       "source_url": "https://upessc.up.gov.in/",
       "pdf_url": "https://ssc.gov.in/",
@@ -107607,7 +107671,7 @@ window.PORTAL_DATA = {
       "action_url": "https://ssc.gov.in/login",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Staff Selection Commission SSC",
       "source_url": "https://ssc.gov.in/",
       "pdf_url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/JE_Telecommunication_tentative_answer%20key_09122026.pdf",
@@ -107797,7 +107861,7 @@ window.PORTAL_DATA = {
       "action_url": "https://ssc.gov.in/login",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Staff Selection Commission SSC",
       "source_url": "https://ssc.gov.in/",
       "pdf_url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/notice_23112026.pdf",
@@ -107927,7 +107991,7 @@ window.PORTAL_DATA = {
       "action_url": "https://apply.upessc.org/login",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Uttar Pradesh Education Service Selection Commission (UPESSC)",
       "source_url": "https://upessc.up.gov.in/",
       "pdf_url": "https://www.upessc.up.gov.in/Notice/7d40-9825-44f9-3ff9-66b7.pdf",
@@ -108291,7 +108355,7 @@ window.PORTAL_DATA = {
       "action_url": "https://upsssc.gov.in/Interface/Pet_Applicant_Login.aspx?XypFBQE4iV1c253zIzQf/1bfpwtafzhKkoX7oscb7lw=",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Uttar Pradesh Subordinate Service Selection Commission (UPSSSC)",
       "source_url": "https://upsssc.gov.in/",
       "pdf_url": "https://ssc.gov.in/",
@@ -108410,7 +108474,7 @@ window.PORTAL_DATA = {
       "action_url": "https://uppsc.up.nic.in/",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Uttar Pradesh Public Service Commission UPPSC",
       "source_url": "https://uppsc.up.nic.in/",
       "pdf_url": "https://www.india.gov.in/",
@@ -108514,7 +108578,7 @@ window.PORTAL_DATA = {
       "action_url": "https://consortiumofnlus.ac.in/clat-2027/",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Consortium of National Law Universities",
       "source_url": "https://consortiumofnlus.ac.in/",
       "pdf_url": "https://s3.ap-south-1.amazonaws.com/files2027.consortiumofnlus.ac.in/sites/consortiumofnlus.ac.in/entity-uploads/notification/attachment/Attachment_e45ec3b79ed04b9889e77c41536e429c_84196.pdf",
@@ -108679,7 +108743,7 @@ window.PORTAL_DATA = {
       "action_url": "https://admissionscvtup.in/apps/frmTraineeRegistration.aspx",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "State Council for Vocational Training, UP",
       "source_url": "https://scvtup.in/en",
       "pdf_url": "https://admissionscvtup.in/allotmentresult/General/FrmchkAllotedStudent.aspx",
@@ -108791,7 +108855,7 @@ window.PORTAL_DATA = {
       "action_url": "https://www.biharsimultala.com/login",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Simultala Awasiya Vidyalaya SAV",
       "source_url": "https://savbihar.ac.in/",
       "pdf_url": "https://d1jc693cg4vn2g.cloudfront.net/simultala-sixth/simultala-6-noti-18-08-26.pdf",
@@ -108935,7 +108999,7 @@ window.PORTAL_DATA = {
       "action_url": "https://examinationservices.nic.in/neetc2026/root/Home.aspx?enc=Ei4cajBkK1gZSfgr53ImFcFR+natXIEjJ1rCf6DMgOr0FO08ClwO9m4YYQvMGcVT",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "National Testing Agency NTA",
       "source_url": "https://mcc.nic.in/ug-medical-counselling/",
       "pdf_url": "https://cdnbbsr.s3waas.gov.in/s3e0f7a4d0ef9b84b83b693bbf3feb8e6e/uploads/2026/08/20260801170630.pdf",
@@ -109380,7 +109444,7 @@ window.PORTAL_DATA = {
       "action_url": "https://cbseitms.rcil.gov.in/nvs/Index/Registration",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Jawahar Navodaya Vidyalaya JNV",
       "source_url": "https://cbseitms.rcil.gov.in/nvs/",
       "pdf_url": "https://cbseitms.rcil.gov.in/nvs/assets/pdf/Final_Prospectus_2027.pdf",
@@ -109475,7 +109539,7 @@ window.PORTAL_DATA = {
       "action_url": "https://updeled.gov.in/Registration/DReghomeD.aspx",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Government Recruitment Commission",
       "source_url": "https://updeled.gov.in/",
       "pdf_url": "https://updeled.gov.in/PDFFile/Press_Release_07082026.pdf",
@@ -109615,7 +109679,7 @@ window.PORTAL_DATA = {
       "action_url": "https://aupravesh2026.cbtexam.in/Home/Applicationform.aspx",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Government Recruitment Commission",
       "source_url": "https://allduniv.ac.in/",
       "pdf_url": "https://allduniv.ac.in/upload/file_collection/PhD%20Admission%20Brochure-2026.pdf",
@@ -109704,7 +109768,7 @@ window.PORTAL_DATA = {
       "action_url": "https://examinationservices.nic.in/ExamSys26Part2/Root/Home.aspx?enc=Ei4cajBkK1gZSfgr53ImFQBut9oTMxhETt9bNm6zcP2ghS+a59eor30/A5h2io4z",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "National Testing Agency (NTA)",
       "source_url": "https://exams.nta.nic.in/",
       "pdf_url": "https://cdnbbsr.s3waas.gov.in/s388a839f2f6f1427879fc33ee4acf4f66/uploads/2026/11/202611301546907231.pdf",
@@ -109840,7 +109904,7 @@ window.PORTAL_DATA = {
       "action_url": "https://sletregistration.cbrt.co.in/",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Bihar School Examination Board (BSEB)",
       "source_url": "https://biharboardonline.com/",
       "pdf_url": "https://www.india.gov.in/",
@@ -109936,7 +110000,7 @@ window.PORTAL_DATA = {
       "action_url": "https://iimcat.ac.in/",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "IIM Indian Institute of Management IIM",
       "source_url": "https://iimcat.ac.in/",
       "pdf_url": "https://g03.tcsion.com//per/g03/pub/726/EForms/image/ImageDocUpload/71161/7/2002639871.pdf",
@@ -110046,7 +110110,7 @@ window.PORTAL_DATA = {
       "action_url": "https://uprtouphd.co.in/api/phdentrance/",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Government Recruitment Commission",
       "source_url": "https://uprtou.ac.in/",
       "pdf_url": "https://uprtouphd.co.in/api/phdentrance/phd_Info_brochure_2026-27.pdf",
@@ -110133,7 +110197,7 @@ window.PORTAL_DATA = {
       "action_url": "https://jam.iitkgp.ac.in/index.html",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Indian Institute of Technology IIT Kharagpur",
       "source_url": "https://jam.iitkgp.ac.in/",
       "pdf_url": "https://jam.iitkgp.ac.in/docs/Info_Brochure.pdf",
@@ -110226,7 +110290,7 @@ window.PORTAL_DATA = {
       "action_url": "https://goaps.iitm.ac.in/login",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Indian Institute of Technology IIT Madras",
       "source_url": "https://gate2027.iitm.ac.in/",
       "pdf_url": "https://gate2027.iitm.ac.in/static/doc/IB/GATE2027-IB_v1.pdf",
@@ -110325,7 +110389,7 @@ window.PORTAL_DATA = {
       "action_url": "https://scholarship.up.gov.in/Popup.aspx",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "UP SWD Social Welfare Department, Uttar Pradesh",
       "source_url": "https://scholarship.up.gov.in/",
       "pdf_url": "https://scholarship.up.gov.in/pdfs/92-2026-1940-26-3-2026-1513982%20Mail.pdf",
@@ -110547,7 +110611,7 @@ window.PORTAL_DATA = {
       "action_url": "https://aibe.digivarsity.online/WebApp/Forms/UserAuthentication.aspx",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "All India Bar Examination AIBE 22nd",
       "source_url": "https://www.allindiabarexamination.com/",
       "pdf_url": "https://aibe.digivarsity.online/NoticeFiles/Objection/AIBE-XXII/Provisonal_AnswerKeys.pdf",
@@ -110660,7 +110724,7 @@ window.PORTAL_DATA = {
       "action_url": "https://examinationservices.nic.in/ExamSys27/root/CandidateLogin.aspx?enc=Ei4cajBkK1gZSfgr53ImFW8P1Xap7O/lqTK2sIa/rRALVvvLMEYCALOMg/Z5nuRz",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "National Testing Agency (NTA)",
       "source_url": "https://exams.nta.nic.in/sainik-school-society/",
       "pdf_url": "https://nta.ac.in/Download/Notice/Notice_20261210140310.pdf",
@@ -110789,7 +110853,7 @@ window.PORTAL_DATA = {
       "action_url": "https://examinationservices.nic.in/ExamSys27/root/Home.aspx?enc=Ei4cajBkK1gZSfgr53ImFfIReqOof7MN8tkaESfXyg/s7G78rXRxW2Yu2swQwi3h",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "National Testing Agency (NTA)",
       "source_url": "https://exams.nta.nic.in/acccee/",
       "pdf_url": "https://cdnbbsr.s3waas.gov.in/s388a839f2f6f1427879fc33ee4acf4f66/uploads/2026/12/202612022037761754.pdf",
@@ -110895,7 +110959,7 @@ window.PORTAL_DATA = {
       "action_url": "https://examinationservices.nic.in/ExamSys27/root/CandidateLogin.aspx?enc=Ei4cajBkK1gZSfgr53ImFeJo/GYzQNCJSjiL7nIGKIwiAxh45fzHSO4Rk3U/r1Gx",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "National Testing Agency NTA",
       "source_url": "https://exams.nta.nic.in/niftee/",
       "pdf_url": "https://cdnbbsr.s3waas.gov.in/s388a839f2f6f1427879fc33ee4acf4f66/uploads/2026/11/20261114479976305.pdf",
@@ -111002,7 +111066,7 @@ window.PORTAL_DATA = {
       "action_url": "https://examinationservices.nic.in/ExamSys27/root/Home.aspx?enc=Ei4cajBkK1gZSfgr53ImFbmsWIFp8cP+EcNin38f52oS3UsiWAPZA/Er8UiK3Jum",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "National Testing Agency (NTA)",
       "source_url": "https://exams.nta.nic.in/shreshta/",
       "pdf_url": "https://cdnbbsr.s3waas.gov.in/s388a839f2f6f1427879fc33ee4acf4f66/uploads/2026/11/202611142125034006.pdf",
@@ -111355,7 +111419,7 @@ window.PORTAL_DATA = {
       "action_url": "https://www.upessc.net/specialTETresultsnov2026/Login.aspx",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Uttar Pradesh Education Service Selection Commission (UPESSC)",
       "source_url": "https://upessc.up.gov.in/",
       "pdf_url": "https://upessc.up.gov.in/Notice/fb6e-2112-4a1d-b1d7-22f8.pdf",
@@ -112172,7 +112236,7 @@ window.PORTAL_DATA = {
       "action_url": "https://avs.upbocw.in/",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Government Recruitment Commission",
       "source_url": "https://prayagraj.nic.in/",
       "pdf_url": "https://www.india.gov.in/",
@@ -112396,8 +112460,8 @@ window.PORTAL_DATA = {
       "source_portal": "Uttar Pradesh Subordinate Service Selection Commission (UPSSSC)",
       "source_url": "https://upsssc.gov.in/",
       "pdf_url": "https://upsssc.gov.in//ViewPdf.aspx?APVifkSIbpLnTocGqeeI4kEOXU/XE3awkeAfWdv5x2Q=",
-      "qualification_level": "Medical / Nursing",
-      "sector": "Central Govt",
+      "qualification_level": "Graduate",
+      "sector": "State",
       "state": "Uttar Pradesh",
       "registration_url": "https://upsssc.gov.in/",
       "login_url": "https://upsssc.gov.in/ResultsDire.aspx",
@@ -113018,7 +113082,7 @@ window.PORTAL_DATA = {
       "action_url": "https://upsssc.gov.in/ResultsDire.aspx",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Uttar Pradesh Subordinate Service Selection Commission (UPSSSC)",
       "source_url": "https://upsssc.gov.in/",
       "pdf_url": "https://upsssc.gov.in/ViewPdf.aspx?odSdC9yivdTZ7KPFboEmQU/4B64bR1hafjFNjRKraZ4=",
@@ -113415,7 +113479,7 @@ window.PORTAL_DATA = {
       "action_url": "http://ibpsreg.ibps.in/nicljul26/scddb_nov26/login.php?appid=89dab2b8f5b52942ff792b773cb40eaf",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "National Insurance Company Limited (NICL)",
       "source_url": "https://nationalinsurance.nic.co.in/",
       "pdf_url": "https://nationalinsurance.nic.co.in/sites/default/files/2026-10/List%20of%20Roll%20Numbers%20of%20Provisionally%20Shortlisted%20Candidates.pdf",
@@ -113542,7 +113606,7 @@ window.PORTAL_DATA = {
       "action_url": "https://bpsc.bihar.gov.in/",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Bihar Public Service Commission (BPSC)",
       "source_url": "https://bpsc.bihar.gov.in/",
       "pdf_url": "https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/Results-Written-382025-Dist.-Statistical-Officer_BPSC-20260810-bfsp83.pdf",
@@ -113651,7 +113715,7 @@ window.PORTAL_DATA = {
       "action_url": "https://upsssc.gov.in/Online_App/Results.aspx?ID=175&Result_Type=M&Exam_Code=5&Advt_Code=572&Dept_Code=603&Post_Code=1&OnlyIntview=No",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Uttar Pradesh Subordinate Service Selection Commission (UPSSSC)",
       "source_url": "https://upsssc.gov.in/",
       "pdf_url": "https://upsssc.gov.in/ViewPdf.aspx?QFHwbPyQvtrT3ahL7W5OPZiHo3iNYA1tTbj4St3Oim8=",
@@ -113895,7 +113959,7 @@ window.PORTAL_DATA = {
       "action_url": "https://recruitment.rajasthan.gov.in/postdetailgetresultservlet",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "University of Kota Rajasthan",
       "source_url": "https://uok.ac.in/category.php?catid=89&pageid=721&page=SET%20Examination%202026",
       "pdf_url": "https://uok.ac.in/pdf/set2026/UOK_SET_RESULT_2026.pdf",
@@ -114101,7 +114165,7 @@ window.PORTAL_DATA = {
       "action_url": "https://recruitment.rajasthan.gov.in/rectlogingetadmitcard",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Rajasthan Public Service Commission (RPSC)",
       "source_url": "https://rpsc.rajasthan.gov.in/news",
       "pdf_url": "https://rpsc.rajasthan.gov.in/Static/Result/6411D187FEEC42308AFD4ED5B272E0CD.pdf",
@@ -114370,7 +114434,7 @@ window.PORTAL_DATA = {
       "action_url": "https://www.india.gov.in/",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "State Bank of India (SBI)",
       "source_url": "https://www.india.gov.in/",
       "pdf_url": "https://www.india.gov.in/",
@@ -114402,7 +114466,7 @@ window.PORTAL_DATA = {
       "action_url": "https://sbi.bank.in/web/careers/ja-spldrive-pre-2026",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "State Bank of India SBI",
       "source_url": "https://sbi.bank.in/",
       "pdf_url": "https://sbi.bank.in/webfiles/uploads/files_2627/11/Junior_Associates-SPLDRIVE-2025-26-RESULT-15_FORMAT.pdf",
@@ -114559,7 +114623,7 @@ window.PORTAL_DATA = {
       "action_url": "https://upsssc.gov.in/ResultsDire.aspx",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Uttar Pradesh Subordinate Service Selection Commission (UPSSSC)",
       "source_url": "http://upsssc.gov.in/Default.aspx",
       "pdf_url": "https://upsssc.gov.in//ViewPdf.aspx?fLOxCwysx4IsP0rZdPoEsYfd1JDQJayXi2fuxP4aZRY=",
@@ -114768,7 +114832,7 @@ window.PORTAL_DATA = {
       "action_url": "https://ibpsreg.ibps.in/crpspxvimy26/rstfa_dece26/login.php?appid=1bd91b91e0149ce2829532bed6e2e499",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Institute of Banking Personnel Selection (IBPS)",
       "source_url": "https://www.ibps.in/",
       "pdf_url": "https://www.ibps.in/wp-content/uploads/IMPORTANT-NOTICE_Edit_Window_28.07.26.pdf",
@@ -115535,7 +115599,7 @@ window.PORTAL_DATA = {
       "action_url": "https://apply.upessc.org/login",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Uttar Pradesh Education Service Selection Commission (UPESSC)",
       "source_url": "https://upessc.up.gov.in/",
       "pdf_url": "https://www.upessc.up.gov.in/Notice/7d40-9825-44f9-3ff9-66b7.pdf",
@@ -116026,7 +116090,7 @@ window.PORTAL_DATA = {
       "action_url": "https://esb.mp.gov.in/tacs/tac_2026/PCRT_TAC26/default_tac.htm",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Madhya Pradesh Employee Selection Board (MPESB)",
       "source_url": "https://esb.mp.gov.in/e_default.html",
       "pdf_url": "https://esb.mp.gov.in/Rulebooks/RB_2026/PCRT_2026_NOTICE_ExamDATEChange_23112026.pdf",
@@ -116164,7 +116228,7 @@ window.PORTAL_DATA = {
       "action_url": "https://ssc.gov.in/login",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Staff Selection Commission SSC",
       "source_url": "https://ssc.gov.in/",
       "pdf_url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/notice_23112026.pdf",
@@ -117355,7 +117419,7 @@ window.PORTAL_DATA = {
       "action_url": "https://ibpsreg.ibps.in/rrvunljun26/joecla_nov26/downloadstart.php",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Government Recruitment Commission",
       "source_url": "https://energy.rajasthan.gov.in/",
       "pdf_url": "https://jankalyanfile.rajasthan.gov.in/WebMyWayFiles/DepartmentMaster/183/2026/Oct/30409/183c9350bd1-0990-44ea-b75f-f5ab6dc473c0.pdf",
@@ -117762,7 +117826,7 @@ window.PORTAL_DATA = {
       "action_url": "https://examinationservices.nic.in/AdmitCardServicex27/Admitcardview/Login?enc=LH/Iqy2lIvm6yfwjd7BOsFwajUDamFOqMZTiUcfMqmg=",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "National Testing Agency (NTA)",
       "source_url": "https://ugcnet.nta.nic.in/",
       "pdf_url": "https://cdnbbsr.s3waas.gov.in/s301eee509ee2f68dc6014898c309e86bf/uploads/2026/12/20261208672015002.pdf",
@@ -117925,7 +117989,7 @@ window.PORTAL_DATA = {
       "action_url": "https://www.india.gov.in/",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Railway Recruitment Boards (RRB)",
       "source_url": "https://www.rrbapply.gov.in/#/auth/landing",
       "pdf_url": "https://www.india.gov.in/",
@@ -118187,7 +118251,7 @@ window.PORTAL_DATA = {
       "action_url": "https://rpsc.rajasthan.gov.in/admitcardnew?Pie=RAS_PRE_2026",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Rajasthan Public Service Commission",
       "source_url": "https://rpsc.rajasthan.gov.in/advertisements",
       "pdf_url": "https://rpsc.rajasthan.gov.in/Static/PressNotes/9A68E694-81CD-47AB-8458-766D4D829EBB.pdf",
@@ -118477,7 +118541,7 @@ window.PORTAL_DATA = {
       "action_url": "https://cnr.nic.in/ExamDocumentsPortal/login?moduleId=06&appFormId=rdUmL6PNexWcC3CaEX87Ig%3D%3D&examAttempt=01",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "National Testing Agency NTA Rashtriya Military School Common Entrance Test (RMS CET)",
       "source_url": "https://exams.nta.nic.in/rmscet/",
       "pdf_url": "https://cdnbbsr.s3waas.gov.in/s388a839f2f6f1427879fc33ee4acf4f66/uploads/2026/12/20261208967057101.pdf",
@@ -119000,11 +119064,11 @@ window.PORTAL_DATA = {
       "recruitment_id": null,
       "category": "ADMIT_CARD",
       "title": "Allahabad High Court RO / ARO, Computer Assistant Admit Card 2026",
-      "tag": "Live",
+      "tag": "Direct",
       "action_url": "https://cdn.digialm.com/EForms/configuredHtml/970/103540/IKuiiRXVDxSIXpGK42/login.html",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Allahabad High Court",
       "source_url": "https://www.allahabadhighcourt.in/",
       "pdf_url": "https://allahabadhighcourt.in/event/event_27753_04-12-2026.pdf",
@@ -119153,7 +119217,7 @@ window.PORTAL_DATA = {
       "action_url": "https://uppsc.up.nic.in/CandidatePages/Advertismentwise_DownloadDocument.aspx?inptprmtr=ac",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Uttar Pradesh Public Service Commission UPPSC",
       "source_url": "https://uppsc.up.nic.in/",
       "pdf_url": "https://uppsc.up.nic.in/Open_PDF_DB.aspx?I4PnQ0tBagldjThZjoT+RsnWHAqahrS4",
@@ -119306,8 +119370,8 @@ window.PORTAL_DATA = {
       "tag": "New",
       "action_url": "https://examinationservices.nic.in/examsysctet/downloadadmitcard/LoginCTET.aspx?enc=Ei4cajBkK1gZSfgr53ImFfEytN2I3LFrLvNrMJcZJNmO/XE3+xNuu3rFt9agQvt0",
       "is_featured": 1,
-      "featured_badge": "Live",
-      "created_at": "2026-12-10 12:00:22",
+      "featured_badge": "Hot",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Central Board of Secondary Education (CBSE)",
       "source_url": "https://ctet.nic.in/",
       "pdf_url": "https://cdnbbsr.s3waas.gov.in/s3443dec3062d0286986e21dc0631734c9/uploads/2026/09/20260914325514446.pdf",
@@ -119617,7 +119681,7 @@ window.PORTAL_DATA = {
       "action_url": "https://cnr.nic.in/ExamDocumentsPortal/login?moduleId=60&appFormId=XaGK8MGVpU1xzsgqfNiewg%3D%3D&examAttempt=01",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "National Testing Agency (NTA)",
       "source_url": "https://csirnet.nta.nic.in/",
       "pdf_url": "https://cdnbbsr.s3waas.gov.in/s3efdf562ce2fb0ad460fd8e9d33e57f57/uploads/2026/11/20261120931917201.pdf",
@@ -120888,7 +120952,7 @@ window.PORTAL_DATA = {
       "action_url": "https://bpsconline.bihar.gov.in/candidate/login",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Bihar Public Service Commission (BPSC)",
       "source_url": "https://bpsc.bihar.gov.in/",
       "pdf_url": "https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/AEDO-Advt-No.-16-2026_BPSC-20261126-d39c5b.pdf",
@@ -121221,7 +121285,7 @@ window.PORTAL_DATA = {
       "action_url": "https://www.upessc.net/ap042026qc/Login.aspx",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Uttar Pradesh Education Service Selection Commission (UPESSC)",
       "source_url": "https://upessc.up.gov.in/",
       "pdf_url": "https://upessc.up.gov.in/Notice/9009-0130-431e-566b-572c.pdf",
@@ -121388,7 +121452,7 @@ window.PORTAL_DATA = {
       "action_url": "https://subestenoasi2026.cbtexam.in/Candidate04F/ObjectionExistingUser.aspx",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Madhya Pradesh Employee Selection Board (MPESB)",
       "source_url": "https://esb.mp.gov.in/e_default.html",
       "pdf_url": "https://esb.mp.gov.in/Rulebooks/RB_2026/Steno_ASI_2026_Rulebook_17092026.pdf",
@@ -121497,7 +121561,7 @@ window.PORTAL_DATA = {
       "action_url": "https://upsssc.gov.in/upssscadmitcard/admitCard.aspx?ID=MAIN",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "UPSSSC Platoon Commander, Block Organizer",
       "source_url": "https://upessc.up.gov.in/",
       "pdf_url": "https://drive.google.com/file/d/1xfLR6cal2Qm5fY-dpc3sNTTxlpsuz4rK/view",
@@ -121661,7 +121725,7 @@ window.PORTAL_DATA = {
       "action_url": "https://upsssc.gov.in/upssscadmitcard/admitCard.aspx?ID=MAIN",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Uttar Pradesh Subordinate Service Selection Commission (UPSSSC)",
       "source_url": "https://upsssc.gov.in//default.aspx",
       "pdf_url": "https://drive.google.com/file/d/1vMp_jSfDltooG5h6SWrqo5uI-of9ocgt/view",
@@ -121820,7 +121884,7 @@ window.PORTAL_DATA = {
       "action_url": "https://cdn.digialm.com/EForms/configuredHtml/1258/102944/9dlmYL0z4WFsfsU6zM/login.html",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Delhi Subordinate Services Selection Board (DSSSB)",
       "source_url": "http://dsssb.delhi.gov.in",
       "pdf_url": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/img_0001_10.pdf",
@@ -122380,7 +122444,7 @@ window.PORTAL_DATA = {
       "action_url": "https://cdn.digialm.com//EForms/configuredHtml/772/101789/login.html",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "High Court of Madhya Pradesh (MPHC)",
       "source_url": "https://portal.mphc.gov.in/",
       "pdf_url": "https://portal.mphc.gov.in/PDF/web_pdf/RE/Notification%20alongwith%20Proposed%20Model%20Answer%20AG-III%20-2026.pdf",
@@ -122512,7 +122576,7 @@ window.PORTAL_DATA = {
       "action_url": "https://rrb.digialm.com//EForms/configuredHtml/1181/101565/login.html",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Container Corporation of India Limited (CONCOR)",
       "source_url": "https://www.concorindia.co.in/?lang=en",
       "pdf_url": "https://cms.concorindia.co.in:8000/uploads/cms/pdf/Asf6Xc3Mnw5BWdp_FinalAdvertisement-18thAug2026(Published).pdf",
@@ -122632,7 +122696,7 @@ window.PORTAL_DATA = {
       "action_url": "https://examinationservices.nic.in/ExamSys27/root/Home.aspx?enc=Ei4cajBkK1gZSfgr53ImFU3Rihn/LCw46teQC5bcj4oiu/CnFSdpnIlae3eSeer3",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "National Testing Agency NTA",
       "source_url": "https://cmat.nta.nic.in/",
       "pdf_url": "https://cdnbbsr.s3waas.gov.in/s3a381c2c35c9157f6b67fd07d5a200ae1/uploads/2026/11/202611231540740915.pdf",
@@ -122715,7 +122779,7 @@ window.PORTAL_DATA = {
       "action_url": "https://examinationservices.nic.in/JeeMaink2027/root/CandidateLogin.aspx?enc=Ei4cajBkK1gZSfgr53ImFVj34FesvYg1WX45sPjGXBr/RK0fiT9U+NCx0+00pns5",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "National Testing Agency NTA",
       "source_url": "https://jeemain.nta.nic.in/",
       "pdf_url": "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/11/20261127653356155.pdf",
@@ -122831,7 +122895,7 @@ window.PORTAL_DATA = {
       "action_url": "https://www.joinindianarmy.nic.in/final-result.htm",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Join Indian Army",
       "source_url": "https://joinindianarmy.nic.in/",
       "pdf_url": "https://www.joinindianarmy.nic.in/final-result.htm",
@@ -122958,7 +123022,7 @@ window.PORTAL_DATA = {
       "action_url": "https://www.biharsimultala.com/login",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Simultala Awasiya Vidyalaya SAV",
       "source_url": "https://savbihar.ac.in/",
       "pdf_url": "https://api.biharsimultala.com/files/others/boy-selected.pdf",
@@ -124000,7 +124064,7 @@ window.PORTAL_DATA = {
       "action_url": "https://dsssb.delhi.gov.in/",
       "is_featured": 1,
       "featured_badge": "Hot",
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Delhi Subordinate Service Selection Board",
       "source_url": "http://dsssb.delhi.gov.in",
       "pdf_url": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/universal-tab/notice_no_394.pdf",
@@ -124918,7 +124982,7 @@ window.PORTAL_DATA = {
       "action_url": "https://upsssc.gov.in/",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Staff Selection Commission (SSC)",
       "source_url": "https://upsssc.gov.in/",
       "pdf_url": "https://upsssc.gov.in/",
@@ -124950,7 +125014,7 @@ window.PORTAL_DATA = {
       "action_url": "https://www.india.gov.in/",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Government Recruitment Commission",
       "source_url": "http://www.ssbrectt.gov.in/default.aspx",
       "pdf_url": "https://www.india.gov.in/",
@@ -125159,7 +125223,7 @@ window.PORTAL_DATA = {
       "action_url": "https://ssc.gov.in/",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Staff Selection Commission (SSC)",
       "source_url": "https://upsssc.gov.in/",
       "pdf_url": "https://upsssc.gov.in/ViewPdf.aspx?3Fpv4yEMpLXa+3rBWLEtNMOj+x7Hm3NKmCdRxVL4Qyo=",
@@ -125338,7 +125402,7 @@ window.PORTAL_DATA = {
       "action_url": "https://www.india.gov.in/",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Government Recruitment Commission",
       "source_url": "https://www.india.gov.in/",
       "pdf_url": "https://www.india.gov.in/",
@@ -125370,7 +125434,7 @@ window.PORTAL_DATA = {
       "action_url": "https://www.ibps.in/index.php/clerical-cadre-xvi/",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Institute of Banking Personnel Selection (IBPS)",
       "source_url": "https://www.ibps.in/",
       "pdf_url": "https://www.ibps.in/wp-content/uploads/Corrigendum-for-extension_CRP_CSA_XVI.pdf",
@@ -125496,7 +125560,7 @@ window.PORTAL_DATA = {
       "action_url": "https://www.digialm.com/EForms/configuredHtml/1258/100936/login.html",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Government Recruitment Commission",
       "source_url": "https://cotcorp.org.in/",
       "pdf_url": "https://cotcorp.org.in/storage/recruitments-documents/recruitment_1792765489_Merit_list_dated_23102026_English.pdf",
@@ -125633,7 +125697,7 @@ window.PORTAL_DATA = {
       "action_url": "https://www.india.gov.in/",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Bihar School Examination Board (BSEB)",
       "source_url": "https://biharboardonline.com/",
       "pdf_url": "https://bseh.org.in/uploads/files/31f4e20d09c588f2fd4356c6ecaf28ee.pdf",
@@ -125733,7 +125797,7 @@ window.PORTAL_DATA = {
       "action_url": "https://www.india.gov.in/",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "National Board of Examination (NBE)",
       "source_url": "https://natboard.edu.in/",
       "pdf_url": "https://natboard.edu.in/viewNotice.php?NBE=SE44bEQ1NkExaGdCcDRvL3pRYk0zUT09",
@@ -125873,7 +125937,7 @@ window.PORTAL_DATA = {
       "action_url": "https://bsf.gov.in/",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Border Security Force (BSF)",
       "source_url": "https://bsf.gov.in/",
       "pdf_url": "https://d3t79nicn48uzj.cloudfront.net/bsf/custom/1796360673.pdf",
@@ -125988,7 +126052,7 @@ window.PORTAL_DATA = {
       "action_url": "https://ibpsreg.ibps.in/ubijul26/oecla_aug26/login.php?appid=e86e69203d8c7f71a2897baeeb2fcd5c",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Government Recruitment Commission",
       "source_url": "https://www.unionbankofindia.bank.in/en/home",
       "pdf_url": "https://www.unionbankofindia.bank.in/pdf/qualified-candidates-in-online-written-examination-for-scale-ii-and-iii.pdf",
@@ -126097,7 +126161,7 @@ window.PORTAL_DATA = {
       "action_url": "https://www.india.gov.in/",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Central Board of Secondary Education (CBSE)",
       "source_url": "https://www.cbse.gov.in/cbsenew/cbse.html",
       "pdf_url": "https://www.cbse.gov.in/cbsenew/documents/KVS_NVS_Recruitment_2025_Press_Note_17082026.pdf",
@@ -126420,11 +126484,11 @@ window.PORTAL_DATA = {
       "recruitment_id": null,
       "category": "ADMIT_CARD",
       "title": "Railway RRB NTPC 10+2 Under Graduate Exam Date 2026",
-      "tag": "New",
+      "tag": "Live",
       "action_url": "https://rrb.indianrailways.gov.in/-/image/1796730227276Tentative_schedule_notice_for_CBT_-1_under_CEN__07-2026__Hindi_(1).pdf/examsDocuments",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Railway Recruitment Boards (RRB)",
       "source_url": "https://www.rrbapply.gov.in/#/auth/landing",
       "pdf_url": "https://rrb.indianrailways.gov.in/-/image/1796730227276Tentative_schedule_notice_for_CBT_-1_under_CEN__07-2026__Hindi_(1).pdf/examsDocuments",
@@ -127183,7 +127247,7 @@ window.PORTAL_DATA = {
       "action_url": "https://upsssc.gov.in//AllNotifications.aspx",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Uttar Pradesh Subordinate Service Selection Commission (UPSSSC)",
       "source_url": "https://upsssc.gov.in/",
       "pdf_url": "https://upsssc.gov.in/ViewPdf.aspx?Y4xbAdM1Qk3LVYO8KZLbg0TRB/mCKrGKQNGqrHViKeU=",
@@ -127352,7 +127416,7 @@ window.PORTAL_DATA = {
       "action_url": "https://upsssc.gov.in//AllNotifications.aspx",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Uttar Pradesh Subordinate Service Selection Commission (UPSSSC)",
       "source_url": "https://upsssc.gov.in/",
       "pdf_url": "https://upsssc.gov.in/ViewPdf.aspx?Y4xbAdM1Qk3NFZsKvFUIS5GrgH7FqWWLlUWSnON7Kjw=",
@@ -127496,7 +127560,7 @@ window.PORTAL_DATA = {
       "action_url": "https://hppsconline.hp.gov.in/HPPSC/ApplicantRegistration/Home/Login",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Himachal Pradesh Public Service Commission (HPPSC)",
       "source_url": "https://hppsc.hp.gov.in/",
       "pdf_url": "https://hppsc.hp.gov.in/CommonControls/ViewCMSFile?qs=KI3gZ53zz1wSGo29lXLTBfw1DHezN8KfEg%2BrikZhi%2FLLqiZME0%2BQRfdkGlH8WWht0iKPkwyOq4mYhqswYrg1T3w0krHv2UpXnG2aLF9rk6c%3D",
@@ -127601,7 +127665,7 @@ window.PORTAL_DATA = {
       "action_url": "https://hssc.gov.in/file/ac1f23cd-a1e2-1e66-81a2-331c4689001f/publicNotice",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Haryana Staff Selection Commission HSSC",
       "source_url": "https://hssc.gov.in/",
       "pdf_url": "https://hssc.gov.in/file/ac1f23cd-a1e2-1e66-81a2-331c4689001f/publicNotice",
@@ -127721,7 +127785,7 @@ window.PORTAL_DATA = {
       "action_url": "https://hssc.gov.in/file/ac1f23cd-a1e2-1e66-81a2-331c4689001f/publicNotice",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Staff Selection Commission (SSC)",
       "source_url": "https://hssc.gov.in/",
       "pdf_url": "https://hssc.gov.in/file/ac1f23cd-a1e2-1e66-81a2-331c4689001f/publicNotice",
@@ -127841,7 +127905,7 @@ window.PORTAL_DATA = {
       "action_url": "https://cdn3.digialm.com/EForms/configuredHtml/32912/103070/3vdM5J33Gl951V40kH/login.html",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Supreme Court of India SCI",
       "source_url": "https://www.sci.gov.in/",
       "pdf_url": "https://cdnbbsr.s3waas.gov.in/s3ec0490f1f4972d133619a60c30f3559e/uploads/2026/10/2026101664.pdf",
@@ -127938,7 +128002,7 @@ window.PORTAL_DATA = {
       "action_url": "https://cdn3.digialm.com/EForms/configuredHtml/32912/102864/14v7jBxcoPI08LH2vw/login.html",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Supreme Court of India SCI",
       "source_url": "https://www.sci.gov.in/",
       "pdf_url": "https://cdnbbsr.s3waas.gov.in/s3ec0490f1f4972d133619a60c30f3559e/uploads/2026/10/2026101325.pdf",
@@ -128045,7 +128109,7 @@ window.PORTAL_DATA = {
       "action_url": "https://ukssscrecruitment.in/UKSSSC_PAGES/Instructions.aspx",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Staff Selection Commission (SSC)",
       "source_url": "https://sssc.uk.gov.in/",
       "pdf_url": "https://cdnbbsr.s3waas.gov.in/s34ffd0e19d2069412274bd3025b0e176c/uploads/2026/12/202612011682249489.pdf",
@@ -128144,7 +128208,7 @@ window.PORTAL_DATA = {
       "action_url": "https://upsssc.gov.in/upssscadmitcard/admitCard.aspx?ID=INTRIM",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Uttar Pradesh Subordinate Service Selection Commission (UPSSSC)",
       "source_url": "https://upsssc.gov.in/",
       "pdf_url": "https://upsssc.gov.in/ViewPdf.aspx?gNpENB7hIBMtmvANaxaQr8XCVFm5D3chJ09yEnvfB30=",
@@ -128388,7 +128452,7 @@ window.PORTAL_DATA = {
       "action_url": "https://ibpsreg.ibps.in/crppoxvijun26/intcla_nove26/login.php?appid=df2c4d47a33e8a7ef438c4057fe33cc1",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Institute of Banking Personnel Selection (IBPS)",
       "source_url": "https://www.ibps.in/",
       "pdf_url": "https://www.ibps.in/wp-content/uploads/IMPORTANT-NOTICE_Edit_Window_28.07.26.pdf",
@@ -128595,7 +128659,7 @@ window.PORTAL_DATA = {
       "action_url": "https://apply.upessc.org/login",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Uttar Pradesh Education Service Selection Commission (UPESSC)",
       "source_url": "https://upessc.up.gov.in/",
       "pdf_url": "https://ssc.gov.in/",
@@ -128764,7 +128828,7 @@ window.PORTAL_DATA = {
       "action_url": "https://recruitment.crpf.gov.in/login",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Central Reserve Police Force CRPF",
       "source_url": "https://rect.crpf.gov.in/",
       "pdf_url": "https://rect.crpf.gov.in/Upload/Recruitment/Admit_Cards_for_the_post_of_Constable_Tech_&_Tradesmen_and_Pioneer_Examination_2026-174.pdf",
@@ -128886,7 +128950,7 @@ window.PORTAL_DATA = {
       "action_url": "https://cisfrectt.cisf.gov.in/file_open.php?fnm=b-040wM7vG7Eu63XHnGrglH81WtV-bbQeQcMliW-1QWJwZSqxAbEVDIhiUCDLa3q1Y30ird4pmSYx1MesstgMib5hqDuDHwLH3fMZphU4ag",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "CISF Paramedical Staff",
       "source_url": "https://cisfrectt.cisf.gov.in/",
       "pdf_url": "https://cisfrectt.cisf.gov.in/file_open.php?fnm=b-040wM7vG7Eu63XHnGrglH81WtV-bbQeQcMliW-1QWJwZSqxAbEVDIhiUCDLa3q1Y30ird4pmSYx1MesstgMib5hqDuDHwLH3fMZphU4ag",
@@ -128983,7 +129047,7 @@ window.PORTAL_DATA = {
       "action_url": "https://prsunivrec.samarth.edu.in/index.php/site/index",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Government Recruitment Commission",
       "source_url": "https://www.prsuniv.ac.in/",
       "pdf_url": "https://prsuniv.ac.in/Attachment/General_Intruction%20for%20Teaching%20Positions%202026-new.pdf",
@@ -129068,7 +129132,7 @@ window.PORTAL_DATA = {
       "action_url": "https://recruitment.igib.res.in/",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "CSIR Institute of Genomics and Integrative Biology IGIB Delhi",
       "source_url": "https://www.igib.res.in/PermanentPositions",
       "pdf_url": "https://www.igib.res.in/adv/Technician_1_Final_Advertisement.pdf",
@@ -129158,7 +129222,7 @@ window.PORTAL_DATA = {
       "action_url": "https://npcrecruitments.in/",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "National Productivity Council",
       "source_url": "https://npcindia.gov.in/career",
       "pdf_url": "https://npcindia.gov.in/api/v1/careers/files/career_20261130063322_c35ee6eeeb0747b6b780383e9ebc8805.pdf",
@@ -129248,7 +129312,7 @@ window.PORTAL_DATA = {
       "action_url": "https://ukssscrecruitment.in/",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Staff Selection Commission (SSC)",
       "source_url": "https://sssc.uk.gov.in/",
       "pdf_url": "https://cdnbbsr.s3waas.gov.in/s34ffd0e19d2069412274bd3025b0e176c/uploads/2026/11/202611251036354999.pdf",
@@ -129337,7 +129401,7 @@ window.PORTAL_DATA = {
       "action_url": "https://ibpsreg.ibps.in/sbirajmoct26/",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "State Bank of India (SBI)",
       "source_url": "https://sbi.bank.in/web/careers/current-openings",
       "pdf_url": "https://sbi.bank.in/documents/77530/57941334/30112026_Detail_+ADV_CRPD_SCO_2026_27_32.pdf/d805baf5-13d7-3374-429c-f72596f259b1?t=1796019459598",
@@ -129424,7 +129488,7 @@ window.PORTAL_DATA = {
       "action_url": "https://bpsconline.bihar.gov.in/candidate/login",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Bihar Public Service Commission (BPSC)",
       "source_url": "https://bpsc.bihar.gov.in/",
       "pdf_url": "https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/Advertisement-222026-Assistant-Govt.-Sandigdha-lekhya-Parikshak_BPSC-20261127-5vos9t.pdf",
@@ -129514,7 +129578,7 @@ window.PORTAL_DATA = {
       "action_url": "https://iiitlnt.samarth.edu.in/index.php/site/login",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Government Recruitment Commission",
       "source_url": "https://iiitl.ac.in/",
       "pdf_url": "https://iiitl.ac.in/wp-content/uploads/2026/11/Non-Teaching-Advt.pdf",
@@ -129619,7 +129683,7 @@ window.PORTAL_DATA = {
       "action_url": "https://iforms.mponline.gov.in/",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Government Recruitment Commission",
       "source_url": "https://www.nhmmp.gov.in/",
       "pdf_url": "https://iforms.mponline.gov.in/Form/ViewDocs?rt=RuleBooks/288",
@@ -129707,7 +129771,7 @@ window.PORTAL_DATA = {
       "action_url": "https://upsconline.nic.in/candidate/realms/candidate-portal/protocol/openid-connect/auth?client_id=account&redirect_uri=https%3A%2F%2Fupsconline.nic.in%2Fcandidate%2Frealms%2Fcandidate-portal%2Faccount%2Flogin-redirect&state=0%2F7b19fe4c-2337-23e3-f13b-1becc8f900e7&response_type=code&scope=openid",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Union Public Service Commission (UPSC)",
       "source_url": "https://www.upsc.gov.in/home/",
       "pdf_url": "https://www.india.gov.in/",
@@ -129797,7 +129861,7 @@ window.PORTAL_DATA = {
       "action_url": "https://upsconline.nic.in/candidate/realms/candidate-portal/protocol/openid-connect/auth?client_id=account&redirect_uri=https%3A%2F%2Fupsconline.nic.in%2Fcandidate%2Frealms%2Fcandidate-portal%2Faccount%2Flogin-redirect&state=0%2F5c027453-1c54-7a1e-96bd-31d9195e86b3&response_type=code&scope=openid",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Union Public Service Commission (UPSC)",
       "source_url": "https://www.upsc.gov.in/home/",
       "pdf_url": "https://www.india.gov.in/",
@@ -129887,7 +129951,7 @@ window.PORTAL_DATA = {
       "action_url": "https://dshm.delhi.gov.in/mis/(S(texyzl0kwumx2v51molyjcm2))/VaccinationSite/RegistrationForm.aspx",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Delhi State Health Mission (DSHM)",
       "source_url": "https://dshm.delhi.gov.in/default.aspx",
       "pdf_url": "https://dshm.delhi.gov.in/PDF/052026_PMABHIM.pdf",
@@ -129977,7 +130041,7 @@ window.PORTAL_DATA = {
       "action_url": "https://rrcweb.tech/scouts",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "RRC Prayagraj North Central Railway NCR",
       "source_url": "https://rrcpryj.org/",
       "pdf_url": "https://rrcpryj.org/wp-content/uploads/2026/12/Employment-Notice-No.-S-GQ_03_2026_27.pdf",
@@ -130065,7 +130129,7 @@ window.PORTAL_DATA = {
       "action_url": "https://www.apprenticeshipindia.gov.in/",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Central Coalfields Limited, Ranchi (CCL)",
       "source_url": "https://www.centralcoalfields.in/ccl/",
       "pdf_url": "https://www.centralcoalfields.in/ccl/dp_val.php?file=MTQwMzE1MzUzMC5wZGY=&token=afa6847eeb6c97a7a28dc2119710edc0c01795e4f238cf4e6ec94835996f8336&yer=MjAyNi0yMDI3",
@@ -130154,7 +130218,7 @@ window.PORTAL_DATA = {
       "action_url": "https://www.nml.res.in/",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Government Recruitment Commission",
       "source_url": "https://www.nml.res.in/",
       "pdf_url": "https://nml.res.in/sites/default/files/Gr%20II%20Advertisement%20Bilingual_0.pdf",
@@ -130244,7 +130308,7 @@ window.PORTAL_DATA = {
       "action_url": "https://ibpsreg.ibps.in/rbiocsgaug26/",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Reserve Bank of India (RBI)",
       "source_url": "https://rbi.org.in/",
       "pdf_url": "https://www.india.gov.in/",
@@ -130333,7 +130397,7 @@ window.PORTAL_DATA = {
       "action_url": "https://ibpsreg.ibps.in/psbltoct26/",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Government Recruitment Commission",
       "source_url": "https://punjabandsind.bank.in/",
       "pdf_url": "https://punjabandsind.bank.in/system/uploads/recruitment/7932_2026113023010497554.pdf",
@@ -130421,7 +130485,7 @@ window.PORTAL_DATA = {
       "action_url": "https://www.upprpb.in/",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Uttar Pradesh Police Recruitment & Promotion Board UPPRPB",
       "source_url": "https://uppbpb.gov.in/Home/Index",
       "pdf_url": "https://uppbpb.gov.in/",
@@ -130519,7 +130583,7 @@ window.PORTAL_DATA = {
       "action_url": "https://web.nlcindia.in/rec092026/index.php",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Neyveli Lignite Corporation NLC India Limited",
       "source_url": "https://www.nlcindia.in/website/en/",
       "pdf_url": "https://www.nlcindia.in/nlcilapi/cmp/static/downloadfile/99406",
@@ -130606,7 +130670,7 @@ window.PORTAL_DATA = {
       "action_url": "https://www.apprenticeshipindia.gov.in/",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Indian Oil Corporation Limited IOCL",
       "source_url": "https://www.iocl.com/",
       "pdf_url": "https://iocl.com/admin/img/Apprenticeships/Files/c69ecbd244a54f77af469dd89ac12bcd.pdf",
@@ -130708,7 +130772,7 @@ window.PORTAL_DATA = {
       "action_url": "https://upsssc.gov.in/upssscadmitcard/admitCard.aspx?ID=MAIN",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Uttar Pradesh Subordinate Service Selection Commission (UPSSSC)",
       "source_url": "http://upsssc.gov.in/Default.aspx",
       "pdf_url": "https://drive.google.com/file/d/1MB_o3RV-iAQc0HVtz2mRqxueg6k4fyzm/view?usp=sharing",
@@ -130897,7 +130961,7 @@ window.PORTAL_DATA = {
       "action_url": "https://upsssc.gov.in/upssscadmitcard/admitCard.aspx?ID=MAIN",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Uttar Pradesh Subordinate Service Selection Commission (UPSSSC)",
       "source_url": "https://upsssc.gov.in//default.aspx",
       "pdf_url": "https://drive.google.com/file/d/1yE1uCz2m5C_PWnNLVWEGx-pMts3AFIya/view",
@@ -131076,7 +131140,7 @@ window.PORTAL_DATA = {
       "action_url": "https://aibe.digivarsity.online/WebApp/Forms/UserAuthentication.aspx",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "All India Bar Examination AIBE 22nd",
       "source_url": "https://www.allindiabarexamination.com/",
       "pdf_url": "https://aibe.digivarsity.online/NoticeFiles/Objection/AIBE-XXII/Provisonal_AnswerKeys.pdf",
@@ -131189,7 +131253,7 @@ window.PORTAL_DATA = {
       "action_url": "https://cdn.digialm.com/EForms/configuredHtml/32842/101262/login.html",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "IIM Indian Institute of Management IIM",
       "source_url": "https://iimcat.ac.in/",
       "pdf_url": "https://g03.tcsion.com//per/g03/pub/726/EForms/image/ImageDocUpload/71161/7/2002639871.pdf",
@@ -131299,7 +131363,7 @@ window.PORTAL_DATA = {
       "action_url": "https://pscuk.net.in/",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Uttarakhand Public Service Commission (UKPSC)",
       "source_url": "https://psc.uk.gov.in/",
       "pdf_url": "https://psc.uk.gov.in/public/uploads/answerkey/687026138.pdf",
@@ -131428,7 +131492,7 @@ window.PORTAL_DATA = {
       "action_url": "https://cdn.digialm.com//EForms/configuredHtml/1258/103242/y4tDwHLgKSH0m7qEmL/login.html",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Central Industrial Security Force (CISF)",
       "source_url": "https://cisfrectt.in/",
       "pdf_url": "https://cisfrectt.cisf.gov.in/file_open.php?fnm=zy59kv5iSNgzpzLTtsnMM_CtF4wAhcAobbHD7X7Qt96ypQpsxRlvpzJ5jG8TL5Z46qtcdNQpHyBsTn4mSQ2Gm6VL_XI4MpPH1HGICx5DZio",
@@ -131570,7 +131634,7 @@ window.PORTAL_DATA = {
       "action_url": "https://ssc.gov.in/login",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Staff Selection Commission SSC",
       "source_url": "https://ssc.gov.in/",
       "pdf_url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Writeup_tentative_04122026.pdf",
@@ -131855,7 +131919,7 @@ window.PORTAL_DATA = {
       "action_url": "https://www.upessc.net/upesscdec2026supertetQC/NotOpen.aspx",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Uttar Pradesh Education Service Selection Commission (UPESSC)",
       "source_url": "https://upessc.up.gov.in/",
       "pdf_url": "https://www.upessc.up.gov.in/Notice/7d40-9825-44f9-3ff9-66b7.pdf",
@@ -132219,7 +132283,7 @@ window.PORTAL_DATA = {
       "action_url": "https://rssb.rajasthan.gov.in/news",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Rajasthan Staff Selection Board (RSSB)",
       "source_url": "https://rssb.rajasthan.gov.in/",
       "pdf_url": "https://www.india.gov.in/",
@@ -132354,7 +132418,7 @@ window.PORTAL_DATA = {
       "action_url": "https://stetqrs.cbrt.co.in/",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Bihar School Examination Board (BSEB)",
       "source_url": "https://biharboardonline.com/",
       "pdf_url": "https://www.india.gov.in/",
@@ -132494,7 +132558,7 @@ window.PORTAL_DATA = {
       "action_url": "https://rpsc.rajasthan.gov.in/admitcardnew?Pie=RAS_PRE_2026",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Rajasthan Public Service Commission",
       "source_url": "https://rpsc.rajasthan.gov.in/advertisements",
       "pdf_url": "https://rpsc.rajasthan.gov.in/Static/PreviousQuestionPaper/2D0E8EFA-D5E1-485E-BF68-094C883E46C7.pdf",
@@ -132654,12 +132718,12 @@ window.PORTAL_DATA = {
       "id": 552,
       "recruitment_id": null,
       "category": "ADMISSION",
-      "title": "BSEB Bihar DELED Admission Online Form 2027",
+      "title": "BSEB Bihar DELED Admission Online Form 2027 | Date Extended",
       "tag": "New",
       "action_url": "https://deledregistration.cbrt.co.in./",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Bihar School Examination Board (BSEB) DELED Admission",
       "source_url": "https://www.bsebdeled.com/login",
       "pdf_url": "https://deledregistration.cbrt.co.in./DElEd%202027%20Advt%20English.pdf",
@@ -132669,16 +132733,16 @@ window.PORTAL_DATA = {
       "registration_url": "https://deledregistration.cbrt.co.in./",
       "login_url": "https://deledregistration.cbrt.co.in./",
       "cutoff_pdf_url": "",
-      "slug": "bseb-bihar-deled-admission-online-form-2027",
+      "slug": "bseb-bihar-deled-admission-online-form-2027-date-extended",
       "meta": {
         "full_title": "BSEB Bihar DELED Diploma in Elementary Education Admission Online Form 2027-29",
-        "post_date": "01 December 2026 | 11:07 AM",
-        "short_info": "Bihar School Examination Board (BSEB) DELED Admission has released the DELED Diploma in Elementary Education online application for admission 2027-29 will start from 01 December 2026 and the last date to apply will be 10 December 2026 . Various College are participating in Bihar DELED 2027, candidates should read the information brochure for all the information related to the entrance exam like syllabus, eligibility, age limit, placement, fees, college information and other types of information and then apply.",
+        "post_date": "10 December 2026 | 05:55 PM",
+        "short_info": "Bihar School Examination Board (BSEB) DELED Admission has released the DELED Diploma in Elementary Education online application for admission 2027-29 will start from 01 December 2026 and the last date to apply will be 16 December 2026 . Various College are participating in Bihar DELED 2027, candidates should read the information brochure for all the information related to the entrance exam like syllabus, eligibility, age limit, placement, fees, college information and other types of information and then apply.",
         "important_dates": [
           "Application Begin :",
           "01/12/2026",
           "Last Date for Apply :",
-          "10/12/2026",
+          "16/12/2026 Extended",
           "Fee Payment Last Date :",
           "10/12/2026",
           "Exam Date :",
@@ -132746,7 +132810,7 @@ window.PORTAL_DATA = {
       "action_url": "https://admissions.nic.in/JEECUP/Applicant/root/home.aspx?enc=k5U5Gp8NR6abhZ8Lld4oWhG8zHLvKrrpD40ei4JpQDPbFKvjTuTNZgy9u3Odc1wqJLDZLRjWq7NPpNhpeK+nqw==",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "UP Joint Entrance Examination",
       "source_url": "https://jeecup.admissions.nic.in/",
       "pdf_url": "https://cdnbbsr.s3waas.gov.in/s325db67c5657914454081c6a18e93d6dd/uploads/2026/11/20261130479036053.pdf",
@@ -132853,7 +132917,7 @@ window.PORTAL_DATA = {
       "action_url": "https://www.india.gov.in/",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Government Recruitment Commission",
       "source_url": "https://www.india.gov.in/",
       "pdf_url": "https://www.india.gov.in/",
@@ -132885,7 +132949,7 @@ window.PORTAL_DATA = {
       "action_url": "https://www.india.gov.in/",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Government Recruitment Commission",
       "source_url": "https://upcisb.upsdc.gov.in/",
       "pdf_url": "https://drive.google.com/file/d/1MjO3a2iZmsCdf7B1Et3bD-dB17Seq8Ih/view",
@@ -133054,7 +133118,7 @@ window.PORTAL_DATA = {
       "action_url": "https://skau.eapplynow.com/Pages/AdmitCard01Login7.aspx",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Shri Krishna Ayush University (SKAU)",
       "source_url": "https://skau.ac.in/",
       "pdf_url": "https://skau.eapplynow.com/PDFs/DV/01_WT_List_SN.pdf",
@@ -133194,7 +133258,7 @@ window.PORTAL_DATA = {
       "action_url": "https://ibpsreg.ibps.in/niiclsep26/oecla_oct26/login.php?appid=c602c9b6ca7899f8000a41ac0dba0e41",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "National Insurance Company Limited NICL",
       "source_url": "https://nationalinsurance.nic.co.in/",
       "pdf_url": "https://nationalinsurance.nic.co.in/sites/default/files/2026-12/LIST%20OF%20ROLL%20NUMBERS%20OF%20PROVISIONALLY%20SHORTLISTED%20CANDIDATES%20FOR%20PHASE%20II%20%28MAIN%29%20EXAMINATION%20-%20%28Administrative%20Officers%202026-27%29.pdf",
@@ -133301,7 +133365,7 @@ window.PORTAL_DATA = {
       "action_url": "https://www.india.gov.in/",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Union Public Service Commission (UPSC)",
       "source_url": "https://upsc.gov.in/whats-new",
       "pdf_url": "https://www.upsc.gov.in/sites/default/files/WR-RollList-IES-Exam-26-Engl-040826.pdf",
@@ -133465,7 +133529,7 @@ window.PORTAL_DATA = {
       "action_url": "https://www.india.gov.in/",
       "is_featured": 1,
       "featured_badge": "New",
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Rajasthan Staff Selection Board (RSSB)",
       "source_url": "https://www.india.gov.in/",
       "pdf_url": "https://www.india.gov.in/",
@@ -133497,7 +133561,7 @@ window.PORTAL_DATA = {
       "action_url": "https://www.biharsimultala.com/login",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Simultala Awasiya Vidyalaya SAV",
       "source_url": "https://savbihar.ac.in/",
       "pdf_url": "https://api.biharsimultala.com/files/others/simultala-sixth/KV_1038_2026_Dt_28_11_2026.pdf",
@@ -133641,7 +133705,7 @@ window.PORTAL_DATA = {
       "action_url": "https://cdn.digialm.com/EForms/configuredHtml/33192/102813/o0zKIYO3CqWa8uMPmN/login.html",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Bharat Heavy Electrical Limited BHEL",
       "source_url": "https://careers.bhel.in/index.jsp",
       "pdf_url": "https://careers.bhel.in/ar_2027/Artisan_Detailed%20AD.pdf",
@@ -133740,7 +133804,7 @@ window.PORTAL_DATA = {
       "action_url": "https://uppsc.up.nic.in/CandidatePages/ExmCityDetails/ExamDistrict_InputPage.aspx?/8bFzGHgwwT1cw3dDFn/LPi6iFEBIeSmhNHlYJQvJcV6Y292SvZ3ps05532+6Zj5NgtQOHs11sQNeXK3V2qF4SfTyGkkuijk2DmXCKFt3+7NrT17I3PcEVgUBYaC3o0S7S3wurOaWytRnGaiD/lFoyEhJ+N3Dnx+qkxjGTNkDGA8t/dRRmeuFgv40Ghov8u5aK7kNDNMTRI=",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Uttar Pradesh Public Service Commission (UPPSC)",
       "source_url": "https://uppsc.up.nic.in/",
       "pdf_url": "https://uppsc.up.nic.in/Open_PDF.aspx?I4PnQ0tBagmNKfqXmoSUnj3RSz4YcAsN",
@@ -133882,9 +133946,9 @@ window.PORTAL_DATA = {
       "title": "UPPSC Medical Officer and Other Post Exam City 2026",
       "tag": "New",
       "action_url": "https://uppsc.up.nic.in/CandidatePages/ExmCityDetails/ExamDistrict_InputPage.aspx?/8bFzGHgwwRxiCDmIRUj7XBVGL79lLUvFbYPw7nMLE0D7xaU6X9dLVXEiWKfk1SgSPfZPbS12Cq6qYOj7tKw4rjpSYmH06hjmTA0LYTIzoGzEcmSkm2wKk0aO7gjMv4578mGua1vwT9G3pPqZNfZF1JBJciiixm49FGaiGEXAXWqwvTDIZx6FJeh13R96s7qiJZiMnI3a9o=",
-      "is_featured": 1,
-      "featured_badge": "New",
-      "created_at": "2026-12-10 12:00:22",
+      "is_featured": 0,
+      "featured_badge": null,
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Uttar Pradesh Public Service Commission UPPSC",
       "source_url": "https://uppsc.up.nic.in/",
       "pdf_url": "https://tinyurl.com/4jucnfse",
@@ -133997,8 +134061,8 @@ window.PORTAL_DATA = {
       "tag": "New",
       "action_url": "https://www.india.gov.in/",
       "is_featured": 1,
-      "featured_badge": "Hot",
-      "created_at": "2026-12-10 12:00:22",
+      "featured_badge": "New",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Union Public Service Commission (UPSC)",
       "source_url": "https://www.upsc.gov.in/",
       "pdf_url": "https://www.upsc.gov.in/content/extension-last-date-submission-online-application-form-assistant-provident-fund-commissioner",
@@ -134115,7 +134179,7 @@ window.PORTAL_DATA = {
       "action_url": "https://bpsconline.bihar.gov.in/candidate/login",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Bihar Public Service Commission (BPSC)",
       "source_url": "https://bpsc.bihar.gov.in/",
       "pdf_url": "https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/Advertisement-262026-District-Art-Culture-Officer-Art-Culture-Dept_BPSC-20261207-t6ar0e.pdf",
@@ -134204,7 +134268,7 @@ window.PORTAL_DATA = {
       "action_url": "https://bpsc.bihar.gov.in/",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Bihar Public Service Commission (BPSC)",
       "source_url": "https://bpsc.bihar.gov.in/",
       "pdf_url": "https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/Advertisement-272026-Exploration-Excavation-Officer-Art-Culture-Dept_BPSC-20261207-1oeckq.pdf",
@@ -134293,7 +134357,7 @@ window.PORTAL_DATA = {
       "action_url": "https://joinindiancoastguard.cdac.in/",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Join Indian Coast Guard ICG",
       "source_url": "https://joinindiancoastguard.cdac.in/",
       "pdf_url": "https://joinindiancoastguard.cdac.in/",
@@ -134360,7 +134424,7 @@ window.PORTAL_DATA = {
       "action_url": "https://bankappsweb.bankofbaroda.bank.in/Professional_Recruitment/",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Bank of Baroda (BOB)",
       "source_url": "https://bankofbaroda.bank.in/career/current-opportunities",
       "pdf_url": "https://bankofbaroda.bank.in/-/media/Project/BOB/CountryWebsites/India/Career/2026/26-12/Detailed-Advertisement-07-26.pdf",
@@ -134449,7 +134513,7 @@ window.PORTAL_DATA = {
       "action_url": "https://bankappsweb.bankofbaroda.bank.in/Prof_Recruit_Cont/",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Bank of Baroda (BOB)",
       "source_url": "https://bankofbaroda.bank.in/career/current-opportunities",
       "pdf_url": "https://bankofbaroda.bank.in/-/media/Project/BOB/CountryWebsites/India/Career/2026/26-12/Detailed-Advertisement-07-25.pdf",
@@ -134538,7 +134602,7 @@ window.PORTAL_DATA = {
       "action_url": "https://ibpsreg.ibps.in/nseclnove26/",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "National Seeds Corporation Limited (NSC)",
       "source_url": "https://indiaseeds.com/current-vacancy",
       "pdf_url": "https://www.indiaseeds.com/career/2026Rec/RecAdv2026.pdf",
@@ -134625,7 +134689,7 @@ window.PORTAL_DATA = {
       "action_url": "https://www.apprenticeshipindia.gov.in/",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Jammu & Kashmir Bank",
       "source_url": "https://jkb.bank.in/career",
       "pdf_url": "https://jkb.bank.in/sites/default/files/2026-12/Annexure-B.pdf",
@@ -134719,7 +134783,7 @@ window.PORTAL_DATA = {
       "action_url": "https://esic.gov.in/recruitments",
       "is_featured": 1,
       "featured_badge": "New",
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Employees State Insurance Corporation (ESIC)",
       "source_url": "https://esic.gov.in/recruitments",
       "pdf_url": "https://esic.gov.in/attachments/recruitmentfile/Advertisement_for_Recruitment_of_Insurance_Medical_Officers_Grade_II_IMO_Gr_II_in_ESI_Corporation_quot_and_quot_Details_of_candidates_of_Combined_Medical_Services_Examination_2025_on_the_PRATIBHA_Setu_portal_of_UPSC_1796709134.pdf",
@@ -134804,7 +134868,7 @@ window.PORTAL_DATA = {
       "action_url": "https://midhani-india.in/",
       "is_featured": 1,
       "featured_badge": "Hot",
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Mishra Dhatu Nigam Limited (MDNL)",
       "source_url": "https://midhani-india.in/",
       "pdf_url": "https://midhani-india.in/WordPress-content/uploads/2018/11/Detailed-Advertisement_SRD_Final_English.pdf",
@@ -134891,7 +134955,7 @@ window.PORTAL_DATA = {
       "action_url": "https://www.upprpb.in/",
       "is_featured": 1,
       "featured_badge": "Live",
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Uttar Pradesh Police Recruitment & Promotion Board UPPRPB",
       "source_url": "https://uppbpb.gov.in/Home/Index",
       "pdf_url": "https://uppbpb.gov.in/",
@@ -134904,7 +134968,7 @@ window.PORTAL_DATA = {
       "slug": "up-police-constable-online-form-2026",
       "meta": {
         "full_title": "UP Police UPPRPB Constable Recruitment 2026-27 Apply Online for 2954 Post",
-        "post_date": "10 December 2026 | 01:02 PM",
+        "post_date": "11 December 2026 | 08:32 PM",
         "short_info": "Uttar Pradesh Police Recruitment & Promotion Board UPPRPB has released the notification for the recruitment of UP Police Constable Recruitment 2026-27. Those Candidates Are Interested to the Following UP Police Constable (Sipahi) Recruitment 2026-2027 Vacancy Can Apply Online from 11/12/2026 to 10/01/2027 . See the advertisement for information related to age limit, syllabus, selection procedure, pay scale and all other information 2026-27.",
         "important_dates": [
           "Application Begin :",
@@ -134940,7 +135004,7 @@ window.PORTAL_DATA = {
             "label": "Apply Online (OTR)",
             "links": [
               {
-                "text": "Link Will be Activate on 11/12/2026",
+                "text": "Click Here",
                 "url": "https://www.upprpb.in/",
                 "is_pdf": false
               }
@@ -134979,7 +135043,7 @@ window.PORTAL_DATA = {
       "action_url": "https://cdn.digialm.com//EForms/configuredHtml/1258/103205/ZgEtN2KGsExrcV0Lqd/login.html",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Border Security Force (BSF)",
       "source_url": "https://rectt.bsf.gov.in/login",
       "pdf_url": "https://d3t79nicn48uzj.cloudfront.net/bsf/custom/1794303046.pdf",
@@ -135112,7 +135176,7 @@ window.PORTAL_DATA = {
       "action_url": "https://cdn.digialm.com/EForms/configuredHtml/1258/102029/login.html",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "National Capital Region Transport Corporation (NCRTC)",
       "source_url": "https://ncrtc.in/elementor-39298/",
       "pdf_url": "https://ncrtc.in/wp-content/uploads/2026/12/Objection-Management-Note.pdf",
@@ -135249,7 +135313,7 @@ window.PORTAL_DATA = {
       "action_url": "https://cdn3.digialm.com/EForms/configuredHtml/32912/100521/login.html",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Supreme Court of India SCI",
       "source_url": "https://www.sci.gov.in/",
       "pdf_url": "https://cdnbbsr.s3waas.gov.in/s3ec0490f1f4972d133619a60c30f3559e/uploads/2026/12/2026120763.pdf",
@@ -135356,7 +135420,7 @@ window.PORTAL_DATA = {
       "action_url": "https://www.nclcil.in/data-listing/pages/recruitment",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Northern Coalfield Limited NCL",
       "source_url": "https://www.nclcil.in/",
       "pdf_url": "https://www.nclcil.in/media/documents/Adobe_Scan_15_Jun_2026.pdf",
@@ -135488,7 +135552,7 @@ window.PORTAL_DATA = {
       "action_url": "https://rrb.digialm.com//EForms/configuredHtml/33244/103377/VCEkJmRHV2o6qDNSV4/login.html",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Railway Recruitment Boards (RRB)",
       "source_url": "https://indianrailways.gov.in/",
       "pdf_url": "https://www.india.gov.in/",
@@ -135628,7 +135692,7 @@ window.PORTAL_DATA = {
       "action_url": "https://cdn3.digialm.com/EForms/configuredHtml/31586/101679/login.html",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Government Institute of Medical Sciences (GIMS)",
       "source_url": "https://www.gims.ac.in/recruitment.html",
       "pdf_url": "https://www.india.gov.in/",
@@ -135736,7 +135800,7 @@ window.PORTAL_DATA = {
       "action_url": "https://nflreg.com/",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "National Fertilizer Limited NFL",
       "source_url": "https://www.nationalfertilizers.com/index.php?option=com_content&view=article&id=344&Itemid=123",
       "pdf_url": "https://careers.nfl.co.in/uploads/upload_datails_doc/01-NFL2026-13.05.2026-management_trainee.pdf",
@@ -135843,7 +135907,7 @@ window.PORTAL_DATA = {
       "action_url": "https://consortiumofnlus.ac.in/clat-2027/",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Consortium of National Law Universities",
       "source_url": "https://consortiumofnlus.ac.in/",
       "pdf_url": "https://s3.ap-south-1.amazonaws.com/files2027.consortiumofnlus.ac.in/sites/consortiumofnlus.ac.in/entity-uploads/notification/attachment/Attachment_e45ec3b79ed04b9889e77c41536e429c_84196.pdf",
@@ -136008,7 +136072,7 @@ window.PORTAL_DATA = {
       "action_url": "https://sso.rajasthan.gov.in/",
       "is_featured": 1,
       "featured_badge": "Live",
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Rajasthan Public Service Commission (RPSC)",
       "source_url": "https://rpsc.rajasthan.gov.in/news",
       "pdf_url": "https://rpsc.rajasthan.gov.in/Static/Result/ED163D5FEE7C49D8866167D1C00CE0C0.pdf",
@@ -136157,7 +136221,7 @@ window.PORTAL_DATA = {
       "action_url": "https://sso.rajasthan.gov.in/",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Rajasthan Public Service Commission (RPSC)",
       "source_url": "https://rpsc.rajasthan.gov.in/news",
       "pdf_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/5E5D728E-CF01-4EC1-B2CD-90BB089CA685.pdf",
@@ -136295,6 +136359,170 @@ window.PORTAL_DATA = {
           }
         ],
         "source_feed_id": "rajasthan-aae-03-2025"
+      }
+    },
+    "585": {
+      "id": 585,
+      "recruitment_id": null,
+      "category": "ADMIT_CARD",
+      "title": "Rajasthan RSSB LDC / Junior Assistant Typing Test Exam Schedule 2026",
+      "tag": "New",
+      "action_url": "https://recruitment.rajasthan.gov.in/",
+      "is_featured": 1,
+      "featured_badge": "Live",
+      "created_at": "2026-12-11 11:02:39",
+      "source_portal": "Rajasthan Staff Selection Board RSSB RSMSSB",
+      "source_url": "https://rssb.rajasthan.gov.in/",
+      "pdf_url": "https://rssb.rajasthan.gov.in/storage/advertisement_item/1768228435.pdf",
+      "qualification_level": "Graduate",
+      "sector": "Defence",
+      "state": "Rajasthan",
+      "registration_url": "https://sso.rajasthan.gov.in/",
+      "login_url": "https://recruitment.rajasthan.gov.in/",
+      "cutoff_pdf_url": "",
+      "slug": "rajasthan-rssb-ldc-junior-assistant-typing-test-exam-schedule-2026",
+      "meta": {
+        "full_title": "Rajasthan Staff Selection Board RSSB LDC / Junior Assistant Recruitment 2026 Typing Test Exam Schedule",
+        "post_date": "10 December 2026 | 06:34 PM",
+        "short_info": "Rajasthan Staff Selection Board RSSB RSMSSB has released the LDC / Junior Assistant Notification 2026. Those candidates who are Enrolled in this Rajasthan LDC / Junior Assistant Recruitment 2026 Exam can Download Typing Exam Schedule. Read the notification for RSSSB LDC / Jr. Assistant Exam, eligibility, Subject Details information, Document Required, age limit, How to Apply and all other information.",
+        "important_dates": [
+          "Application Begin :",
+          "15/01/2026",
+          "Last Date for Apply Online :",
+          "13/02/2026",
+          "Last Date Pay Exam Fee :",
+          "13/02/2026",
+          "Exam Date :",
+          "05 July 2026",
+          "Exam City Available :",
+          "26/06/2026"
+        ],
+        "application_fee": [
+          "General / OBC:",
+          "600/",
+          "OBC NCL / SC / ST :",
+          "400/",
+          "Correction Fee :",
+          "300/",
+          "Pay the Examination Fee Through Cast at E Challan or Debit Card, Credit Card, Net Banking"
+        ],
+        "age_limit": [
+          "RSSB LDC / Jr Assistant Notification 2026 :",
+          "Minimum Age :",
+          "18 Years",
+          "Maximum Age :",
+          "40 Years",
+          "Age Relaxation Extra as per RSSB LDC / Jr Assistant Recruitment Rules."
+        ],
+        "total_vacancy": "10644 Post",
+        "important_links": [
+          {
+            "label": "Download Admit Card",
+            "links": [
+              {
+                "text": "Link will be Activate on 14/12/2026",
+                "url": "https://recruitment.rajasthan.gov.in/",
+                "is_pdf": false
+              }
+            ]
+          },
+          {
+            "label": "Download Typing Test Schedule",
+            "links": [
+              {
+                "text": "Click Here",
+                "url": "https://rssb.rajasthan.gov.in/storage/news_item/1796901648.pdf",
+                "is_pdf": true
+              }
+            ]
+          },
+          {
+            "label": "Download Result",
+            "links": [
+              {
+                "text": "Non TSP",
+                "url": "https://www.india.gov.in/",
+                "is_pdf": false
+              },
+              {
+                "text": "TSP",
+                "url": "https://www.india.gov.in/",
+                "is_pdf": false
+              },
+              {
+                "text": "Cutoff",
+                "url": "https://www.india.gov.in/",
+                "is_pdf": false
+              }
+            ]
+          },
+          {
+            "label": "Download Primary Answer Key",
+            "links": [
+              {
+                "text": "Click Here",
+                "url": "https://rssb.rajasthan.gov.in/answerkeys",
+                "is_pdf": false
+              }
+            ]
+          },
+          {
+            "label": "Download Admit Card",
+            "links": [
+              {
+                "text": "Server 1",
+                "url": "https://recruitment.rajasthan.gov.in/rectlogingetadmitcard",
+                "is_pdf": false
+              },
+              {
+                "text": "Server 2",
+                "url": "https://sso.rajasthan.gov.in/",
+                "is_pdf": false
+              }
+            ]
+          },
+          {
+            "label": "Download Exam Schedule",
+            "links": [
+              {
+                "text": "Click Here",
+                "url": "https://www.india.gov.in/",
+                "is_pdf": false
+              }
+            ]
+          },
+          {
+            "label": "Apply Online",
+            "links": [
+              {
+                "text": "Click Here",
+                "url": "https://sso.rajasthan.gov.in/",
+                "is_pdf": false
+              }
+            ]
+          },
+          {
+            "label": "Download Notification",
+            "links": [
+              {
+                "text": "Click Here",
+                "url": "https://rssb.rajasthan.gov.in/storage/advertisement_item/1768228435.pdf",
+                "is_pdf": true
+              }
+            ]
+          },
+          {
+            "label": "Official Website",
+            "links": [
+              {
+                "text": "Click Here",
+                "url": "https://rssb.rajasthan.gov.in/",
+                "is_pdf": false
+              }
+            ]
+          }
+        ],
+        "source_feed_id": "rssb-ldc-jr-asst-04-2026"
       }
     }
   },
@@ -138622,7 +138850,7 @@ window.PORTAL_DATA = {
       "action_url": "https://www.india.gov.in/",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Government Recruitment Commission",
       "source_url": "https://upcisb.upsdc.gov.in/",
       "pdf_url": "https://www.india.gov.in/",
@@ -142829,12 +143057,12 @@ window.PORTAL_DATA = {
       "action_url": "https://stetregistration.cbrt.co.in/",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-10 13:55:15",
       "source_portal": "Bihar School Examination Board (BSEB)",
       "source_url": "https://biharboardonline.com/",
       "pdf_url": "https://www.india.gov.in/",
-      "qualification_level": "12th Pass",
-      "sector": "Defence",
+      "qualification_level": "Graduate",
+      "sector": "State",
       "state": "Bihar",
       "registration_url": "https://stetregistration.cbrt.co.in/",
       "login_url": "https://stetregistration.cbrt.co.in/",
@@ -142969,7 +143197,7 @@ window.PORTAL_DATA = {
       "action_url": "https://applyssb.com/admitcards_dme_hcmin/applicationAfterIndex",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Government Recruitment Commission",
       "source_url": "http://www.ssbrectt.gov.in/default.aspx",
       "pdf_url": "https://www.india.gov.in/",
@@ -143524,7 +143752,7 @@ window.PORTAL_DATA = {
       "action_url": "http://ibpsreg.ibps.in/rrboaxvaug26/opyexcla_nov26/login.php?appid=938356007e1899e1dcd222a992f77ba0",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Railway Recruitment Boards (RRB)",
       "source_url": "https://ibps.in/",
       "pdf_url": "https://www.ibps.in/wp-content/uploads/IMPORTANT-NOTICE_Edit_Window_RRBs.pdf",
@@ -146311,7 +146539,7 @@ window.PORTAL_DATA = {
       "action_url": "https://cdn.digialm.com//EForms/configuredHtml/1258/103242/y4tDwHLgKSH0m7qEmL/login.html",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Central Industrial Security Force (CISF)",
       "source_url": "https://cisfrectt.cisf.gov.in/",
       "pdf_url": "https://cisfrectt.cisf.gov.in/file_open.php?fnm=zy59kv5iSNgzpzLTtsnMM_CtF4wAhcAobbHD7X7Qt96ypQpsxRlvpzJ5jG8TL5Z46qtcdNQpHyBsTn4mSQ2Gm6VL_XI4MpPH1HGICx5DZio",
@@ -146460,7 +146688,7 @@ window.PORTAL_DATA = {
       "action_url": "https://cdn.digialm.com//EForms/configuredHtml/1258/103242/y4tDwHLgKSH0m7qEmL/login.html",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Central Industrial Security Force (CISF)",
       "source_url": "https://cisfrectt.in/",
       "pdf_url": "https://cisfrectt.cisf.gov.in/file_open.php?fnm=zy59kv5iSNgzpzLTtsnMM_CtF4wAhcAobbHD7X7Qt96ypQpsxRlvpzJ5jG8TL5Z46qtcdNQpHyBsTn4mSQ2Gm6VL_XI4MpPH1HGICx5DZio",
@@ -157021,7 +157249,7 @@ window.PORTAL_DATA = {
       "action_url": "https://cdn3.digialm.com/EForms/configuredHtml/32912/102864/14v7jBxcoPI08LH2vw/login.html",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Supreme Court of India SCI",
       "source_url": "https://www.sci.gov.in/",
       "pdf_url": "https://cdnbbsr.s3waas.gov.in/s3ec0490f1f4972d133619a60c30f3559e/uploads/2026/10/2026101325.pdf",
@@ -157674,7 +157902,7 @@ window.PORTAL_DATA = {
       "source_url": "https://upsssc.gov.in//default.aspx",
       "pdf_url": "https://upsssc.gov.in//ViewPdf.aspx?LeBgLPSGPet1MyfO0eOSuUd3gj2eAtZLFvkka1uXyPo=",
       "qualification_level": "Graduate",
-      "sector": "Central Govt",
+      "sector": "State",
       "state": "Uttar Pradesh",
       "registration_url": "https://upsssc.gov.in/Interface/Pet_Applicant_Login.aspx?XypFBQE4iV1c253zIzQf/1bfpwtafzhKkoX7oscb7lw=",
       "login_url": "https://ssc.gov.in/",
@@ -157943,7 +158171,7 @@ window.PORTAL_DATA = {
       "action_url": "https://ssc.gov.in/",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Uttar Pradesh Subordinate Service Selection Commission (UPSSSC)",
       "source_url": "http://upsssc.gov.in/Default.aspx",
       "pdf_url": "https://drive.google.com/file/d/1m-NpfwvfkSTdh7B-wMbcN-ib5gku4Oyc/view",
@@ -158152,7 +158380,7 @@ window.PORTAL_DATA = {
       "action_url": "https://uptet.upessc.org/otr/",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Uttar Pradesh Education Service Selection Commission (UPESSC)",
       "source_url": "https://upessc.up.gov.in/",
       "pdf_url": "https://upessc.up.gov.in/Notice/f098-447d-4906-08fa-259b.pdf",
@@ -158450,7 +158678,7 @@ window.PORTAL_DATA = {
       "action_url": "https://jactetonline.com/",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Jharkhand Academic Council",
       "source_url": "https://jacexamportal.in/",
       "pdf_url": "https://jac-projects.s3.ap-south-1.amazonaws.com/JHTET_2026/PRODUCTION_CANDIDATE_DOCS/NOTICES/1790664361_6bff44bde7.pdf?response-content-type=application%2Fpdf&response-content-disposition=inline&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAYBPIGXBXP63UTJ4E%2F20261029%2Fap-south-1%2Fs3%2Faws4_request&X-Amz-Date=20261029T080644Z&X-Amz-SignedHeaders=host&X-Amz-Expires=3600&X-Amz-Signature=b063dc11ce600ff9deb765ffc91d348703495884828aee8caad705ee70913f4d",
@@ -158583,7 +158811,7 @@ window.PORTAL_DATA = {
       "action_url": "https://phc-recruitment.com/",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Patna High Court PHC",
       "source_url": "https://patnahighcourt.gov.in/",
       "pdf_url": "https://www.india.gov.in/",
@@ -158682,7 +158910,7 @@ window.PORTAL_DATA = {
       "action_url": "https://esb.mponline.gov.in/Portal/Examinations/Vyapam/examsList.aspx",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Madhya Pradesh Employees Selection Board (MPESB)",
       "source_url": "https://esb.mp.gov.in/e_default.html",
       "pdf_url": "https://www.india.gov.in/",
@@ -158801,7 +159029,7 @@ window.PORTAL_DATA = {
       "action_url": "https://upsssc.gov.in//AllNotifications.aspx",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Uttar Pradesh Subordinate Service Selection Commission (UPSSSC)",
       "source_url": "https://upsssc.gov.in/",
       "pdf_url": "https://upsssc.gov.in/ViewPdf.aspx?Y4xbAdM1Qk3NFZsKvFUIS5GrgH7FqWWLlUWSnON7Kjw=",
@@ -158945,7 +159173,7 @@ window.PORTAL_DATA = {
       "action_url": "https://examinationservices.nic.in/recsys2026/root/Home.aspx?enc=Ei4cajBkK1gZSfgr53ImFdjoojMEdElwjdIyoUFL7zFG0/iUe3TLUpr8BDubooUX",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Allahabad High Court",
       "source_url": "https://www.allahabadhighcourt.in/",
       "pdf_url": "https://allahabadhighcourt.in/event/event_27753_04-12-2026.pdf",
@@ -159094,7 +159322,7 @@ window.PORTAL_DATA = {
       "action_url": "https://upsssc.gov.in//AllNotifications.aspx",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Uttar Pradesh Subordinate Service Selection Commission (UPSSSC)",
       "source_url": "https://upsssc.gov.in/",
       "pdf_url": "https://upsssc.gov.in/ViewPdf.aspx?Y4xbAdM1Qk3LVYO8KZLbg0TRB/mCKrGKQNGqrHViKeU=",
@@ -159263,7 +159491,7 @@ window.PORTAL_DATA = {
       "action_url": "https://sso.rajasthan.gov.in/",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Rajasthan Staff Selection Board (RSSB)",
       "source_url": "https://rssb.rajasthan.gov.in/",
       "pdf_url": "https://www.india.gov.in/",
@@ -159398,7 +159626,7 @@ window.PORTAL_DATA = {
       "action_url": "https://bit.ly/3pA3Wgj",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Uttar Pradesh Subordinate Service Selection Commission (UPSSSC)",
       "source_url": "http://upsssc.gov.in/Default.aspx",
       "pdf_url": "https://upsssc.gov.in/ViewPdf.aspx?o3zvZdcK2dQwmfnZQx07jiRfeUEF/gbivozqXZZS/SA=",
@@ -159614,11 +159842,10 @@ window.PORTAL_DATA = {
       "qualification_level": "Graduate",
       "sector": "Central",
       "state": "All India",
-      "registration_url": "",
-      "login_url": "",
-      "cutoff_pdf_url": "",
-      "slug": "upsc-civil-services-mains-2026-written-result-interview-schedule",
-      "meta": {}
+      "registration_url": null,
+      "login_url": null,
+      "cutoff_pdf_url": null,
+      "slug": "upsc-civil-services-mains-2026-written-result-interview-schedule"
     },
     "ssc-cgl-2026-tier-i-final-marks-qualifying-cutoff-list": {
       "id": 235,
@@ -159636,11 +159863,10 @@ window.PORTAL_DATA = {
       "qualification_level": "Graduate",
       "sector": "Central",
       "state": "All India",
-      "registration_url": "",
-      "login_url": "",
-      "cutoff_pdf_url": "",
-      "slug": "ssc-cgl-2026-tier-i-final-marks-qualifying-cutoff-list",
-      "meta": {}
+      "registration_url": null,
+      "login_url": null,
+      "cutoff_pdf_url": null,
+      "slug": "ssc-cgl-2026-tier-i-final-marks-qualifying-cutoff-list"
     },
     "rrb-technician-grade-i-iii-cen-02-2025-document-verification-result-20": {
       "id": 236,
@@ -159658,11 +159884,10 @@ window.PORTAL_DATA = {
       "qualification_level": "10th/12th/Graduate",
       "sector": "Railway",
       "state": "All India",
-      "registration_url": "",
-      "login_url": "",
-      "cutoff_pdf_url": "",
-      "slug": "rrb-technician-grade-i-iii-cen-02-2025-document-verification-result-20",
-      "meta": {}
+      "registration_url": null,
+      "login_url": null,
+      "cutoff_pdf_url": null,
+      "slug": "rrb-technician-grade-i-iii-cen-02-2025-document-verification-result-20"
     },
     "ibps-po-mt-crp-xvi-prelims-scorecard-cutoff-marks-2026": {
       "id": 237,
@@ -159680,11 +159905,10 @@ window.PORTAL_DATA = {
       "qualification_level": "Graduate",
       "sector": "Bank",
       "state": "All India",
-      "registration_url": "",
-      "login_url": "",
-      "cutoff_pdf_url": "",
-      "slug": "ibps-po-mt-crp-xvi-prelims-scorecard-cutoff-marks-2026",
-      "meta": {}
+      "registration_url": null,
+      "login_url": null,
+      "cutoff_pdf_url": null,
+      "slug": "ibps-po-mt-crp-xvi-prelims-scorecard-cutoff-marks-2026"
     },
     "uppsc-combined-state-upper-subordinate-pcs-2026-prelims-result": {
       "id": 238,
@@ -159702,11 +159926,10 @@ window.PORTAL_DATA = {
       "qualification_level": "Graduate",
       "sector": "State",
       "state": "Uttar Pradesh",
-      "registration_url": "",
-      "login_url": "",
-      "cutoff_pdf_url": "",
-      "slug": "uppsc-combined-state-upper-subordinate-pcs-2026-prelims-result",
-      "meta": {}
+      "registration_url": null,
+      "login_url": null,
+      "cutoff_pdf_url": null,
+      "slug": "uppsc-combined-state-upper-subordinate-pcs-2026-prelims-result"
     },
     "hssc-haryana-police-constable-gd-2026-physical-screening-test-pst-resu": {
       "id": 239,
@@ -159724,11 +159947,10 @@ window.PORTAL_DATA = {
       "qualification_level": "12th",
       "sector": "Police",
       "state": "Haryana",
-      "registration_url": "",
-      "login_url": "",
-      "cutoff_pdf_url": "",
-      "slug": "hssc-haryana-police-constable-gd-2026-physical-screening-test-pst-resu",
-      "meta": {}
+      "registration_url": null,
+      "login_url": null,
+      "cutoff_pdf_url": null,
+      "slug": "hssc-haryana-police-constable-gd-2026-physical-screening-test-pst-resu"
     },
     "dsssb-nursing-officer-pharmacist-ldc-result-notice-2026": {
       "id": 240,
@@ -159746,11 +159968,10 @@ window.PORTAL_DATA = {
       "qualification_level": "12th/Graduate",
       "sector": "State",
       "state": "Delhi",
-      "registration_url": "",
-      "login_url": "",
-      "cutoff_pdf_url": "",
-      "slug": "dsssb-nursing-officer-pharmacist-ldc-result-notice-2026",
-      "meta": {}
+      "registration_url": null,
+      "login_url": null,
+      "cutoff_pdf_url": null,
+      "slug": "dsssb-nursing-officer-pharmacist-ldc-result-notice-2026"
     },
     "sbi-clerk-junior-associates-final-waitlist-scorecard-2026": {
       "id": 241,
@@ -159768,11 +159989,10 @@ window.PORTAL_DATA = {
       "qualification_level": "Graduate",
       "sector": "Bank",
       "state": "All India",
-      "registration_url": "",
-      "login_url": "",
-      "cutoff_pdf_url": "",
-      "slug": "sbi-clerk-junior-associates-final-waitlist-scorecard-2026",
-      "meta": {}
+      "registration_url": null,
+      "login_url": null,
+      "cutoff_pdf_url": null,
+      "slug": "sbi-clerk-junior-associates-final-waitlist-scorecard-2026"
     },
     "ssc-mts-havaldar-cbic-cbn-2026-tier-i-e-admit-card-city-intimation": {
       "id": 242,
@@ -159790,11 +160010,10 @@ window.PORTAL_DATA = {
       "qualification_level": "12th",
       "sector": "Central",
       "state": "All India",
-      "registration_url": "",
-      "login_url": "",
-      "cutoff_pdf_url": "",
-      "slug": "ssc-mts-havaldar-cbic-cbn-2026-tier-i-e-admit-card-city-intimation",
-      "meta": {}
+      "registration_url": null,
+      "login_url": null,
+      "cutoff_pdf_url": null,
+      "slug": "ssc-mts-havaldar-cbic-cbn-2026-tier-i-e-admit-card-city-intimation"
     },
     "upsc-engineering-services-ese-mains-2026-e-admit-card-out": {
       "id": 243,
@@ -159812,11 +160031,10 @@ window.PORTAL_DATA = {
       "qualification_level": "Graduate",
       "sector": "Central",
       "state": "All India",
-      "registration_url": "",
-      "login_url": "",
-      "cutoff_pdf_url": "",
-      "slug": "upsc-engineering-services-ese-mains-2026-e-admit-card-out",
-      "meta": {}
+      "registration_url": null,
+      "login_url": null,
+      "cutoff_pdf_url": null,
+      "slug": "upsc-engineering-services-ese-mains-2026-e-admit-card-out"
     },
     "rrb-rpf-sub-inspector-constable-pet-pmt-hall-ticket-2026": {
       "id": 244,
@@ -159834,11 +160052,10 @@ window.PORTAL_DATA = {
       "qualification_level": "10th/12th/Graduate",
       "sector": "Railway",
       "state": "All India",
-      "registration_url": "",
-      "login_url": "",
-      "cutoff_pdf_url": "",
-      "slug": "rrb-rpf-sub-inspector-constable-pet-pmt-hall-ticket-2026",
-      "meta": {}
+      "registration_url": null,
+      "login_url": null,
+      "cutoff_pdf_url": null,
+      "slug": "rrb-rpf-sub-inspector-constable-pet-pmt-hall-ticket-2026"
     },
     "ibps-clerk-crp-xvi-mains-call-letter-2026-download": {
       "id": 245,
@@ -159856,11 +160073,10 @@ window.PORTAL_DATA = {
       "qualification_level": "Graduate",
       "sector": "Bank",
       "state": "All India",
-      "registration_url": "",
-      "login_url": "",
-      "cutoff_pdf_url": "",
-      "slug": "ibps-clerk-crp-xvi-mains-call-letter-2026-download",
-      "meta": {}
+      "registration_url": null,
+      "login_url": null,
+      "cutoff_pdf_url": null,
+      "slug": "ibps-clerk-crp-xvi-mains-call-letter-2026-download"
     },
     "up-police-sub-inspector-confidential-asi-typing-test-admit-card-2026": {
       "id": 246,
@@ -159878,11 +160094,10 @@ window.PORTAL_DATA = {
       "qualification_level": "12th",
       "sector": "Police",
       "state": "Uttar Pradesh",
-      "registration_url": "",
-      "login_url": "",
-      "cutoff_pdf_url": "",
-      "slug": "up-police-sub-inspector-confidential-asi-typing-test-admit-card-2026",
-      "meta": {}
+      "registration_url": null,
+      "login_url": null,
+      "cutoff_pdf_url": null,
+      "slug": "up-police-sub-inspector-confidential-asi-typing-test-admit-card-2026"
     },
     "rpsc-ras-rts-combined-competitive-prelims-2026-exam-city-admit-card": {
       "id": 247,
@@ -159900,11 +160115,10 @@ window.PORTAL_DATA = {
       "qualification_level": "Graduate",
       "sector": "State",
       "state": "Rajasthan",
-      "registration_url": "",
-      "login_url": "",
-      "cutoff_pdf_url": "",
-      "slug": "rpsc-ras-rts-combined-competitive-prelims-2026-exam-city-admit-card",
-      "meta": {}
+      "registration_url": null,
+      "login_url": null,
+      "cutoff_pdf_url": null,
+      "slug": "rpsc-ras-rts-combined-competitive-prelims-2026-exam-city-admit-card"
     },
     "nta-csir-ugc-net-october-2026-session-city-intimation-admit-card": {
       "id": 248,
@@ -159922,11 +160136,10 @@ window.PORTAL_DATA = {
       "qualification_level": "Post Graduate",
       "sector": "Teaching",
       "state": "All India",
-      "registration_url": "",
-      "login_url": "",
-      "cutoff_pdf_url": "",
-      "slug": "nta-csir-ugc-net-october-2026-session-city-intimation-admit-card",
-      "meta": {}
+      "registration_url": null,
+      "login_url": null,
+      "cutoff_pdf_url": null,
+      "slug": "nta-csir-ugc-net-october-2026-session-city-intimation-admit-card"
     },
     "upsc-combined-medical-services-cms-ies-iss-examination-2026-online-for": {
       "id": 249,
@@ -159944,11 +160157,10 @@ window.PORTAL_DATA = {
       "qualification_level": "Graduate",
       "sector": "Central",
       "state": "All India",
-      "registration_url": "",
-      "login_url": "",
-      "cutoff_pdf_url": "",
-      "slug": "upsc-combined-medical-services-cms-ies-iss-examination-2026-online-for",
-      "meta": {}
+      "registration_url": null,
+      "login_url": null,
+      "cutoff_pdf_url": null,
+      "slug": "upsc-combined-medical-services-cms-ies-iss-examination-2026-online-for"
     },
     "ssc-junior-engineer-civil-mechanical-electrical-je-2026-online-form": {
       "id": 250,
@@ -159966,11 +160178,10 @@ window.PORTAL_DATA = {
       "qualification_level": "Diploma/Graduate",
       "sector": "Central",
       "state": "All India",
-      "registration_url": "",
-      "login_url": "",
-      "cutoff_pdf_url": "",
-      "slug": "ssc-junior-engineer-civil-mechanical-electrical-je-2026-online-form",
-      "meta": {}
+      "registration_url": null,
+      "login_url": null,
+      "cutoff_pdf_url": null,
+      "slug": "ssc-junior-engineer-civil-mechanical-electrical-je-2026-online-form"
     },
     "railway-rrb-group-d-level-1-track-maintainer-pointsman-cen-09-2026-onl": {
       "id": 251,
@@ -159988,11 +160199,10 @@ window.PORTAL_DATA = {
       "qualification_level": "10th/12th/Graduate",
       "sector": "Railway",
       "state": "All India",
-      "registration_url": "",
-      "login_url": "",
-      "cutoff_pdf_url": "",
-      "slug": "railway-rrb-group-d-level-1-track-maintainer-pointsman-cen-09-2026-onl",
-      "meta": {}
+      "registration_url": null,
+      "login_url": null,
+      "cutoff_pdf_url": null,
+      "slug": "railway-rrb-group-d-level-1-track-maintainer-pointsman-cen-09-2026-onl"
     },
     "ibps-specialist-officer-crp-spl-xvi-it-agriculture-law-officer-online": {
       "id": 252,
@@ -160010,11 +160220,10 @@ window.PORTAL_DATA = {
       "qualification_level": "Graduate",
       "sector": "Bank",
       "state": "All India",
-      "registration_url": "",
-      "login_url": "",
-      "cutoff_pdf_url": "",
-      "slug": "ibps-specialist-officer-crp-spl-xvi-it-agriculture-law-officer-online",
-      "meta": {}
+      "registration_url": null,
+      "login_url": null,
+      "cutoff_pdf_url": null,
+      "slug": "ibps-specialist-officer-crp-spl-xvi-it-agriculture-law-officer-online"
     },
     "sbi-specialist-cadre-officers-sco-assistant-manager-system-2026-online": {
       "id": 253,
@@ -160032,11 +160241,10 @@ window.PORTAL_DATA = {
       "qualification_level": "Graduate",
       "sector": "Bank",
       "state": "All India",
-      "registration_url": "",
-      "login_url": "",
-      "cutoff_pdf_url": "",
-      "slug": "sbi-specialist-cadre-officers-sco-assistant-manager-system-2026-online",
-      "meta": {}
+      "registration_url": null,
+      "login_url": null,
+      "cutoff_pdf_url": null,
+      "slug": "sbi-specialist-cadre-officers-sco-assistant-manager-system-2026-online"
     },
     "uppsc-review-officer-ro-assistant-review-officer-aro-2026-online-form": {
       "id": 254,
@@ -160054,11 +160262,10 @@ window.PORTAL_DATA = {
       "qualification_level": "Graduate",
       "sector": "State",
       "state": "Uttar Pradesh",
-      "registration_url": "",
-      "login_url": "",
-      "cutoff_pdf_url": "",
-      "slug": "uppsc-review-officer-ro-assistant-review-officer-aro-2026-online-form",
-      "meta": {}
+      "registration_url": null,
+      "login_url": null,
+      "cutoff_pdf_url": null,
+      "slug": "uppsc-review-officer-ro-assistant-review-officer-aro-2026-online-form"
     },
     "dsssb-delhi-tgt-prt-assistant-teacher-patwari-recruitment-2026-5-118-p": {
       "id": 255,
@@ -160076,11 +160283,10 @@ window.PORTAL_DATA = {
       "qualification_level": "12th/Graduate",
       "sector": "Teaching",
       "state": "Delhi",
-      "registration_url": "",
-      "login_url": "",
-      "cutoff_pdf_url": "",
-      "slug": "dsssb-delhi-tgt-prt-assistant-teacher-patwari-recruitment-2026-5-118-p",
-      "meta": {}
+      "registration_url": null,
+      "login_url": null,
+      "cutoff_pdf_url": null,
+      "slug": "dsssb-delhi-tgt-prt-assistant-teacher-patwari-recruitment-2026-5-118-p"
     },
     "ssc-chsl-2026-tier-i-final-answer-key-question-paper-response-sheet": {
       "id": 256,
@@ -160098,11 +160304,10 @@ window.PORTAL_DATA = {
       "qualification_level": "12th",
       "sector": "Central",
       "state": "All India",
-      "registration_url": "",
-      "login_url": "",
-      "cutoff_pdf_url": "",
-      "slug": "ssc-chsl-2026-tier-i-final-answer-key-question-paper-response-sheet",
-      "meta": {}
+      "registration_url": null,
+      "login_url": null,
+      "cutoff_pdf_url": null,
+      "slug": "ssc-chsl-2026-tier-i-final-answer-key-question-paper-response-sheet"
     },
     "rrb-group-d-ntpc-2026-revised-cbt-exam-pattern-official-syllabus-pdf": {
       "id": 257,
@@ -160120,11 +160325,10 @@ window.PORTAL_DATA = {
       "qualification_level": "10th/12th/Graduate",
       "sector": "Railway",
       "state": "All India",
-      "registration_url": "",
-      "login_url": "",
-      "cutoff_pdf_url": "",
-      "slug": "rrb-group-d-ntpc-2026-revised-cbt-exam-pattern-official-syllabus-pdf",
-      "meta": {}
+      "registration_url": null,
+      "login_url": null,
+      "cutoff_pdf_url": null,
+      "slug": "rrb-group-d-ntpc-2026-revised-cbt-exam-pattern-official-syllabus-pdf"
     },
     "nta-jee-main-2027-session-i-online-application-form-information-bullet": {
       "id": 258,
@@ -160142,11 +160346,10 @@ window.PORTAL_DATA = {
       "qualification_level": "12th",
       "sector": "Central",
       "state": "All India",
-      "registration_url": "",
-      "login_url": "",
-      "cutoff_pdf_url": "",
-      "slug": "nta-jee-main-2027-session-i-online-application-form-information-bullet",
-      "meta": {}
+      "registration_url": null,
+      "login_url": null,
+      "cutoff_pdf_url": null,
+      "slug": "nta-jee-main-2027-session-i-online-application-form-information-bullet"
     },
     "bpsc-72nd-combined-competitive-examination-cce-2026-notification-1-280": {
       "id": 259,
@@ -160164,11 +160367,10 @@ window.PORTAL_DATA = {
       "qualification_level": "Graduate",
       "sector": "State",
       "state": "Bihar",
-      "registration_url": "",
-      "login_url": "",
-      "cutoff_pdf_url": "",
-      "slug": "bpsc-72nd-combined-competitive-examination-cce-2026-notification-1-280",
-      "meta": {}
+      "registration_url": null,
+      "login_url": null,
+      "cutoff_pdf_url": null,
+      "slug": "bpsc-72nd-combined-competitive-examination-cce-2026-notification-1-280"
     },
     "ssc-constable-gd-in-capfs-ssf-rifleman-gd-in-assam-rifles-2027-notific": {
       "id": 260,
@@ -160186,11 +160388,10 @@ window.PORTAL_DATA = {
       "qualification_level": "10th",
       "sector": "Defence",
       "state": "All India",
-      "registration_url": "",
-      "login_url": "",
-      "cutoff_pdf_url": "",
-      "slug": "ssc-constable-gd-in-capfs-ssf-rifleman-gd-in-assam-rifles-2027-notific",
-      "meta": {}
+      "registration_url": null,
+      "login_url": null,
+      "cutoff_pdf_url": null,
+      "slug": "ssc-constable-gd-in-capfs-ssf-rifleman-gd-in-assam-rifles-2027-notific"
     },
     "upsc-nda-na-ii-2026-written-examination-result-with-name-roll-number": {
       "id": 261,
@@ -160208,11 +160409,10 @@ window.PORTAL_DATA = {
       "qualification_level": "Graduate",
       "sector": "Central",
       "state": "All India",
-      "registration_url": "",
-      "login_url": "",
-      "cutoff_pdf_url": "",
-      "slug": "upsc-nda-na-ii-2026-written-examination-result-with-name-roll-number",
-      "meta": {}
+      "registration_url": null,
+      "login_url": null,
+      "cutoff_pdf_url": null,
+      "slug": "upsc-nda-na-ii-2026-written-examination-result-with-name-roll-number"
     },
     "railway-rrb-paramedical-categories-cen-04-2026-cbt-exam-city-e-call-le": {
       "id": 262,
@@ -160230,11 +160430,10 @@ window.PORTAL_DATA = {
       "qualification_level": "10th/12th/Graduate",
       "sector": "Railway",
       "state": "All India",
-      "registration_url": "",
-      "login_url": "",
-      "cutoff_pdf_url": "",
-      "slug": "railway-rrb-paramedical-categories-cen-04-2026-cbt-exam-city-e-call-le",
-      "meta": {}
+      "registration_url": null,
+      "login_url": null,
+      "cutoff_pdf_url": null,
+      "slug": "railway-rrb-paramedical-categories-cen-04-2026-cbt-exam-city-e-call-le"
     },
     "upsssc-rajasva-lekhpal-junior-assistant-mains-2026-shortlisting-cutoff": {
       "id": 263,
@@ -160252,11 +160451,10 @@ window.PORTAL_DATA = {
       "qualification_level": "Graduate",
       "sector": "State",
       "state": "Uttar Pradesh",
-      "registration_url": "",
-      "login_url": "",
-      "cutoff_pdf_url": "",
-      "slug": "upsssc-rajasva-lekhpal-junior-assistant-mains-2026-shortlisting-cutoff",
-      "meta": {}
+      "registration_url": null,
+      "login_url": null,
+      "cutoff_pdf_url": null,
+      "slug": "upsssc-rajasva-lekhpal-junior-assistant-mains-2026-shortlisting-cutoff"
     },
     "ibps-rrb-xv-office-assistant-officer-scale-i-ii-iii-mains-admit-card-2": {
       "id": 264,
@@ -160274,11 +160472,10 @@ window.PORTAL_DATA = {
       "qualification_level": "Graduate",
       "sector": "Bank",
       "state": "All India",
-      "registration_url": "",
-      "login_url": "",
-      "cutoff_pdf_url": "",
-      "slug": "ibps-rrb-xv-office-assistant-officer-scale-i-ii-iii-mains-admit-card-2",
-      "meta": {}
+      "registration_url": null,
+      "login_url": null,
+      "cutoff_pdf_url": null,
+      "slug": "ibps-rrb-xv-office-assistant-officer-scale-i-ii-iii-mains-admit-card-2"
     },
     "mpesb-madhya-pradesh-primary-school-teacher-eligibility-test-mp-tet-va": {
       "id": 265,
@@ -160296,11 +160493,10 @@ window.PORTAL_DATA = {
       "qualification_level": "12th/Graduate",
       "sector": "State",
       "state": "Madhya Pradesh",
-      "registration_url": "",
-      "login_url": "",
-      "cutoff_pdf_url": "",
-      "slug": "mpesb-madhya-pradesh-primary-school-teacher-eligibility-test-mp-tet-va",
-      "meta": {}
+      "registration_url": null,
+      "login_url": null,
+      "cutoff_pdf_url": null,
+      "slug": "mpesb-madhya-pradesh-primary-school-teacher-eligibility-test-mp-tet-va"
     },
     "rpsc-senior-teacher-grade-ii-secondary-education-2026-answer-key-objec": {
       "id": 266,
@@ -160318,11 +160514,10 @@ window.PORTAL_DATA = {
       "qualification_level": "Graduate",
       "sector": "Teaching",
       "state": "Rajasthan",
-      "registration_url": "",
-      "login_url": "",
-      "cutoff_pdf_url": "",
-      "slug": "rpsc-senior-teacher-grade-ii-secondary-education-2026-answer-key-objec",
-      "meta": {}
+      "registration_url": null,
+      "login_url": null,
+      "cutoff_pdf_url": null,
+      "slug": "rpsc-senior-teacher-grade-ii-secondary-education-2026-answer-key-objec"
     },
     "rbi-grade-b-officers-dr-general-depr-dsim-phase-ii-admit-card-phase-i": {
       "id": 267,
@@ -160340,11 +160535,10 @@ window.PORTAL_DATA = {
       "qualification_level": "Graduate",
       "sector": "Banking",
       "state": "All India",
-      "registration_url": "",
-      "login_url": "",
-      "cutoff_pdf_url": "",
-      "slug": "rbi-grade-b-officers-dr-general-depr-dsim-phase-ii-admit-card-phase-i",
-      "meta": {}
+      "registration_url": null,
+      "login_url": null,
+      "cutoff_pdf_url": null,
+      "slug": "rbi-grade-b-officers-dr-general-depr-dsim-phase-ii-admit-card-phase-i"
     },
     "nta-ugc-net-december-2026-cycle-online-registration-information-bullet": {
       "id": 268,
@@ -160362,11 +160556,10 @@ window.PORTAL_DATA = {
       "qualification_level": "Post Graduate",
       "sector": "Teaching",
       "state": "All India",
-      "registration_url": "",
-      "login_url": "",
-      "cutoff_pdf_url": "",
-      "slug": "nta-ugc-net-december-2026-cycle-online-registration-information-bullet",
-      "meta": {}
+      "registration_url": null,
+      "login_url": null,
+      "cutoff_pdf_url": null,
+      "slug": "nta-ugc-net-december-2026-cycle-online-registration-information-bullet"
     },
     "isro-scientist-engineer-sc-electronics-mechanical-computer-science-rec": {
       "id": 269,
@@ -160384,11 +160577,10 @@ window.PORTAL_DATA = {
       "qualification_level": "Graduate",
       "sector": "PSU",
       "state": "All India",
-      "registration_url": "",
-      "login_url": "",
-      "cutoff_pdf_url": "",
-      "slug": "isro-scientist-engineer-sc-electronics-mechanical-computer-science-rec",
-      "meta": {}
+      "registration_url": null,
+      "login_url": null,
+      "cutoff_pdf_url": null,
+      "slug": "isro-scientist-engineer-sc-electronics-mechanical-computer-science-rec"
     },
     "drdo-ceptam-11-senior-technical-assistant-b-sta-b-technician-a-online": {
       "id": 270,
@@ -160406,11 +160598,10 @@ window.PORTAL_DATA = {
       "qualification_level": "10th/12th/Graduate",
       "sector": "Defence",
       "state": "All India",
-      "registration_url": "",
-      "login_url": "",
-      "cutoff_pdf_url": "",
-      "slug": "drdo-ceptam-11-senior-technical-assistant-b-sta-b-technician-a-online",
-      "meta": {}
+      "registration_url": null,
+      "login_url": null,
+      "cutoff_pdf_url": null,
+      "slug": "drdo-ceptam-11-senior-technical-assistant-b-sta-b-technician-a-online"
     },
     "aiims-norcet-8-nursing-officer-recruitment-common-eligibility-test-202": {
       "id": 271,
@@ -160428,11 +160619,10 @@ window.PORTAL_DATA = {
       "qualification_level": "Graduate",
       "sector": "Central",
       "state": "All India",
-      "registration_url": "",
-      "login_url": "",
-      "cutoff_pdf_url": "",
-      "slug": "aiims-norcet-8-nursing-officer-recruitment-common-eligibility-test-202",
-      "meta": {}
+      "registration_url": null,
+      "login_url": null,
+      "cutoff_pdf_url": null,
+      "slug": "aiims-norcet-8-nursing-officer-recruitment-common-eligibility-test-202"
     },
     "upsc-epfo-enforcement-officer-eo-ao-apfc-2026-e-admit-card-exam-instru": {
       "id": 272,
@@ -160450,11 +160640,10 @@ window.PORTAL_DATA = {
       "qualification_level": "Graduate",
       "sector": "Central",
       "state": "All India",
-      "registration_url": "",
-      "login_url": "",
-      "cutoff_pdf_url": "",
-      "slug": "upsc-epfo-enforcement-officer-eo-ao-apfc-2026-e-admit-card-exam-instru",
-      "meta": {}
+      "registration_url": null,
+      "login_url": null,
+      "cutoff_pdf_url": null,
+      "slug": "upsc-epfo-enforcement-officer-eo-ao-apfc-2026-e-admit-card-exam-instru"
     },
     "nabard-assistant-manager-grade-a-rdbs-rajbhasha-prelims-result-2026": {
       "id": 273,
@@ -160472,11 +160661,10 @@ window.PORTAL_DATA = {
       "qualification_level": "Graduate",
       "sector": "Banking",
       "state": "All India",
-      "registration_url": "",
-      "login_url": "",
-      "cutoff_pdf_url": "",
-      "slug": "nabard-assistant-manager-grade-a-rdbs-rajbhasha-prelims-result-2026",
-      "meta": {}
+      "registration_url": null,
+      "login_url": null,
+      "cutoff_pdf_url": null,
+      "slug": "nabard-assistant-manager-grade-a-rdbs-rajbhasha-prelims-result-2026"
     },
     "lic-assistant-administrative-officer-aao-ado-2026-notification-1-250-p": {
       "id": 274,
@@ -160494,11 +160682,10 @@ window.PORTAL_DATA = {
       "qualification_level": "Graduate",
       "sector": "Banking",
       "state": "All India",
-      "registration_url": "",
-      "login_url": "",
-      "cutoff_pdf_url": "",
-      "slug": "lic-assistant-administrative-officer-aao-ado-2026-notification-1-250-p",
-      "meta": {}
+      "registration_url": null,
+      "login_url": null,
+      "cutoff_pdf_url": null,
+      "slug": "lic-assistant-administrative-officer-aao-ado-2026-notification-1-250-p"
     },
     "bihar-police-constable-21-391-posts-physical-efficiency-test-pet-admit": {
       "id": 275,
@@ -160516,11 +160703,10 @@ window.PORTAL_DATA = {
       "qualification_level": "Graduate",
       "sector": "State",
       "state": "Bihar",
-      "registration_url": "",
-      "login_url": "",
-      "cutoff_pdf_url": "",
-      "slug": "bihar-police-constable-21-391-posts-physical-efficiency-test-pet-admit",
-      "meta": {}
+      "registration_url": null,
+      "login_url": null,
+      "cutoff_pdf_url": null,
+      "slug": "bihar-police-constable-21-391-posts-physical-efficiency-test-pet-admit"
     },
     "bihar-police-sub-inspector-daroga-prohibition-vigilance-mains-result-2": {
       "id": 276,
@@ -160538,11 +160724,10 @@ window.PORTAL_DATA = {
       "qualification_level": "Graduate",
       "sector": "State",
       "state": "Bihar",
-      "registration_url": "",
-      "login_url": "",
-      "cutoff_pdf_url": "",
-      "slug": "bihar-police-sub-inspector-daroga-prohibition-vigilance-mains-result-2",
-      "meta": {}
+      "registration_url": null,
+      "login_url": null,
+      "cutoff_pdf_url": null,
+      "slug": "bihar-police-sub-inspector-daroga-prohibition-vigilance-mains-result-2"
     },
     "mppsc-state-service-examination-sse-2026-prelims-answer-key-objection": {
       "id": 277,
@@ -160560,11 +160745,10 @@ window.PORTAL_DATA = {
       "qualification_level": "12th/Graduate",
       "sector": "State",
       "state": "Madhya Pradesh",
-      "registration_url": "",
-      "login_url": "",
-      "cutoff_pdf_url": "",
-      "slug": "mppsc-state-service-examination-sse-2026-prelims-answer-key-objection",
-      "meta": {}
+      "registration_url": null,
+      "login_url": null,
+      "cutoff_pdf_url": null,
+      "slug": "mppsc-state-service-examination-sse-2026-prelims-answer-key-objection"
     },
     "ukpsc-lower-pcs-naib-tehsildar-deputy-jailor-2026-official-notificatio": {
       "id": 278,
@@ -160582,11 +160766,10 @@ window.PORTAL_DATA = {
       "qualification_level": "Graduate",
       "sector": "State",
       "state": "All India",
-      "registration_url": "",
-      "login_url": "",
-      "cutoff_pdf_url": "",
-      "slug": "ukpsc-lower-pcs-naib-tehsildar-deputy-jailor-2026-official-notificatio",
-      "meta": {}
+      "registration_url": null,
+      "login_url": null,
+      "cutoff_pdf_url": null,
+      "slug": "ukpsc-lower-pcs-naib-tehsildar-deputy-jailor-2026-official-notificatio"
     },
     "indian-navy-agniveer-ssr-mr-01-2027-batch-online-form-stage-i-exam-dat": {
       "id": 279,
@@ -160604,11 +160787,10 @@ window.PORTAL_DATA = {
       "qualification_level": "10th/12th",
       "sector": "Defence",
       "state": "All India",
-      "registration_url": "",
-      "login_url": "",
-      "cutoff_pdf_url": "",
-      "slug": "indian-navy-agniveer-ssr-mr-01-2027-batch-online-form-stage-i-exam-dat",
-      "meta": {}
+      "registration_url": null,
+      "login_url": null,
+      "cutoff_pdf_url": null,
+      "slug": "indian-navy-agniveer-ssr-mr-01-2027-batch-online-form-stage-i-exam-dat"
     },
     "indian-army-technical-entry-scheme-tes-56-tgc-143-shortlisted-cutoff-s": {
       "id": 280,
@@ -160626,11 +160808,10 @@ window.PORTAL_DATA = {
       "qualification_level": "10th/12th",
       "sector": "Defence",
       "state": "All India",
-      "registration_url": "",
-      "login_url": "",
-      "cutoff_pdf_url": "",
-      "slug": "indian-army-technical-entry-scheme-tes-56-tgc-143-shortlisted-cutoff-s",
-      "meta": {}
+      "registration_url": null,
+      "login_url": null,
+      "cutoff_pdf_url": null,
+      "slug": "indian-army-technical-entry-scheme-tes-56-tgc-143-shortlisted-cutoff-s"
     },
     "rajasthan-rsmssb-patwari-vdo-junior-instructor-final-result-cutoff-mar": {
       "id": 281,
@@ -160648,11 +160829,10 @@ window.PORTAL_DATA = {
       "qualification_level": "Graduate",
       "sector": "State",
       "state": "Rajasthan",
-      "registration_url": "",
-      "login_url": "",
-      "cutoff_pdf_url": "",
-      "slug": "rajasthan-rsmssb-patwari-vdo-junior-instructor-final-result-cutoff-mar",
-      "meta": {}
+      "registration_url": null,
+      "login_url": null,
+      "cutoff_pdf_url": null,
+      "slug": "rajasthan-rsmssb-patwari-vdo-junior-instructor-final-result-cutoff-mar"
     },
     "cbse-central-teacher-eligibility-test-ctet-december-2026-paper-i-ii-ex": {
       "id": 282,
@@ -160670,11 +160850,10 @@ window.PORTAL_DATA = {
       "qualification_level": "12th/Graduate",
       "sector": "Teaching",
       "state": "All India",
-      "registration_url": "",
-      "login_url": "",
-      "cutoff_pdf_url": "",
-      "slug": "cbse-central-teacher-eligibility-test-ctet-december-2026-paper-i-ii-ex",
-      "meta": {}
+      "registration_url": null,
+      "login_url": null,
+      "cutoff_pdf_url": null,
+      "slug": "cbse-central-teacher-eligibility-test-ctet-december-2026-paper-i-ii-ex"
     },
     "delhi-high-court-senior-personal-assistant-spa-pa-stage-ii-skill-test": {
       "id": 283,
@@ -160692,11 +160871,10 @@ window.PORTAL_DATA = {
       "qualification_level": "Graduate",
       "sector": "Central",
       "state": "Delhi",
-      "registration_url": "",
-      "login_url": "",
-      "cutoff_pdf_url": "",
-      "slug": "delhi-high-court-senior-personal-assistant-spa-pa-stage-ii-skill-test",
-      "meta": {}
+      "registration_url": null,
+      "login_url": null,
+      "cutoff_pdf_url": null,
+      "slug": "delhi-high-court-senior-personal-assistant-spa-pa-stage-ii-skill-test"
     },
     "upsc-nda-i-exam-2026-marks": {
       "id": 284,
@@ -169463,7 +169641,7 @@ window.PORTAL_DATA = {
       "action_url": "https://upsssc.gov.in/Interface/Pet_Applicant_Login.aspx?XypFBQE4iV1c253zIzQf/1bfpwtafzhKkoX7oscb7lw=",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Uttar Pradesh Subordinate Service Selection Commission (UPSSSC)",
       "source_url": "https://upsssc.gov.in/",
       "pdf_url": "https://ssc.gov.in/",
@@ -169669,7 +169847,7 @@ window.PORTAL_DATA = {
       "action_url": "https://ukssscrecruitment.in/",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Staff Selection Commission (SSC)",
       "source_url": "https://sssc.uk.gov.in/",
       "pdf_url": "https://cdnbbsr.s3waas.gov.in/s34ffd0e19d2069412274bd3025b0e176c/uploads/2026/12/20261204656404950.pdf",
@@ -169980,7 +170158,7 @@ window.PORTAL_DATA = {
       "action_url": "https://apps.cbexams.com/AsrbT3T4jkljReg2026/Default.aspx",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "The Agricultural Scientists Recruitment Board (ASRB) (ICAR)",
       "source_url": "https://asrb.gov.in/",
       "pdf_url": "https://asrb.gov.in/asset/pdf/netSyllabus/T3T4%20Syllabus.pdf",
@@ -170183,7 +170361,7 @@ window.PORTAL_DATA = {
       "action_url": "https://apply.upessc.org/register",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Uttar Pradesh Education Service Selection Commission (UPESSC)",
       "source_url": "https://upessc.up.gov.in/",
       "pdf_url": "https://upessc.up.gov.in/Notice/3b60-2875-44ae-ea9b-0d5f.pdf",
@@ -170295,7 +170473,7 @@ window.PORTAL_DATA = {
       "action_url": "https://uppsc.up.nic.in/",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Uttar Pradesh Public Service Commission UPPSC",
       "source_url": "https://uppsc.up.nic.in/",
       "pdf_url": "https://www.india.gov.in/",
@@ -173372,7 +173550,7 @@ window.PORTAL_DATA = {
       "action_url": "https://ssc.gov.in/login",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Staff Selection Commission SSC",
       "source_url": "https://ssc.gov.in/",
       "pdf_url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/JE_Telecommunication_tentative_answer%20key_09122026.pdf",
@@ -173562,7 +173740,7 @@ window.PORTAL_DATA = {
       "action_url": "https://cdn.digialm.com/EForms/configuredHtml/970/103300/0y8mziEd1Eo3Ftg5pK/login.html",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "High Court of Judicature at Allahabad",
       "source_url": "https://www.allahabadhighcourt.in/",
       "pdf_url": "https://www.allahabadhighcourt.in/event/event_27613_20-11-2026.pdf",
@@ -173692,7 +173870,7 @@ window.PORTAL_DATA = {
       "action_url": "https://sso.rajasthan.gov.in/",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Rajasthan Staff Selection Board (RSSB)",
       "source_url": "https://rssb.rajasthan.gov.in/",
       "pdf_url": "https://www.india.gov.in/",
@@ -173792,7 +173970,7 @@ window.PORTAL_DATA = {
       "action_url": "https://bit.ly/3sJgPmO",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Uttar Pradesh Subordinate Service Selection Commission (UPSSSC)",
       "source_url": "http://upsssc.gov.in/Default.aspx",
       "pdf_url": "https://upsssc.gov.in//ViewPdf.aspx?qs4jfxk1AT7h9/b/e9nM4SXA6Kysnc2R0gwiRtPemMU=",
@@ -173981,7 +174159,7 @@ window.PORTAL_DATA = {
       "action_url": "https://principalhe.upessc.org/otr/",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Uttar Pradesh Education Service Selection Commission UPESSC",
       "source_url": "https://upessc.up.gov.in/",
       "pdf_url": "https://upessc.up.gov.in/Notice/6d11-84f1-45db-c3a5-6f3c.pdf",
@@ -174146,7 +174324,7 @@ window.PORTAL_DATA = {
       "action_url": "https://consortiumofnlus.ac.in/clat-2027/",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Consortium of National Law Universities",
       "source_url": "https://consortiumofnlus.ac.in/",
       "pdf_url": "https://s3.ap-south-1.amazonaws.com/files2027.consortiumofnlus.ac.in/sites/consortiumofnlus.ac.in/entity-uploads/notification/attachment/Attachment_e45ec3b79ed04b9889e77c41536e429c_84196.pdf",
@@ -174311,7 +174489,7 @@ window.PORTAL_DATA = {
       "action_url": "https://upsssc.gov.in/Online_App/SearchRefNo.aspx",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Uttar Pradesh Subordinate Service Selection Commission (UPSSSC)",
       "source_url": "https://upsssc.gov.in/",
       "pdf_url": "https://upsssc.gov.in//ViewPdf.aspx?TkC8ZsZcTGug9kOyEK2hNa1dulW7i8MRKIUh0C2a+UY=",
@@ -174600,7 +174778,7 @@ window.PORTAL_DATA = {
       "action_url": "https://upessc.up.gov.in/",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Uttar Pradesh Education Service Selection Commission (UPESSC)",
       "source_url": "https://upessc.up.gov.in/",
       "pdf_url": "https://upessc.up.gov.in/",
@@ -175000,7 +175178,7 @@ window.PORTAL_DATA = {
       "action_url": "https://upsssc.gov.in//AllNotifications.aspx",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Uttar Pradesh Subordinate Service Selection Commission (UPSSSC)",
       "source_url": "https://upsssc.gov.in/",
       "pdf_url": "https://upsssc.gov.in/ViewPdf.aspx?sW91nE7NciLdHO1e8e0+/nDq8f/eUYUtQ+d+3wwM2mw=",
@@ -175189,7 +175367,7 @@ window.PORTAL_DATA = {
       "action_url": "https://upsssc.gov.in/AllNotifications.aspx",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Uttar Pradesh Subordinate Service Selection Commission (UPSSSC)",
       "source_url": "https://upsssc.gov.in/",
       "pdf_url": "https://upsssc.gov.in/ViewPdf.aspx?F8Dh6e4k/8VSvZjGtY8DefrgJvyMPq/fzvK8R1tQ/b8=",
@@ -175328,7 +175506,7 @@ window.PORTAL_DATA = {
       "action_url": "https://upsssc.gov.in/",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Uttar Pradesh Subordinate Service Selection Commission (UPSSSC)",
       "source_url": "https://upsssc.gov.in/",
       "pdf_url": "https://upsssc.gov.in/ViewPdf.aspx?F8Dh6e4k/8WAfA+y6hhRGOBu1wa/ODBNqBcEvU5JpvI=",
@@ -175467,7 +175645,7 @@ window.PORTAL_DATA = {
       "action_url": "https://upessc.up.gov.in/",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Staff Selection Commission (SSC)",
       "source_url": "https://upessc.up.gov.in/",
       "pdf_url": "https://ssc.gov.in/",
@@ -175547,7 +175725,7 @@ window.PORTAL_DATA = {
       "action_url": "https://ssc.gov.in/login",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Staff Selection Commission SSC",
       "source_url": "https://ssc.gov.in/",
       "pdf_url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/JE_Telecommunication_tentative_answer%20key_09122026.pdf",
@@ -175737,7 +175915,7 @@ window.PORTAL_DATA = {
       "action_url": "https://ssc.gov.in/login",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Staff Selection Commission SSC",
       "source_url": "https://ssc.gov.in/",
       "pdf_url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/notice_23112026.pdf",
@@ -175867,7 +176045,7 @@ window.PORTAL_DATA = {
       "action_url": "https://apply.upessc.org/login",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Uttar Pradesh Education Service Selection Commission (UPESSC)",
       "source_url": "https://upessc.up.gov.in/",
       "pdf_url": "https://www.upessc.up.gov.in/Notice/7d40-9825-44f9-3ff9-66b7.pdf",
@@ -176231,7 +176409,7 @@ window.PORTAL_DATA = {
       "action_url": "https://upsssc.gov.in/Interface/Pet_Applicant_Login.aspx?XypFBQE4iV1c253zIzQf/1bfpwtafzhKkoX7oscb7lw=",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Uttar Pradesh Subordinate Service Selection Commission (UPSSSC)",
       "source_url": "https://upsssc.gov.in/",
       "pdf_url": "https://ssc.gov.in/",
@@ -176350,7 +176528,7 @@ window.PORTAL_DATA = {
       "action_url": "https://uppsc.up.nic.in/",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Uttar Pradesh Public Service Commission UPPSC",
       "source_url": "https://uppsc.up.nic.in/",
       "pdf_url": "https://www.india.gov.in/",
@@ -176454,7 +176632,7 @@ window.PORTAL_DATA = {
       "action_url": "https://consortiumofnlus.ac.in/clat-2027/",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Consortium of National Law Universities",
       "source_url": "https://consortiumofnlus.ac.in/",
       "pdf_url": "https://s3.ap-south-1.amazonaws.com/files2027.consortiumofnlus.ac.in/sites/consortiumofnlus.ac.in/entity-uploads/notification/attachment/Attachment_e45ec3b79ed04b9889e77c41536e429c_84196.pdf",
@@ -176619,7 +176797,7 @@ window.PORTAL_DATA = {
       "action_url": "https://admissionscvtup.in/apps/frmTraineeRegistration.aspx",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "State Council for Vocational Training, UP",
       "source_url": "https://scvtup.in/en",
       "pdf_url": "https://admissionscvtup.in/allotmentresult/General/FrmchkAllotedStudent.aspx",
@@ -176731,7 +176909,7 @@ window.PORTAL_DATA = {
       "action_url": "https://www.biharsimultala.com/login",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Simultala Awasiya Vidyalaya SAV",
       "source_url": "https://savbihar.ac.in/",
       "pdf_url": "https://d1jc693cg4vn2g.cloudfront.net/simultala-sixth/simultala-6-noti-18-08-26.pdf",
@@ -176875,7 +177053,7 @@ window.PORTAL_DATA = {
       "action_url": "https://examinationservices.nic.in/neetc2026/root/Home.aspx?enc=Ei4cajBkK1gZSfgr53ImFcFR+natXIEjJ1rCf6DMgOr0FO08ClwO9m4YYQvMGcVT",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "National Testing Agency NTA",
       "source_url": "https://mcc.nic.in/ug-medical-counselling/",
       "pdf_url": "https://cdnbbsr.s3waas.gov.in/s3e0f7a4d0ef9b84b83b693bbf3feb8e6e/uploads/2026/08/20260801170630.pdf",
@@ -177320,7 +177498,7 @@ window.PORTAL_DATA = {
       "action_url": "https://cbseitms.rcil.gov.in/nvs/Index/Registration",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Jawahar Navodaya Vidyalaya JNV",
       "source_url": "https://cbseitms.rcil.gov.in/nvs/",
       "pdf_url": "https://cbseitms.rcil.gov.in/nvs/assets/pdf/Final_Prospectus_2027.pdf",
@@ -177415,7 +177593,7 @@ window.PORTAL_DATA = {
       "action_url": "https://updeled.gov.in/Registration/DReghomeD.aspx",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Government Recruitment Commission",
       "source_url": "https://updeled.gov.in/",
       "pdf_url": "https://updeled.gov.in/PDFFile/Press_Release_07082026.pdf",
@@ -177555,7 +177733,7 @@ window.PORTAL_DATA = {
       "action_url": "https://aupravesh2026.cbtexam.in/Home/Applicationform.aspx",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Government Recruitment Commission",
       "source_url": "https://allduniv.ac.in/",
       "pdf_url": "https://allduniv.ac.in/upload/file_collection/PhD%20Admission%20Brochure-2026.pdf",
@@ -177644,7 +177822,7 @@ window.PORTAL_DATA = {
       "action_url": "https://examinationservices.nic.in/ExamSys26Part2/Root/Home.aspx?enc=Ei4cajBkK1gZSfgr53ImFQBut9oTMxhETt9bNm6zcP2ghS+a59eor30/A5h2io4z",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "National Testing Agency (NTA)",
       "source_url": "https://exams.nta.nic.in/",
       "pdf_url": "https://cdnbbsr.s3waas.gov.in/s388a839f2f6f1427879fc33ee4acf4f66/uploads/2026/11/202611301546907231.pdf",
@@ -177780,7 +177958,7 @@ window.PORTAL_DATA = {
       "action_url": "https://sletregistration.cbrt.co.in/",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Bihar School Examination Board (BSEB)",
       "source_url": "https://biharboardonline.com/",
       "pdf_url": "https://www.india.gov.in/",
@@ -177876,7 +178054,7 @@ window.PORTAL_DATA = {
       "action_url": "https://iimcat.ac.in/",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "IIM Indian Institute of Management IIM",
       "source_url": "https://iimcat.ac.in/",
       "pdf_url": "https://g03.tcsion.com//per/g03/pub/726/EForms/image/ImageDocUpload/71161/7/2002639871.pdf",
@@ -177986,7 +178164,7 @@ window.PORTAL_DATA = {
       "action_url": "https://uprtouphd.co.in/api/phdentrance/",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Government Recruitment Commission",
       "source_url": "https://uprtou.ac.in/",
       "pdf_url": "https://uprtouphd.co.in/api/phdentrance/phd_Info_brochure_2026-27.pdf",
@@ -178073,7 +178251,7 @@ window.PORTAL_DATA = {
       "action_url": "https://jam.iitkgp.ac.in/index.html",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Indian Institute of Technology IIT Kharagpur",
       "source_url": "https://jam.iitkgp.ac.in/",
       "pdf_url": "https://jam.iitkgp.ac.in/docs/Info_Brochure.pdf",
@@ -178166,7 +178344,7 @@ window.PORTAL_DATA = {
       "action_url": "https://goaps.iitm.ac.in/login",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Indian Institute of Technology IIT Madras",
       "source_url": "https://gate2027.iitm.ac.in/",
       "pdf_url": "https://gate2027.iitm.ac.in/static/doc/IB/GATE2027-IB_v1.pdf",
@@ -178265,7 +178443,7 @@ window.PORTAL_DATA = {
       "action_url": "https://scholarship.up.gov.in/Popup.aspx",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "UP SWD Social Welfare Department, Uttar Pradesh",
       "source_url": "https://scholarship.up.gov.in/",
       "pdf_url": "https://scholarship.up.gov.in/pdfs/92-2026-1940-26-3-2026-1513982%20Mail.pdf",
@@ -178487,7 +178665,7 @@ window.PORTAL_DATA = {
       "action_url": "https://aibe.digivarsity.online/WebApp/Forms/UserAuthentication.aspx",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "All India Bar Examination AIBE 22nd",
       "source_url": "https://www.allindiabarexamination.com/",
       "pdf_url": "https://aibe.digivarsity.online/NoticeFiles/Objection/AIBE-XXII/Provisonal_AnswerKeys.pdf",
@@ -178600,7 +178778,7 @@ window.PORTAL_DATA = {
       "action_url": "https://examinationservices.nic.in/ExamSys27/root/CandidateLogin.aspx?enc=Ei4cajBkK1gZSfgr53ImFW8P1Xap7O/lqTK2sIa/rRALVvvLMEYCALOMg/Z5nuRz",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "National Testing Agency (NTA)",
       "source_url": "https://exams.nta.nic.in/sainik-school-society/",
       "pdf_url": "https://nta.ac.in/Download/Notice/Notice_20261210140310.pdf",
@@ -178729,7 +178907,7 @@ window.PORTAL_DATA = {
       "action_url": "https://examinationservices.nic.in/ExamSys27/root/Home.aspx?enc=Ei4cajBkK1gZSfgr53ImFfIReqOof7MN8tkaESfXyg/s7G78rXRxW2Yu2swQwi3h",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "National Testing Agency (NTA)",
       "source_url": "https://exams.nta.nic.in/acccee/",
       "pdf_url": "https://cdnbbsr.s3waas.gov.in/s388a839f2f6f1427879fc33ee4acf4f66/uploads/2026/12/202612022037761754.pdf",
@@ -178835,7 +179013,7 @@ window.PORTAL_DATA = {
       "action_url": "https://examinationservices.nic.in/ExamSys27/root/CandidateLogin.aspx?enc=Ei4cajBkK1gZSfgr53ImFeJo/GYzQNCJSjiL7nIGKIwiAxh45fzHSO4Rk3U/r1Gx",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "National Testing Agency NTA",
       "source_url": "https://exams.nta.nic.in/niftee/",
       "pdf_url": "https://cdnbbsr.s3waas.gov.in/s388a839f2f6f1427879fc33ee4acf4f66/uploads/2026/11/20261114479976305.pdf",
@@ -178942,7 +179120,7 @@ window.PORTAL_DATA = {
       "action_url": "https://examinationservices.nic.in/ExamSys27/root/Home.aspx?enc=Ei4cajBkK1gZSfgr53ImFbmsWIFp8cP+EcNin38f52oS3UsiWAPZA/Er8UiK3Jum",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "National Testing Agency (NTA)",
       "source_url": "https://exams.nta.nic.in/shreshta/",
       "pdf_url": "https://cdnbbsr.s3waas.gov.in/s388a839f2f6f1427879fc33ee4acf4f66/uploads/2026/11/202611142125034006.pdf",
@@ -179295,7 +179473,7 @@ window.PORTAL_DATA = {
       "action_url": "https://www.upessc.net/specialTETresultsnov2026/Login.aspx",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Uttar Pradesh Education Service Selection Commission (UPESSC)",
       "source_url": "https://upessc.up.gov.in/",
       "pdf_url": "https://upessc.up.gov.in/Notice/fb6e-2112-4a1d-b1d7-22f8.pdf",
@@ -180112,7 +180290,7 @@ window.PORTAL_DATA = {
       "action_url": "https://avs.upbocw.in/",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Government Recruitment Commission",
       "source_url": "https://prayagraj.nic.in/",
       "pdf_url": "https://www.india.gov.in/",
@@ -180336,8 +180514,8 @@ window.PORTAL_DATA = {
       "source_portal": "Uttar Pradesh Subordinate Service Selection Commission (UPSSSC)",
       "source_url": "https://upsssc.gov.in/",
       "pdf_url": "https://upsssc.gov.in//ViewPdf.aspx?APVifkSIbpLnTocGqeeI4kEOXU/XE3awkeAfWdv5x2Q=",
-      "qualification_level": "Medical / Nursing",
-      "sector": "Central Govt",
+      "qualification_level": "Graduate",
+      "sector": "State",
       "state": "Uttar Pradesh",
       "registration_url": "https://upsssc.gov.in/",
       "login_url": "https://upsssc.gov.in/ResultsDire.aspx",
@@ -180958,7 +181136,7 @@ window.PORTAL_DATA = {
       "action_url": "https://upsssc.gov.in/ResultsDire.aspx",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Uttar Pradesh Subordinate Service Selection Commission (UPSSSC)",
       "source_url": "https://upsssc.gov.in/",
       "pdf_url": "https://upsssc.gov.in/ViewPdf.aspx?odSdC9yivdTZ7KPFboEmQU/4B64bR1hafjFNjRKraZ4=",
@@ -181355,7 +181533,7 @@ window.PORTAL_DATA = {
       "action_url": "http://ibpsreg.ibps.in/nicljul26/scddb_nov26/login.php?appid=89dab2b8f5b52942ff792b773cb40eaf",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "National Insurance Company Limited (NICL)",
       "source_url": "https://nationalinsurance.nic.co.in/",
       "pdf_url": "https://nationalinsurance.nic.co.in/sites/default/files/2026-10/List%20of%20Roll%20Numbers%20of%20Provisionally%20Shortlisted%20Candidates.pdf",
@@ -181482,7 +181660,7 @@ window.PORTAL_DATA = {
       "action_url": "https://bpsc.bihar.gov.in/",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Bihar Public Service Commission (BPSC)",
       "source_url": "https://bpsc.bihar.gov.in/",
       "pdf_url": "https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/Results-Written-382025-Dist.-Statistical-Officer_BPSC-20260810-bfsp83.pdf",
@@ -181591,7 +181769,7 @@ window.PORTAL_DATA = {
       "action_url": "https://upsssc.gov.in/Online_App/Results.aspx?ID=175&Result_Type=M&Exam_Code=5&Advt_Code=572&Dept_Code=603&Post_Code=1&OnlyIntview=No",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Uttar Pradesh Subordinate Service Selection Commission (UPSSSC)",
       "source_url": "https://upsssc.gov.in/",
       "pdf_url": "https://upsssc.gov.in/ViewPdf.aspx?QFHwbPyQvtrT3ahL7W5OPZiHo3iNYA1tTbj4St3Oim8=",
@@ -181835,7 +182013,7 @@ window.PORTAL_DATA = {
       "action_url": "https://recruitment.rajasthan.gov.in/postdetailgetresultservlet",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "University of Kota Rajasthan",
       "source_url": "https://uok.ac.in/category.php?catid=89&pageid=721&page=SET%20Examination%202026",
       "pdf_url": "https://uok.ac.in/pdf/set2026/UOK_SET_RESULT_2026.pdf",
@@ -182041,7 +182219,7 @@ window.PORTAL_DATA = {
       "action_url": "https://recruitment.rajasthan.gov.in/rectlogingetadmitcard",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Rajasthan Public Service Commission (RPSC)",
       "source_url": "https://rpsc.rajasthan.gov.in/news",
       "pdf_url": "https://rpsc.rajasthan.gov.in/Static/Result/6411D187FEEC42308AFD4ED5B272E0CD.pdf",
@@ -182310,7 +182488,7 @@ window.PORTAL_DATA = {
       "action_url": "https://www.india.gov.in/",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "State Bank of India (SBI)",
       "source_url": "https://www.india.gov.in/",
       "pdf_url": "https://www.india.gov.in/",
@@ -182342,7 +182520,7 @@ window.PORTAL_DATA = {
       "action_url": "https://sbi.bank.in/web/careers/ja-spldrive-pre-2026",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "State Bank of India SBI",
       "source_url": "https://sbi.bank.in/",
       "pdf_url": "https://sbi.bank.in/webfiles/uploads/files_2627/11/Junior_Associates-SPLDRIVE-2025-26-RESULT-15_FORMAT.pdf",
@@ -182499,7 +182677,7 @@ window.PORTAL_DATA = {
       "action_url": "https://upsssc.gov.in/ResultsDire.aspx",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Uttar Pradesh Subordinate Service Selection Commission (UPSSSC)",
       "source_url": "http://upsssc.gov.in/Default.aspx",
       "pdf_url": "https://upsssc.gov.in//ViewPdf.aspx?fLOxCwysx4IsP0rZdPoEsYfd1JDQJayXi2fuxP4aZRY=",
@@ -182708,7 +182886,7 @@ window.PORTAL_DATA = {
       "action_url": "https://ibpsreg.ibps.in/crpspxvimy26/rstfa_dece26/login.php?appid=1bd91b91e0149ce2829532bed6e2e499",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Institute of Banking Personnel Selection (IBPS)",
       "source_url": "https://www.ibps.in/",
       "pdf_url": "https://www.ibps.in/wp-content/uploads/IMPORTANT-NOTICE_Edit_Window_28.07.26.pdf",
@@ -183475,7 +183653,7 @@ window.PORTAL_DATA = {
       "action_url": "https://apply.upessc.org/login",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Uttar Pradesh Education Service Selection Commission (UPESSC)",
       "source_url": "https://upessc.up.gov.in/",
       "pdf_url": "https://www.upessc.up.gov.in/Notice/7d40-9825-44f9-3ff9-66b7.pdf",
@@ -183966,7 +184144,7 @@ window.PORTAL_DATA = {
       "action_url": "https://esb.mp.gov.in/tacs/tac_2026/PCRT_TAC26/default_tac.htm",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Madhya Pradesh Employee Selection Board (MPESB)",
       "source_url": "https://esb.mp.gov.in/e_default.html",
       "pdf_url": "https://esb.mp.gov.in/Rulebooks/RB_2026/PCRT_2026_NOTICE_ExamDATEChange_23112026.pdf",
@@ -184104,7 +184282,7 @@ window.PORTAL_DATA = {
       "action_url": "https://ssc.gov.in/login",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Staff Selection Commission SSC",
       "source_url": "https://ssc.gov.in/",
       "pdf_url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/notice_23112026.pdf",
@@ -185295,7 +185473,7 @@ window.PORTAL_DATA = {
       "action_url": "https://ibpsreg.ibps.in/rrvunljun26/joecla_nov26/downloadstart.php",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Government Recruitment Commission",
       "source_url": "https://energy.rajasthan.gov.in/",
       "pdf_url": "https://jankalyanfile.rajasthan.gov.in/WebMyWayFiles/DepartmentMaster/183/2026/Oct/30409/183c9350bd1-0990-44ea-b75f-f5ab6dc473c0.pdf",
@@ -185702,7 +185880,7 @@ window.PORTAL_DATA = {
       "action_url": "https://examinationservices.nic.in/AdmitCardServicex27/Admitcardview/Login?enc=LH/Iqy2lIvm6yfwjd7BOsFwajUDamFOqMZTiUcfMqmg=",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "National Testing Agency (NTA)",
       "source_url": "https://ugcnet.nta.nic.in/",
       "pdf_url": "https://cdnbbsr.s3waas.gov.in/s301eee509ee2f68dc6014898c309e86bf/uploads/2026/12/20261208672015002.pdf",
@@ -185865,7 +186043,7 @@ window.PORTAL_DATA = {
       "action_url": "https://www.india.gov.in/",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Railway Recruitment Boards (RRB)",
       "source_url": "https://www.rrbapply.gov.in/#/auth/landing",
       "pdf_url": "https://www.india.gov.in/",
@@ -186127,7 +186305,7 @@ window.PORTAL_DATA = {
       "action_url": "https://rpsc.rajasthan.gov.in/admitcardnew?Pie=RAS_PRE_2026",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Rajasthan Public Service Commission",
       "source_url": "https://rpsc.rajasthan.gov.in/advertisements",
       "pdf_url": "https://rpsc.rajasthan.gov.in/Static/PressNotes/9A68E694-81CD-47AB-8458-766D4D829EBB.pdf",
@@ -186417,7 +186595,7 @@ window.PORTAL_DATA = {
       "action_url": "https://cnr.nic.in/ExamDocumentsPortal/login?moduleId=06&appFormId=rdUmL6PNexWcC3CaEX87Ig%3D%3D&examAttempt=01",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "National Testing Agency NTA Rashtriya Military School Common Entrance Test (RMS CET)",
       "source_url": "https://exams.nta.nic.in/rmscet/",
       "pdf_url": "https://cdnbbsr.s3waas.gov.in/s388a839f2f6f1427879fc33ee4acf4f66/uploads/2026/12/20261208967057101.pdf",
@@ -186940,11 +187118,11 @@ window.PORTAL_DATA = {
       "recruitment_id": null,
       "category": "ADMIT_CARD",
       "title": "Allahabad High Court RO / ARO, Computer Assistant Admit Card 2026",
-      "tag": "Live",
+      "tag": "Direct",
       "action_url": "https://cdn.digialm.com/EForms/configuredHtml/970/103540/IKuiiRXVDxSIXpGK42/login.html",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Allahabad High Court",
       "source_url": "https://www.allahabadhighcourt.in/",
       "pdf_url": "https://allahabadhighcourt.in/event/event_27753_04-12-2026.pdf",
@@ -187093,7 +187271,7 @@ window.PORTAL_DATA = {
       "action_url": "https://uppsc.up.nic.in/CandidatePages/Advertismentwise_DownloadDocument.aspx?inptprmtr=ac",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Uttar Pradesh Public Service Commission UPPSC",
       "source_url": "https://uppsc.up.nic.in/",
       "pdf_url": "https://uppsc.up.nic.in/Open_PDF_DB.aspx?I4PnQ0tBagldjThZjoT+RsnWHAqahrS4",
@@ -187246,8 +187424,8 @@ window.PORTAL_DATA = {
       "tag": "New",
       "action_url": "https://examinationservices.nic.in/examsysctet/downloadadmitcard/LoginCTET.aspx?enc=Ei4cajBkK1gZSfgr53ImFfEytN2I3LFrLvNrMJcZJNmO/XE3+xNuu3rFt9agQvt0",
       "is_featured": 1,
-      "featured_badge": "Live",
-      "created_at": "2026-12-10 12:00:22",
+      "featured_badge": "Hot",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Central Board of Secondary Education (CBSE)",
       "source_url": "https://ctet.nic.in/",
       "pdf_url": "https://cdnbbsr.s3waas.gov.in/s3443dec3062d0286986e21dc0631734c9/uploads/2026/09/20260914325514446.pdf",
@@ -187557,7 +187735,7 @@ window.PORTAL_DATA = {
       "action_url": "https://cnr.nic.in/ExamDocumentsPortal/login?moduleId=60&appFormId=XaGK8MGVpU1xzsgqfNiewg%3D%3D&examAttempt=01",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "National Testing Agency (NTA)",
       "source_url": "https://csirnet.nta.nic.in/",
       "pdf_url": "https://cdnbbsr.s3waas.gov.in/s3efdf562ce2fb0ad460fd8e9d33e57f57/uploads/2026/11/20261120931917201.pdf",
@@ -188828,7 +189006,7 @@ window.PORTAL_DATA = {
       "action_url": "https://bpsconline.bihar.gov.in/candidate/login",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Bihar Public Service Commission (BPSC)",
       "source_url": "https://bpsc.bihar.gov.in/",
       "pdf_url": "https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/AEDO-Advt-No.-16-2026_BPSC-20261126-d39c5b.pdf",
@@ -189161,7 +189339,7 @@ window.PORTAL_DATA = {
       "action_url": "https://www.upessc.net/ap042026qc/Login.aspx",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Uttar Pradesh Education Service Selection Commission (UPESSC)",
       "source_url": "https://upessc.up.gov.in/",
       "pdf_url": "https://upessc.up.gov.in/Notice/9009-0130-431e-566b-572c.pdf",
@@ -189328,7 +189506,7 @@ window.PORTAL_DATA = {
       "action_url": "https://subestenoasi2026.cbtexam.in/Candidate04F/ObjectionExistingUser.aspx",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Madhya Pradesh Employee Selection Board (MPESB)",
       "source_url": "https://esb.mp.gov.in/e_default.html",
       "pdf_url": "https://esb.mp.gov.in/Rulebooks/RB_2026/Steno_ASI_2026_Rulebook_17092026.pdf",
@@ -189437,7 +189615,7 @@ window.PORTAL_DATA = {
       "action_url": "https://upsssc.gov.in/upssscadmitcard/admitCard.aspx?ID=MAIN",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "UPSSSC Platoon Commander, Block Organizer",
       "source_url": "https://upessc.up.gov.in/",
       "pdf_url": "https://drive.google.com/file/d/1xfLR6cal2Qm5fY-dpc3sNTTxlpsuz4rK/view",
@@ -189601,7 +189779,7 @@ window.PORTAL_DATA = {
       "action_url": "https://upsssc.gov.in/upssscadmitcard/admitCard.aspx?ID=MAIN",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Uttar Pradesh Subordinate Service Selection Commission (UPSSSC)",
       "source_url": "https://upsssc.gov.in//default.aspx",
       "pdf_url": "https://drive.google.com/file/d/1vMp_jSfDltooG5h6SWrqo5uI-of9ocgt/view",
@@ -189760,7 +189938,7 @@ window.PORTAL_DATA = {
       "action_url": "https://cdn.digialm.com/EForms/configuredHtml/1258/102944/9dlmYL0z4WFsfsU6zM/login.html",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Delhi Subordinate Services Selection Board (DSSSB)",
       "source_url": "http://dsssb.delhi.gov.in",
       "pdf_url": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/img_0001_10.pdf",
@@ -190320,7 +190498,7 @@ window.PORTAL_DATA = {
       "action_url": "https://cdn.digialm.com//EForms/configuredHtml/772/101789/login.html",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "High Court of Madhya Pradesh (MPHC)",
       "source_url": "https://portal.mphc.gov.in/",
       "pdf_url": "https://portal.mphc.gov.in/PDF/web_pdf/RE/Notification%20alongwith%20Proposed%20Model%20Answer%20AG-III%20-2026.pdf",
@@ -190452,7 +190630,7 @@ window.PORTAL_DATA = {
       "action_url": "https://rrb.digialm.com//EForms/configuredHtml/1181/101565/login.html",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Container Corporation of India Limited (CONCOR)",
       "source_url": "https://www.concorindia.co.in/?lang=en",
       "pdf_url": "https://cms.concorindia.co.in:8000/uploads/cms/pdf/Asf6Xc3Mnw5BWdp_FinalAdvertisement-18thAug2026(Published).pdf",
@@ -190572,7 +190750,7 @@ window.PORTAL_DATA = {
       "action_url": "https://examinationservices.nic.in/ExamSys27/root/Home.aspx?enc=Ei4cajBkK1gZSfgr53ImFU3Rihn/LCw46teQC5bcj4oiu/CnFSdpnIlae3eSeer3",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "National Testing Agency NTA",
       "source_url": "https://cmat.nta.nic.in/",
       "pdf_url": "https://cdnbbsr.s3waas.gov.in/s3a381c2c35c9157f6b67fd07d5a200ae1/uploads/2026/11/202611231540740915.pdf",
@@ -190655,7 +190833,7 @@ window.PORTAL_DATA = {
       "action_url": "https://examinationservices.nic.in/JeeMaink2027/root/CandidateLogin.aspx?enc=Ei4cajBkK1gZSfgr53ImFVj34FesvYg1WX45sPjGXBr/RK0fiT9U+NCx0+00pns5",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "National Testing Agency NTA",
       "source_url": "https://jeemain.nta.nic.in/",
       "pdf_url": "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/11/20261127653356155.pdf",
@@ -190771,7 +190949,7 @@ window.PORTAL_DATA = {
       "action_url": "https://www.joinindianarmy.nic.in/final-result.htm",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Join Indian Army",
       "source_url": "https://joinindianarmy.nic.in/",
       "pdf_url": "https://www.joinindianarmy.nic.in/final-result.htm",
@@ -190898,7 +191076,7 @@ window.PORTAL_DATA = {
       "action_url": "https://www.biharsimultala.com/login",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Simultala Awasiya Vidyalaya SAV",
       "source_url": "https://savbihar.ac.in/",
       "pdf_url": "https://api.biharsimultala.com/files/others/boy-selected.pdf",
@@ -191940,7 +192118,7 @@ window.PORTAL_DATA = {
       "action_url": "https://dsssb.delhi.gov.in/",
       "is_featured": 1,
       "featured_badge": "Hot",
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Delhi Subordinate Service Selection Board",
       "source_url": "http://dsssb.delhi.gov.in",
       "pdf_url": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/universal-tab/notice_no_394.pdf",
@@ -192858,7 +193036,7 @@ window.PORTAL_DATA = {
       "action_url": "https://upsssc.gov.in/",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Staff Selection Commission (SSC)",
       "source_url": "https://upsssc.gov.in/",
       "pdf_url": "https://upsssc.gov.in/",
@@ -192890,7 +193068,7 @@ window.PORTAL_DATA = {
       "action_url": "https://www.india.gov.in/",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Government Recruitment Commission",
       "source_url": "http://www.ssbrectt.gov.in/default.aspx",
       "pdf_url": "https://www.india.gov.in/",
@@ -193099,7 +193277,7 @@ window.PORTAL_DATA = {
       "action_url": "https://ssc.gov.in/",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Staff Selection Commission (SSC)",
       "source_url": "https://upsssc.gov.in/",
       "pdf_url": "https://upsssc.gov.in/ViewPdf.aspx?3Fpv4yEMpLXa+3rBWLEtNMOj+x7Hm3NKmCdRxVL4Qyo=",
@@ -193278,7 +193456,7 @@ window.PORTAL_DATA = {
       "action_url": "https://www.india.gov.in/",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Government Recruitment Commission",
       "source_url": "https://www.india.gov.in/",
       "pdf_url": "https://www.india.gov.in/",
@@ -193310,7 +193488,7 @@ window.PORTAL_DATA = {
       "action_url": "https://www.ibps.in/index.php/clerical-cadre-xvi/",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Institute of Banking Personnel Selection (IBPS)",
       "source_url": "https://www.ibps.in/",
       "pdf_url": "https://www.ibps.in/wp-content/uploads/Corrigendum-for-extension_CRP_CSA_XVI.pdf",
@@ -193436,7 +193614,7 @@ window.PORTAL_DATA = {
       "action_url": "https://www.digialm.com/EForms/configuredHtml/1258/100936/login.html",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Government Recruitment Commission",
       "source_url": "https://cotcorp.org.in/",
       "pdf_url": "https://cotcorp.org.in/storage/recruitments-documents/recruitment_1792765489_Merit_list_dated_23102026_English.pdf",
@@ -193573,7 +193751,7 @@ window.PORTAL_DATA = {
       "action_url": "https://www.india.gov.in/",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Bihar School Examination Board (BSEB)",
       "source_url": "https://biharboardonline.com/",
       "pdf_url": "https://bseh.org.in/uploads/files/31f4e20d09c588f2fd4356c6ecaf28ee.pdf",
@@ -193673,7 +193851,7 @@ window.PORTAL_DATA = {
       "action_url": "https://www.india.gov.in/",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "National Board of Examination (NBE)",
       "source_url": "https://natboard.edu.in/",
       "pdf_url": "https://natboard.edu.in/viewNotice.php?NBE=SE44bEQ1NkExaGdCcDRvL3pRYk0zUT09",
@@ -193813,7 +193991,7 @@ window.PORTAL_DATA = {
       "action_url": "https://bsf.gov.in/",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Border Security Force (BSF)",
       "source_url": "https://bsf.gov.in/",
       "pdf_url": "https://d3t79nicn48uzj.cloudfront.net/bsf/custom/1796360673.pdf",
@@ -193928,7 +194106,7 @@ window.PORTAL_DATA = {
       "action_url": "https://ibpsreg.ibps.in/ubijul26/oecla_aug26/login.php?appid=e86e69203d8c7f71a2897baeeb2fcd5c",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Government Recruitment Commission",
       "source_url": "https://www.unionbankofindia.bank.in/en/home",
       "pdf_url": "https://www.unionbankofindia.bank.in/pdf/qualified-candidates-in-online-written-examination-for-scale-ii-and-iii.pdf",
@@ -194037,7 +194215,7 @@ window.PORTAL_DATA = {
       "action_url": "https://www.india.gov.in/",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Central Board of Secondary Education (CBSE)",
       "source_url": "https://www.cbse.gov.in/cbsenew/cbse.html",
       "pdf_url": "https://www.cbse.gov.in/cbsenew/documents/KVS_NVS_Recruitment_2025_Press_Note_17082026.pdf",
@@ -194360,11 +194538,11 @@ window.PORTAL_DATA = {
       "recruitment_id": null,
       "category": "ADMIT_CARD",
       "title": "Railway RRB NTPC 10+2 Under Graduate Exam Date 2026",
-      "tag": "New",
+      "tag": "Live",
       "action_url": "https://rrb.indianrailways.gov.in/-/image/1796730227276Tentative_schedule_notice_for_CBT_-1_under_CEN__07-2026__Hindi_(1).pdf/examsDocuments",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Railway Recruitment Boards (RRB)",
       "source_url": "https://www.rrbapply.gov.in/#/auth/landing",
       "pdf_url": "https://rrb.indianrailways.gov.in/-/image/1796730227276Tentative_schedule_notice_for_CBT_-1_under_CEN__07-2026__Hindi_(1).pdf/examsDocuments",
@@ -195123,7 +195301,7 @@ window.PORTAL_DATA = {
       "action_url": "https://upsssc.gov.in//AllNotifications.aspx",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Uttar Pradesh Subordinate Service Selection Commission (UPSSSC)",
       "source_url": "https://upsssc.gov.in/",
       "pdf_url": "https://upsssc.gov.in/ViewPdf.aspx?Y4xbAdM1Qk3LVYO8KZLbg0TRB/mCKrGKQNGqrHViKeU=",
@@ -195292,7 +195470,7 @@ window.PORTAL_DATA = {
       "action_url": "https://upsssc.gov.in//AllNotifications.aspx",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Uttar Pradesh Subordinate Service Selection Commission (UPSSSC)",
       "source_url": "https://upsssc.gov.in/",
       "pdf_url": "https://upsssc.gov.in/ViewPdf.aspx?Y4xbAdM1Qk3NFZsKvFUIS5GrgH7FqWWLlUWSnON7Kjw=",
@@ -195436,7 +195614,7 @@ window.PORTAL_DATA = {
       "action_url": "https://hppsconline.hp.gov.in/HPPSC/ApplicantRegistration/Home/Login",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Himachal Pradesh Public Service Commission (HPPSC)",
       "source_url": "https://hppsc.hp.gov.in/",
       "pdf_url": "https://hppsc.hp.gov.in/CommonControls/ViewCMSFile?qs=KI3gZ53zz1wSGo29lXLTBfw1DHezN8KfEg%2BrikZhi%2FLLqiZME0%2BQRfdkGlH8WWht0iKPkwyOq4mYhqswYrg1T3w0krHv2UpXnG2aLF9rk6c%3D",
@@ -195541,7 +195719,7 @@ window.PORTAL_DATA = {
       "action_url": "https://hssc.gov.in/file/ac1f23cd-a1e2-1e66-81a2-331c4689001f/publicNotice",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Haryana Staff Selection Commission HSSC",
       "source_url": "https://hssc.gov.in/",
       "pdf_url": "https://hssc.gov.in/file/ac1f23cd-a1e2-1e66-81a2-331c4689001f/publicNotice",
@@ -195661,7 +195839,7 @@ window.PORTAL_DATA = {
       "action_url": "https://hssc.gov.in/file/ac1f23cd-a1e2-1e66-81a2-331c4689001f/publicNotice",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Staff Selection Commission (SSC)",
       "source_url": "https://hssc.gov.in/",
       "pdf_url": "https://hssc.gov.in/file/ac1f23cd-a1e2-1e66-81a2-331c4689001f/publicNotice",
@@ -195781,7 +195959,7 @@ window.PORTAL_DATA = {
       "action_url": "https://cdn3.digialm.com/EForms/configuredHtml/32912/103070/3vdM5J33Gl951V40kH/login.html",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Supreme Court of India SCI",
       "source_url": "https://www.sci.gov.in/",
       "pdf_url": "https://cdnbbsr.s3waas.gov.in/s3ec0490f1f4972d133619a60c30f3559e/uploads/2026/10/2026101664.pdf",
@@ -195878,7 +196056,7 @@ window.PORTAL_DATA = {
       "action_url": "https://cdn3.digialm.com/EForms/configuredHtml/32912/102864/14v7jBxcoPI08LH2vw/login.html",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Supreme Court of India SCI",
       "source_url": "https://www.sci.gov.in/",
       "pdf_url": "https://cdnbbsr.s3waas.gov.in/s3ec0490f1f4972d133619a60c30f3559e/uploads/2026/10/2026101325.pdf",
@@ -195985,7 +196163,7 @@ window.PORTAL_DATA = {
       "action_url": "https://ukssscrecruitment.in/UKSSSC_PAGES/Instructions.aspx",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Staff Selection Commission (SSC)",
       "source_url": "https://sssc.uk.gov.in/",
       "pdf_url": "https://cdnbbsr.s3waas.gov.in/s34ffd0e19d2069412274bd3025b0e176c/uploads/2026/12/202612011682249489.pdf",
@@ -196084,7 +196262,7 @@ window.PORTAL_DATA = {
       "action_url": "https://upsssc.gov.in/upssscadmitcard/admitCard.aspx?ID=INTRIM",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Uttar Pradesh Subordinate Service Selection Commission (UPSSSC)",
       "source_url": "https://upsssc.gov.in/",
       "pdf_url": "https://upsssc.gov.in/ViewPdf.aspx?gNpENB7hIBMtmvANaxaQr8XCVFm5D3chJ09yEnvfB30=",
@@ -196328,7 +196506,7 @@ window.PORTAL_DATA = {
       "action_url": "https://ibpsreg.ibps.in/crppoxvijun26/intcla_nove26/login.php?appid=df2c4d47a33e8a7ef438c4057fe33cc1",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Institute of Banking Personnel Selection (IBPS)",
       "source_url": "https://www.ibps.in/",
       "pdf_url": "https://www.ibps.in/wp-content/uploads/IMPORTANT-NOTICE_Edit_Window_28.07.26.pdf",
@@ -196535,7 +196713,7 @@ window.PORTAL_DATA = {
       "action_url": "https://apply.upessc.org/login",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Uttar Pradesh Education Service Selection Commission (UPESSC)",
       "source_url": "https://upessc.up.gov.in/",
       "pdf_url": "https://ssc.gov.in/",
@@ -196704,7 +196882,7 @@ window.PORTAL_DATA = {
       "action_url": "https://recruitment.crpf.gov.in/login",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Central Reserve Police Force CRPF",
       "source_url": "https://rect.crpf.gov.in/",
       "pdf_url": "https://rect.crpf.gov.in/Upload/Recruitment/Admit_Cards_for_the_post_of_Constable_Tech_&_Tradesmen_and_Pioneer_Examination_2026-174.pdf",
@@ -196826,7 +197004,7 @@ window.PORTAL_DATA = {
       "action_url": "https://cisfrectt.cisf.gov.in/file_open.php?fnm=b-040wM7vG7Eu63XHnGrglH81WtV-bbQeQcMliW-1QWJwZSqxAbEVDIhiUCDLa3q1Y30ird4pmSYx1MesstgMib5hqDuDHwLH3fMZphU4ag",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "CISF Paramedical Staff",
       "source_url": "https://cisfrectt.cisf.gov.in/",
       "pdf_url": "https://cisfrectt.cisf.gov.in/file_open.php?fnm=b-040wM7vG7Eu63XHnGrglH81WtV-bbQeQcMliW-1QWJwZSqxAbEVDIhiUCDLa3q1Y30ird4pmSYx1MesstgMib5hqDuDHwLH3fMZphU4ag",
@@ -196923,7 +197101,7 @@ window.PORTAL_DATA = {
       "action_url": "https://prsunivrec.samarth.edu.in/index.php/site/index",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Government Recruitment Commission",
       "source_url": "https://www.prsuniv.ac.in/",
       "pdf_url": "https://prsuniv.ac.in/Attachment/General_Intruction%20for%20Teaching%20Positions%202026-new.pdf",
@@ -197008,7 +197186,7 @@ window.PORTAL_DATA = {
       "action_url": "https://recruitment.igib.res.in/",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "CSIR Institute of Genomics and Integrative Biology IGIB Delhi",
       "source_url": "https://www.igib.res.in/PermanentPositions",
       "pdf_url": "https://www.igib.res.in/adv/Technician_1_Final_Advertisement.pdf",
@@ -197098,7 +197276,7 @@ window.PORTAL_DATA = {
       "action_url": "https://npcrecruitments.in/",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "National Productivity Council",
       "source_url": "https://npcindia.gov.in/career",
       "pdf_url": "https://npcindia.gov.in/api/v1/careers/files/career_20261130063322_c35ee6eeeb0747b6b780383e9ebc8805.pdf",
@@ -197188,7 +197366,7 @@ window.PORTAL_DATA = {
       "action_url": "https://ukssscrecruitment.in/",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Staff Selection Commission (SSC)",
       "source_url": "https://sssc.uk.gov.in/",
       "pdf_url": "https://cdnbbsr.s3waas.gov.in/s34ffd0e19d2069412274bd3025b0e176c/uploads/2026/11/202611251036354999.pdf",
@@ -197277,7 +197455,7 @@ window.PORTAL_DATA = {
       "action_url": "https://ibpsreg.ibps.in/sbirajmoct26/",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "State Bank of India (SBI)",
       "source_url": "https://sbi.bank.in/web/careers/current-openings",
       "pdf_url": "https://sbi.bank.in/documents/77530/57941334/30112026_Detail_+ADV_CRPD_SCO_2026_27_32.pdf/d805baf5-13d7-3374-429c-f72596f259b1?t=1796019459598",
@@ -197364,7 +197542,7 @@ window.PORTAL_DATA = {
       "action_url": "https://bpsconline.bihar.gov.in/candidate/login",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Bihar Public Service Commission (BPSC)",
       "source_url": "https://bpsc.bihar.gov.in/",
       "pdf_url": "https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/Advertisement-222026-Assistant-Govt.-Sandigdha-lekhya-Parikshak_BPSC-20261127-5vos9t.pdf",
@@ -197454,7 +197632,7 @@ window.PORTAL_DATA = {
       "action_url": "https://iiitlnt.samarth.edu.in/index.php/site/login",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Government Recruitment Commission",
       "source_url": "https://iiitl.ac.in/",
       "pdf_url": "https://iiitl.ac.in/wp-content/uploads/2026/11/Non-Teaching-Advt.pdf",
@@ -197559,7 +197737,7 @@ window.PORTAL_DATA = {
       "action_url": "https://iforms.mponline.gov.in/",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Government Recruitment Commission",
       "source_url": "https://www.nhmmp.gov.in/",
       "pdf_url": "https://iforms.mponline.gov.in/Form/ViewDocs?rt=RuleBooks/288",
@@ -197647,7 +197825,7 @@ window.PORTAL_DATA = {
       "action_url": "https://upsconline.nic.in/candidate/realms/candidate-portal/protocol/openid-connect/auth?client_id=account&redirect_uri=https%3A%2F%2Fupsconline.nic.in%2Fcandidate%2Frealms%2Fcandidate-portal%2Faccount%2Flogin-redirect&state=0%2F7b19fe4c-2337-23e3-f13b-1becc8f900e7&response_type=code&scope=openid",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Union Public Service Commission (UPSC)",
       "source_url": "https://www.upsc.gov.in/home/",
       "pdf_url": "https://www.india.gov.in/",
@@ -197737,7 +197915,7 @@ window.PORTAL_DATA = {
       "action_url": "https://upsconline.nic.in/candidate/realms/candidate-portal/protocol/openid-connect/auth?client_id=account&redirect_uri=https%3A%2F%2Fupsconline.nic.in%2Fcandidate%2Frealms%2Fcandidate-portal%2Faccount%2Flogin-redirect&state=0%2F5c027453-1c54-7a1e-96bd-31d9195e86b3&response_type=code&scope=openid",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Union Public Service Commission (UPSC)",
       "source_url": "https://www.upsc.gov.in/home/",
       "pdf_url": "https://www.india.gov.in/",
@@ -197827,7 +198005,7 @@ window.PORTAL_DATA = {
       "action_url": "https://dshm.delhi.gov.in/mis/(S(texyzl0kwumx2v51molyjcm2))/VaccinationSite/RegistrationForm.aspx",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Delhi State Health Mission (DSHM)",
       "source_url": "https://dshm.delhi.gov.in/default.aspx",
       "pdf_url": "https://dshm.delhi.gov.in/PDF/052026_PMABHIM.pdf",
@@ -197917,7 +198095,7 @@ window.PORTAL_DATA = {
       "action_url": "https://rrcweb.tech/scouts",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "RRC Prayagraj North Central Railway NCR",
       "source_url": "https://rrcpryj.org/",
       "pdf_url": "https://rrcpryj.org/wp-content/uploads/2026/12/Employment-Notice-No.-S-GQ_03_2026_27.pdf",
@@ -198005,7 +198183,7 @@ window.PORTAL_DATA = {
       "action_url": "https://www.apprenticeshipindia.gov.in/",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Central Coalfields Limited, Ranchi (CCL)",
       "source_url": "https://www.centralcoalfields.in/ccl/",
       "pdf_url": "https://www.centralcoalfields.in/ccl/dp_val.php?file=MTQwMzE1MzUzMC5wZGY=&token=afa6847eeb6c97a7a28dc2119710edc0c01795e4f238cf4e6ec94835996f8336&yer=MjAyNi0yMDI3",
@@ -198094,7 +198272,7 @@ window.PORTAL_DATA = {
       "action_url": "https://www.nml.res.in/",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Government Recruitment Commission",
       "source_url": "https://www.nml.res.in/",
       "pdf_url": "https://nml.res.in/sites/default/files/Gr%20II%20Advertisement%20Bilingual_0.pdf",
@@ -198184,7 +198362,7 @@ window.PORTAL_DATA = {
       "action_url": "https://ibpsreg.ibps.in/rbiocsgaug26/",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Reserve Bank of India (RBI)",
       "source_url": "https://rbi.org.in/",
       "pdf_url": "https://www.india.gov.in/",
@@ -198273,7 +198451,7 @@ window.PORTAL_DATA = {
       "action_url": "https://ibpsreg.ibps.in/psbltoct26/",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Government Recruitment Commission",
       "source_url": "https://punjabandsind.bank.in/",
       "pdf_url": "https://punjabandsind.bank.in/system/uploads/recruitment/7932_2026113023010497554.pdf",
@@ -198361,7 +198539,7 @@ window.PORTAL_DATA = {
       "action_url": "https://www.upprpb.in/",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Uttar Pradesh Police Recruitment & Promotion Board UPPRPB",
       "source_url": "https://uppbpb.gov.in/Home/Index",
       "pdf_url": "https://uppbpb.gov.in/",
@@ -198459,7 +198637,7 @@ window.PORTAL_DATA = {
       "action_url": "https://web.nlcindia.in/rec092026/index.php",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Neyveli Lignite Corporation NLC India Limited",
       "source_url": "https://www.nlcindia.in/website/en/",
       "pdf_url": "https://www.nlcindia.in/nlcilapi/cmp/static/downloadfile/99406",
@@ -198546,7 +198724,7 @@ window.PORTAL_DATA = {
       "action_url": "https://www.apprenticeshipindia.gov.in/",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Indian Oil Corporation Limited IOCL",
       "source_url": "https://www.iocl.com/",
       "pdf_url": "https://iocl.com/admin/img/Apprenticeships/Files/c69ecbd244a54f77af469dd89ac12bcd.pdf",
@@ -198648,7 +198826,7 @@ window.PORTAL_DATA = {
       "action_url": "https://upsssc.gov.in/upssscadmitcard/admitCard.aspx?ID=MAIN",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Uttar Pradesh Subordinate Service Selection Commission (UPSSSC)",
       "source_url": "http://upsssc.gov.in/Default.aspx",
       "pdf_url": "https://drive.google.com/file/d/1MB_o3RV-iAQc0HVtz2mRqxueg6k4fyzm/view?usp=sharing",
@@ -198837,7 +199015,7 @@ window.PORTAL_DATA = {
       "action_url": "https://upsssc.gov.in/upssscadmitcard/admitCard.aspx?ID=MAIN",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Uttar Pradesh Subordinate Service Selection Commission (UPSSSC)",
       "source_url": "https://upsssc.gov.in//default.aspx",
       "pdf_url": "https://drive.google.com/file/d/1yE1uCz2m5C_PWnNLVWEGx-pMts3AFIya/view",
@@ -199016,7 +199194,7 @@ window.PORTAL_DATA = {
       "action_url": "https://aibe.digivarsity.online/WebApp/Forms/UserAuthentication.aspx",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "All India Bar Examination AIBE 22nd",
       "source_url": "https://www.allindiabarexamination.com/",
       "pdf_url": "https://aibe.digivarsity.online/NoticeFiles/Objection/AIBE-XXII/Provisonal_AnswerKeys.pdf",
@@ -199129,7 +199307,7 @@ window.PORTAL_DATA = {
       "action_url": "https://cdn.digialm.com/EForms/configuredHtml/32842/101262/login.html",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "IIM Indian Institute of Management IIM",
       "source_url": "https://iimcat.ac.in/",
       "pdf_url": "https://g03.tcsion.com//per/g03/pub/726/EForms/image/ImageDocUpload/71161/7/2002639871.pdf",
@@ -199239,7 +199417,7 @@ window.PORTAL_DATA = {
       "action_url": "https://pscuk.net.in/",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Uttarakhand Public Service Commission (UKPSC)",
       "source_url": "https://psc.uk.gov.in/",
       "pdf_url": "https://psc.uk.gov.in/public/uploads/answerkey/687026138.pdf",
@@ -199368,7 +199546,7 @@ window.PORTAL_DATA = {
       "action_url": "https://cdn.digialm.com//EForms/configuredHtml/1258/103242/y4tDwHLgKSH0m7qEmL/login.html",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Central Industrial Security Force (CISF)",
       "source_url": "https://cisfrectt.in/",
       "pdf_url": "https://cisfrectt.cisf.gov.in/file_open.php?fnm=zy59kv5iSNgzpzLTtsnMM_CtF4wAhcAobbHD7X7Qt96ypQpsxRlvpzJ5jG8TL5Z46qtcdNQpHyBsTn4mSQ2Gm6VL_XI4MpPH1HGICx5DZio",
@@ -199510,7 +199688,7 @@ window.PORTAL_DATA = {
       "action_url": "https://ssc.gov.in/login",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Staff Selection Commission SSC",
       "source_url": "https://ssc.gov.in/",
       "pdf_url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Writeup_tentative_04122026.pdf",
@@ -199795,7 +199973,7 @@ window.PORTAL_DATA = {
       "action_url": "https://www.upessc.net/upesscdec2026supertetQC/NotOpen.aspx",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Uttar Pradesh Education Service Selection Commission (UPESSC)",
       "source_url": "https://upessc.up.gov.in/",
       "pdf_url": "https://www.upessc.up.gov.in/Notice/7d40-9825-44f9-3ff9-66b7.pdf",
@@ -200159,7 +200337,7 @@ window.PORTAL_DATA = {
       "action_url": "https://rssb.rajasthan.gov.in/news",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Rajasthan Staff Selection Board (RSSB)",
       "source_url": "https://rssb.rajasthan.gov.in/",
       "pdf_url": "https://www.india.gov.in/",
@@ -200294,7 +200472,7 @@ window.PORTAL_DATA = {
       "action_url": "https://stetqrs.cbrt.co.in/",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Bihar School Examination Board (BSEB)",
       "source_url": "https://biharboardonline.com/",
       "pdf_url": "https://www.india.gov.in/",
@@ -200434,7 +200612,7 @@ window.PORTAL_DATA = {
       "action_url": "https://rpsc.rajasthan.gov.in/admitcardnew?Pie=RAS_PRE_2026",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Rajasthan Public Service Commission",
       "source_url": "https://rpsc.rajasthan.gov.in/advertisements",
       "pdf_url": "https://rpsc.rajasthan.gov.in/Static/PreviousQuestionPaper/2D0E8EFA-D5E1-485E-BF68-094C883E46C7.pdf",
@@ -200590,16 +200768,16 @@ window.PORTAL_DATA = {
         "source_feed_id": "rpsc-ras-2026"
       }
     },
-    "bseb-bihar-deled-admission-online-form-2027": {
+    "bseb-bihar-deled-admission-online-form-2027-date-extended": {
       "id": 552,
       "recruitment_id": null,
       "category": "ADMISSION",
-      "title": "BSEB Bihar DELED Admission Online Form 2027",
+      "title": "BSEB Bihar DELED Admission Online Form 2027 | Date Extended",
       "tag": "New",
       "action_url": "https://deledregistration.cbrt.co.in./",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Bihar School Examination Board (BSEB) DELED Admission",
       "source_url": "https://www.bsebdeled.com/login",
       "pdf_url": "https://deledregistration.cbrt.co.in./DElEd%202027%20Advt%20English.pdf",
@@ -200609,16 +200787,16 @@ window.PORTAL_DATA = {
       "registration_url": "https://deledregistration.cbrt.co.in./",
       "login_url": "https://deledregistration.cbrt.co.in./",
       "cutoff_pdf_url": "",
-      "slug": "bseb-bihar-deled-admission-online-form-2027",
+      "slug": "bseb-bihar-deled-admission-online-form-2027-date-extended",
       "meta": {
         "full_title": "BSEB Bihar DELED Diploma in Elementary Education Admission Online Form 2027-29",
-        "post_date": "01 December 2026 | 11:07 AM",
-        "short_info": "Bihar School Examination Board (BSEB) DELED Admission has released the DELED Diploma in Elementary Education online application for admission 2027-29 will start from 01 December 2026 and the last date to apply will be 10 December 2026 . Various College are participating in Bihar DELED 2027, candidates should read the information brochure for all the information related to the entrance exam like syllabus, eligibility, age limit, placement, fees, college information and other types of information and then apply.",
+        "post_date": "10 December 2026 | 05:55 PM",
+        "short_info": "Bihar School Examination Board (BSEB) DELED Admission has released the DELED Diploma in Elementary Education online application for admission 2027-29 will start from 01 December 2026 and the last date to apply will be 16 December 2026 . Various College are participating in Bihar DELED 2027, candidates should read the information brochure for all the information related to the entrance exam like syllabus, eligibility, age limit, placement, fees, college information and other types of information and then apply.",
         "important_dates": [
           "Application Begin :",
           "01/12/2026",
           "Last Date for Apply :",
-          "10/12/2026",
+          "16/12/2026 Extended",
           "Fee Payment Last Date :",
           "10/12/2026",
           "Exam Date :",
@@ -200686,7 +200864,7 @@ window.PORTAL_DATA = {
       "action_url": "https://admissions.nic.in/JEECUP/Applicant/root/home.aspx?enc=k5U5Gp8NR6abhZ8Lld4oWhG8zHLvKrrpD40ei4JpQDPbFKvjTuTNZgy9u3Odc1wqJLDZLRjWq7NPpNhpeK+nqw==",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "UP Joint Entrance Examination",
       "source_url": "https://jeecup.admissions.nic.in/",
       "pdf_url": "https://cdnbbsr.s3waas.gov.in/s325db67c5657914454081c6a18e93d6dd/uploads/2026/11/20261130479036053.pdf",
@@ -200793,7 +200971,7 @@ window.PORTAL_DATA = {
       "action_url": "https://www.india.gov.in/",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Government Recruitment Commission",
       "source_url": "https://www.india.gov.in/",
       "pdf_url": "https://www.india.gov.in/",
@@ -200825,7 +201003,7 @@ window.PORTAL_DATA = {
       "action_url": "https://www.india.gov.in/",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Government Recruitment Commission",
       "source_url": "https://upcisb.upsdc.gov.in/",
       "pdf_url": "https://drive.google.com/file/d/1MjO3a2iZmsCdf7B1Et3bD-dB17Seq8Ih/view",
@@ -200994,7 +201172,7 @@ window.PORTAL_DATA = {
       "action_url": "https://skau.eapplynow.com/Pages/AdmitCard01Login7.aspx",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Shri Krishna Ayush University (SKAU)",
       "source_url": "https://skau.ac.in/",
       "pdf_url": "https://skau.eapplynow.com/PDFs/DV/01_WT_List_SN.pdf",
@@ -201134,7 +201312,7 @@ window.PORTAL_DATA = {
       "action_url": "https://ibpsreg.ibps.in/niiclsep26/oecla_oct26/login.php?appid=c602c9b6ca7899f8000a41ac0dba0e41",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "National Insurance Company Limited NICL",
       "source_url": "https://nationalinsurance.nic.co.in/",
       "pdf_url": "https://nationalinsurance.nic.co.in/sites/default/files/2026-12/LIST%20OF%20ROLL%20NUMBERS%20OF%20PROVISIONALLY%20SHORTLISTED%20CANDIDATES%20FOR%20PHASE%20II%20%28MAIN%29%20EXAMINATION%20-%20%28Administrative%20Officers%202026-27%29.pdf",
@@ -201241,7 +201419,7 @@ window.PORTAL_DATA = {
       "action_url": "https://www.india.gov.in/",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Union Public Service Commission (UPSC)",
       "source_url": "https://upsc.gov.in/whats-new",
       "pdf_url": "https://www.upsc.gov.in/sites/default/files/WR-RollList-IES-Exam-26-Engl-040826.pdf",
@@ -201405,7 +201583,7 @@ window.PORTAL_DATA = {
       "action_url": "https://www.india.gov.in/",
       "is_featured": 1,
       "featured_badge": "New",
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Rajasthan Staff Selection Board (RSSB)",
       "source_url": "https://www.india.gov.in/",
       "pdf_url": "https://www.india.gov.in/",
@@ -201437,7 +201615,7 @@ window.PORTAL_DATA = {
       "action_url": "https://www.biharsimultala.com/login",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Simultala Awasiya Vidyalaya SAV",
       "source_url": "https://savbihar.ac.in/",
       "pdf_url": "https://api.biharsimultala.com/files/others/simultala-sixth/KV_1038_2026_Dt_28_11_2026.pdf",
@@ -201581,7 +201759,7 @@ window.PORTAL_DATA = {
       "action_url": "https://cdn.digialm.com/EForms/configuredHtml/33192/102813/o0zKIYO3CqWa8uMPmN/login.html",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Bharat Heavy Electrical Limited BHEL",
       "source_url": "https://careers.bhel.in/index.jsp",
       "pdf_url": "https://careers.bhel.in/ar_2027/Artisan_Detailed%20AD.pdf",
@@ -201680,7 +201858,7 @@ window.PORTAL_DATA = {
       "action_url": "https://uppsc.up.nic.in/CandidatePages/ExmCityDetails/ExamDistrict_InputPage.aspx?/8bFzGHgwwT1cw3dDFn/LPi6iFEBIeSmhNHlYJQvJcV6Y292SvZ3ps05532+6Zj5NgtQOHs11sQNeXK3V2qF4SfTyGkkuijk2DmXCKFt3+7NrT17I3PcEVgUBYaC3o0S7S3wurOaWytRnGaiD/lFoyEhJ+N3Dnx+qkxjGTNkDGA8t/dRRmeuFgv40Ghov8u5aK7kNDNMTRI=",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Uttar Pradesh Public Service Commission (UPPSC)",
       "source_url": "https://uppsc.up.nic.in/",
       "pdf_url": "https://uppsc.up.nic.in/Open_PDF.aspx?I4PnQ0tBagmNKfqXmoSUnj3RSz4YcAsN",
@@ -201822,9 +202000,9 @@ window.PORTAL_DATA = {
       "title": "UPPSC Medical Officer and Other Post Exam City 2026",
       "tag": "New",
       "action_url": "https://uppsc.up.nic.in/CandidatePages/ExmCityDetails/ExamDistrict_InputPage.aspx?/8bFzGHgwwRxiCDmIRUj7XBVGL79lLUvFbYPw7nMLE0D7xaU6X9dLVXEiWKfk1SgSPfZPbS12Cq6qYOj7tKw4rjpSYmH06hjmTA0LYTIzoGzEcmSkm2wKk0aO7gjMv4578mGua1vwT9G3pPqZNfZF1JBJciiixm49FGaiGEXAXWqwvTDIZx6FJeh13R96s7qiJZiMnI3a9o=",
-      "is_featured": 1,
-      "featured_badge": "New",
-      "created_at": "2026-12-10 12:00:22",
+      "is_featured": 0,
+      "featured_badge": null,
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Uttar Pradesh Public Service Commission UPPSC",
       "source_url": "https://uppsc.up.nic.in/",
       "pdf_url": "https://tinyurl.com/4jucnfse",
@@ -201937,8 +202115,8 @@ window.PORTAL_DATA = {
       "tag": "New",
       "action_url": "https://www.india.gov.in/",
       "is_featured": 1,
-      "featured_badge": "Hot",
-      "created_at": "2026-12-10 12:00:22",
+      "featured_badge": "New",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Union Public Service Commission (UPSC)",
       "source_url": "https://www.upsc.gov.in/",
       "pdf_url": "https://www.upsc.gov.in/content/extension-last-date-submission-online-application-form-assistant-provident-fund-commissioner",
@@ -202055,7 +202233,7 @@ window.PORTAL_DATA = {
       "action_url": "https://bpsconline.bihar.gov.in/candidate/login",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Bihar Public Service Commission (BPSC)",
       "source_url": "https://bpsc.bihar.gov.in/",
       "pdf_url": "https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/Advertisement-262026-District-Art-Culture-Officer-Art-Culture-Dept_BPSC-20261207-t6ar0e.pdf",
@@ -202144,7 +202322,7 @@ window.PORTAL_DATA = {
       "action_url": "https://bpsc.bihar.gov.in/",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Bihar Public Service Commission (BPSC)",
       "source_url": "https://bpsc.bihar.gov.in/",
       "pdf_url": "https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/Advertisement-272026-Exploration-Excavation-Officer-Art-Culture-Dept_BPSC-20261207-1oeckq.pdf",
@@ -202233,7 +202411,7 @@ window.PORTAL_DATA = {
       "action_url": "https://joinindiancoastguard.cdac.in/",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Join Indian Coast Guard ICG",
       "source_url": "https://joinindiancoastguard.cdac.in/",
       "pdf_url": "https://joinindiancoastguard.cdac.in/",
@@ -202300,7 +202478,7 @@ window.PORTAL_DATA = {
       "action_url": "https://bankappsweb.bankofbaroda.bank.in/Professional_Recruitment/",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Bank of Baroda (BOB)",
       "source_url": "https://bankofbaroda.bank.in/career/current-opportunities",
       "pdf_url": "https://bankofbaroda.bank.in/-/media/Project/BOB/CountryWebsites/India/Career/2026/26-12/Detailed-Advertisement-07-26.pdf",
@@ -202389,7 +202567,7 @@ window.PORTAL_DATA = {
       "action_url": "https://bankappsweb.bankofbaroda.bank.in/Prof_Recruit_Cont/",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Bank of Baroda (BOB)",
       "source_url": "https://bankofbaroda.bank.in/career/current-opportunities",
       "pdf_url": "https://bankofbaroda.bank.in/-/media/Project/BOB/CountryWebsites/India/Career/2026/26-12/Detailed-Advertisement-07-25.pdf",
@@ -202478,7 +202656,7 @@ window.PORTAL_DATA = {
       "action_url": "https://ibpsreg.ibps.in/nseclnove26/",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "National Seeds Corporation Limited (NSC)",
       "source_url": "https://indiaseeds.com/current-vacancy",
       "pdf_url": "https://www.indiaseeds.com/career/2026Rec/RecAdv2026.pdf",
@@ -202565,7 +202743,7 @@ window.PORTAL_DATA = {
       "action_url": "https://www.apprenticeshipindia.gov.in/",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Jammu & Kashmir Bank",
       "source_url": "https://jkb.bank.in/career",
       "pdf_url": "https://jkb.bank.in/sites/default/files/2026-12/Annexure-B.pdf",
@@ -202659,7 +202837,7 @@ window.PORTAL_DATA = {
       "action_url": "https://esic.gov.in/recruitments",
       "is_featured": 1,
       "featured_badge": "New",
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Employees State Insurance Corporation (ESIC)",
       "source_url": "https://esic.gov.in/recruitments",
       "pdf_url": "https://esic.gov.in/attachments/recruitmentfile/Advertisement_for_Recruitment_of_Insurance_Medical_Officers_Grade_II_IMO_Gr_II_in_ESI_Corporation_quot_and_quot_Details_of_candidates_of_Combined_Medical_Services_Examination_2025_on_the_PRATIBHA_Setu_portal_of_UPSC_1796709134.pdf",
@@ -202744,7 +202922,7 @@ window.PORTAL_DATA = {
       "action_url": "https://midhani-india.in/",
       "is_featured": 1,
       "featured_badge": "Hot",
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Mishra Dhatu Nigam Limited (MDNL)",
       "source_url": "https://midhani-india.in/",
       "pdf_url": "https://midhani-india.in/WordPress-content/uploads/2018/11/Detailed-Advertisement_SRD_Final_English.pdf",
@@ -202831,7 +203009,7 @@ window.PORTAL_DATA = {
       "action_url": "https://www.upprpb.in/",
       "is_featured": 1,
       "featured_badge": "Live",
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Uttar Pradesh Police Recruitment & Promotion Board UPPRPB",
       "source_url": "https://uppbpb.gov.in/Home/Index",
       "pdf_url": "https://uppbpb.gov.in/",
@@ -202844,7 +203022,7 @@ window.PORTAL_DATA = {
       "slug": "up-police-constable-online-form-2026",
       "meta": {
         "full_title": "UP Police UPPRPB Constable Recruitment 2026-27 Apply Online for 2954 Post",
-        "post_date": "10 December 2026 | 01:02 PM",
+        "post_date": "11 December 2026 | 08:32 PM",
         "short_info": "Uttar Pradesh Police Recruitment & Promotion Board UPPRPB has released the notification for the recruitment of UP Police Constable Recruitment 2026-27. Those Candidates Are Interested to the Following UP Police Constable (Sipahi) Recruitment 2026-2027 Vacancy Can Apply Online from 11/12/2026 to 10/01/2027 . See the advertisement for information related to age limit, syllabus, selection procedure, pay scale and all other information 2026-27.",
         "important_dates": [
           "Application Begin :",
@@ -202880,7 +203058,7 @@ window.PORTAL_DATA = {
             "label": "Apply Online (OTR)",
             "links": [
               {
-                "text": "Link Will be Activate on 11/12/2026",
+                "text": "Click Here",
                 "url": "https://www.upprpb.in/",
                 "is_pdf": false
               }
@@ -202919,7 +203097,7 @@ window.PORTAL_DATA = {
       "action_url": "https://cdn.digialm.com//EForms/configuredHtml/1258/103205/ZgEtN2KGsExrcV0Lqd/login.html",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Border Security Force (BSF)",
       "source_url": "https://rectt.bsf.gov.in/login",
       "pdf_url": "https://d3t79nicn48uzj.cloudfront.net/bsf/custom/1794303046.pdf",
@@ -203052,7 +203230,7 @@ window.PORTAL_DATA = {
       "action_url": "https://cdn.digialm.com/EForms/configuredHtml/1258/102029/login.html",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "National Capital Region Transport Corporation (NCRTC)",
       "source_url": "https://ncrtc.in/elementor-39298/",
       "pdf_url": "https://ncrtc.in/wp-content/uploads/2026/12/Objection-Management-Note.pdf",
@@ -203189,7 +203367,7 @@ window.PORTAL_DATA = {
       "action_url": "https://cdn3.digialm.com/EForms/configuredHtml/32912/100521/login.html",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Supreme Court of India SCI",
       "source_url": "https://www.sci.gov.in/",
       "pdf_url": "https://cdnbbsr.s3waas.gov.in/s3ec0490f1f4972d133619a60c30f3559e/uploads/2026/12/2026120763.pdf",
@@ -203296,7 +203474,7 @@ window.PORTAL_DATA = {
       "action_url": "https://www.nclcil.in/data-listing/pages/recruitment",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Northern Coalfield Limited NCL",
       "source_url": "https://www.nclcil.in/",
       "pdf_url": "https://www.nclcil.in/media/documents/Adobe_Scan_15_Jun_2026.pdf",
@@ -203428,7 +203606,7 @@ window.PORTAL_DATA = {
       "action_url": "https://rrb.digialm.com//EForms/configuredHtml/33244/103377/VCEkJmRHV2o6qDNSV4/login.html",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Railway Recruitment Boards (RRB)",
       "source_url": "https://indianrailways.gov.in/",
       "pdf_url": "https://www.india.gov.in/",
@@ -203568,7 +203746,7 @@ window.PORTAL_DATA = {
       "action_url": "https://cdn3.digialm.com/EForms/configuredHtml/31586/101679/login.html",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Government Institute of Medical Sciences (GIMS)",
       "source_url": "https://www.gims.ac.in/recruitment.html",
       "pdf_url": "https://www.india.gov.in/",
@@ -203676,7 +203854,7 @@ window.PORTAL_DATA = {
       "action_url": "https://nflreg.com/",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "National Fertilizer Limited NFL",
       "source_url": "https://www.nationalfertilizers.com/index.php?option=com_content&view=article&id=344&Itemid=123",
       "pdf_url": "https://careers.nfl.co.in/uploads/upload_datails_doc/01-NFL2026-13.05.2026-management_trainee.pdf",
@@ -203783,7 +203961,7 @@ window.PORTAL_DATA = {
       "action_url": "https://consortiumofnlus.ac.in/clat-2027/",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Consortium of National Law Universities",
       "source_url": "https://consortiumofnlus.ac.in/",
       "pdf_url": "https://s3.ap-south-1.amazonaws.com/files2027.consortiumofnlus.ac.in/sites/consortiumofnlus.ac.in/entity-uploads/notification/attachment/Attachment_e45ec3b79ed04b9889e77c41536e429c_84196.pdf",
@@ -203948,7 +204126,7 @@ window.PORTAL_DATA = {
       "action_url": "https://sso.rajasthan.gov.in/",
       "is_featured": 1,
       "featured_badge": "Live",
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Rajasthan Public Service Commission (RPSC)",
       "source_url": "https://rpsc.rajasthan.gov.in/news",
       "pdf_url": "https://rpsc.rajasthan.gov.in/Static/Result/ED163D5FEE7C49D8866167D1C00CE0C0.pdf",
@@ -204097,7 +204275,7 @@ window.PORTAL_DATA = {
       "action_url": "https://sso.rajasthan.gov.in/",
       "is_featured": 0,
       "featured_badge": null,
-      "created_at": "2026-12-10 12:00:22",
+      "created_at": "2026-12-11 11:02:39",
       "source_portal": "Rajasthan Public Service Commission (RPSC)",
       "source_url": "https://rpsc.rajasthan.gov.in/news",
       "pdf_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/5E5D728E-CF01-4EC1-B2CD-90BB089CA685.pdf",
@@ -204236,6 +204414,170 @@ window.PORTAL_DATA = {
         ],
         "source_feed_id": "rajasthan-aae-03-2025"
       }
+    },
+    "rajasthan-rssb-ldc-junior-assistant-typing-test-exam-schedule-2026": {
+      "id": 585,
+      "recruitment_id": null,
+      "category": "ADMIT_CARD",
+      "title": "Rajasthan RSSB LDC / Junior Assistant Typing Test Exam Schedule 2026",
+      "tag": "New",
+      "action_url": "https://recruitment.rajasthan.gov.in/",
+      "is_featured": 1,
+      "featured_badge": "Live",
+      "created_at": "2026-12-11 11:02:39",
+      "source_portal": "Rajasthan Staff Selection Board RSSB RSMSSB",
+      "source_url": "https://rssb.rajasthan.gov.in/",
+      "pdf_url": "https://rssb.rajasthan.gov.in/storage/advertisement_item/1768228435.pdf",
+      "qualification_level": "Graduate",
+      "sector": "Defence",
+      "state": "Rajasthan",
+      "registration_url": "https://sso.rajasthan.gov.in/",
+      "login_url": "https://recruitment.rajasthan.gov.in/",
+      "cutoff_pdf_url": "",
+      "slug": "rajasthan-rssb-ldc-junior-assistant-typing-test-exam-schedule-2026",
+      "meta": {
+        "full_title": "Rajasthan Staff Selection Board RSSB LDC / Junior Assistant Recruitment 2026 Typing Test Exam Schedule",
+        "post_date": "10 December 2026 | 06:34 PM",
+        "short_info": "Rajasthan Staff Selection Board RSSB RSMSSB has released the LDC / Junior Assistant Notification 2026. Those candidates who are Enrolled in this Rajasthan LDC / Junior Assistant Recruitment 2026 Exam can Download Typing Exam Schedule. Read the notification for RSSSB LDC / Jr. Assistant Exam, eligibility, Subject Details information, Document Required, age limit, How to Apply and all other information.",
+        "important_dates": [
+          "Application Begin :",
+          "15/01/2026",
+          "Last Date for Apply Online :",
+          "13/02/2026",
+          "Last Date Pay Exam Fee :",
+          "13/02/2026",
+          "Exam Date :",
+          "05 July 2026",
+          "Exam City Available :",
+          "26/06/2026"
+        ],
+        "application_fee": [
+          "General / OBC:",
+          "600/",
+          "OBC NCL / SC / ST :",
+          "400/",
+          "Correction Fee :",
+          "300/",
+          "Pay the Examination Fee Through Cast at E Challan or Debit Card, Credit Card, Net Banking"
+        ],
+        "age_limit": [
+          "RSSB LDC / Jr Assistant Notification 2026 :",
+          "Minimum Age :",
+          "18 Years",
+          "Maximum Age :",
+          "40 Years",
+          "Age Relaxation Extra as per RSSB LDC / Jr Assistant Recruitment Rules."
+        ],
+        "total_vacancy": "10644 Post",
+        "important_links": [
+          {
+            "label": "Download Admit Card",
+            "links": [
+              {
+                "text": "Link will be Activate on 14/12/2026",
+                "url": "https://recruitment.rajasthan.gov.in/",
+                "is_pdf": false
+              }
+            ]
+          },
+          {
+            "label": "Download Typing Test Schedule",
+            "links": [
+              {
+                "text": "Click Here",
+                "url": "https://rssb.rajasthan.gov.in/storage/news_item/1796901648.pdf",
+                "is_pdf": true
+              }
+            ]
+          },
+          {
+            "label": "Download Result",
+            "links": [
+              {
+                "text": "Non TSP",
+                "url": "https://www.india.gov.in/",
+                "is_pdf": false
+              },
+              {
+                "text": "TSP",
+                "url": "https://www.india.gov.in/",
+                "is_pdf": false
+              },
+              {
+                "text": "Cutoff",
+                "url": "https://www.india.gov.in/",
+                "is_pdf": false
+              }
+            ]
+          },
+          {
+            "label": "Download Primary Answer Key",
+            "links": [
+              {
+                "text": "Click Here",
+                "url": "https://rssb.rajasthan.gov.in/answerkeys",
+                "is_pdf": false
+              }
+            ]
+          },
+          {
+            "label": "Download Admit Card",
+            "links": [
+              {
+                "text": "Server 1",
+                "url": "https://recruitment.rajasthan.gov.in/rectlogingetadmitcard",
+                "is_pdf": false
+              },
+              {
+                "text": "Server 2",
+                "url": "https://sso.rajasthan.gov.in/",
+                "is_pdf": false
+              }
+            ]
+          },
+          {
+            "label": "Download Exam Schedule",
+            "links": [
+              {
+                "text": "Click Here",
+                "url": "https://www.india.gov.in/",
+                "is_pdf": false
+              }
+            ]
+          },
+          {
+            "label": "Apply Online",
+            "links": [
+              {
+                "text": "Click Here",
+                "url": "https://sso.rajasthan.gov.in/",
+                "is_pdf": false
+              }
+            ]
+          },
+          {
+            "label": "Download Notification",
+            "links": [
+              {
+                "text": "Click Here",
+                "url": "https://rssb.rajasthan.gov.in/storage/advertisement_item/1768228435.pdf",
+                "is_pdf": true
+              }
+            ]
+          },
+          {
+            "label": "Official Website",
+            "links": [
+              {
+                "text": "Click Here",
+                "url": "https://rssb.rajasthan.gov.in/",
+                "is_pdf": false
+              }
+            ]
+          }
+        ],
+        "source_feed_id": "rssb-ldc-jr-asst-04-2026"
+      }
     }
   },
   "categorized": {
@@ -204250,7 +204592,7 @@ window.PORTAL_DATA = {
         "qualification": "Graduate",
         "sector": "Banking",
         "state": "Rajasthan",
-        "created_at": "2026-12-10 12:00:22"
+        "created_at": "2026-12-11 11:02:39"
       },
       {
         "id": 559,
@@ -204262,7 +204604,7 @@ window.PORTAL_DATA = {
         "qualification": "B.Ed / Teaching",
         "sector": "Defence",
         "state": "Rajasthan",
-        "created_at": "2026-12-10 12:00:22"
+        "created_at": "2026-12-11 11:02:39"
       },
       {
         "id": 558,
@@ -204274,7 +204616,7 @@ window.PORTAL_DATA = {
         "qualification": "Graduate",
         "sector": "Banking",
         "state": "All India",
-        "created_at": "2026-12-10 12:00:22"
+        "created_at": "2026-12-11 11:02:39"
       },
       {
         "id": 557,
@@ -204286,7 +204628,7 @@ window.PORTAL_DATA = {
         "qualification": "Graduate",
         "sector": "Central Govt",
         "state": "All India",
-        "created_at": "2026-12-10 12:00:22"
+        "created_at": "2026-12-11 11:02:39"
       },
       {
         "id": 556,
@@ -204298,7 +204640,7 @@ window.PORTAL_DATA = {
         "qualification": "Graduate",
         "sector": "Central Govt",
         "state": "All India",
-        "created_at": "2026-12-10 12:00:22"
+        "created_at": "2026-12-11 11:02:39"
       },
       {
         "id": 555,
@@ -204310,7 +204652,7 @@ window.PORTAL_DATA = {
         "qualification": "Graduate",
         "sector": "Banking",
         "state": "Uttar Pradesh",
-        "created_at": "2026-12-10 12:00:22"
+        "created_at": "2026-12-11 11:02:39"
       },
       {
         "id": 501,
@@ -204322,7 +204664,7 @@ window.PORTAL_DATA = {
         "qualification": "12th Pass",
         "sector": "Defence",
         "state": "All India",
-        "created_at": "2026-12-10 12:00:22"
+        "created_at": "2026-12-11 11:02:39"
       },
       {
         "id": 500,
@@ -204334,7 +204676,7 @@ window.PORTAL_DATA = {
         "qualification": "Graduate",
         "sector": "Banking",
         "state": "All India",
-        "created_at": "2026-12-10 12:00:22"
+        "created_at": "2026-12-11 11:02:39"
       },
       {
         "id": 499,
@@ -204346,7 +204688,7 @@ window.PORTAL_DATA = {
         "qualification": "10th Pass",
         "sector": "Defence",
         "state": "Uttar Pradesh",
-        "created_at": "2026-12-10 12:00:22"
+        "created_at": "2026-12-11 11:02:39"
       },
       {
         "id": 498,
@@ -204358,7 +204700,7 @@ window.PORTAL_DATA = {
         "qualification": "Graduate",
         "sector": "Education / Admission",
         "state": "Uttar Pradesh",
-        "created_at": "2026-12-10 12:00:22"
+        "created_at": "2026-12-11 11:02:39"
       },
       {
         "id": 497,
@@ -204370,7 +204712,7 @@ window.PORTAL_DATA = {
         "qualification": "10th Pass",
         "sector": "Education / Admission",
         "state": "Bihar",
-        "created_at": "2026-12-10 12:00:22"
+        "created_at": "2026-12-11 11:02:39"
       },
       {
         "id": 496,
@@ -204382,7 +204724,7 @@ window.PORTAL_DATA = {
         "qualification": "Graduate",
         "sector": "Central Govt",
         "state": "All India",
-        "created_at": "2026-12-10 12:00:22"
+        "created_at": "2026-12-11 11:02:39"
       },
       {
         "id": 495,
@@ -204394,7 +204736,7 @@ window.PORTAL_DATA = {
         "qualification": "Graduate",
         "sector": "Banking",
         "state": "All India",
-        "created_at": "2026-12-10 12:00:22"
+        "created_at": "2026-12-11 11:02:39"
       },
       {
         "id": 494,
@@ -204406,7 +204748,7 @@ window.PORTAL_DATA = {
         "qualification": "ITI / Diploma",
         "sector": "Banking",
         "state": "All India",
-        "created_at": "2026-12-10 12:00:22"
+        "created_at": "2026-12-11 11:02:39"
       },
       {
         "id": 493,
@@ -204418,7 +204760,7 @@ window.PORTAL_DATA = {
         "qualification": "Medical / Nursing",
         "sector": "Medical / Health",
         "state": "Uttar Pradesh",
-        "created_at": "2026-12-10 12:00:22"
+        "created_at": "2026-12-11 11:02:39"
       },
       {
         "id": 492,
@@ -204430,7 +204772,7 @@ window.PORTAL_DATA = {
         "qualification": "10th Pass",
         "sector": "Defence",
         "state": "All India",
-        "created_at": "2026-12-10 12:00:22"
+        "created_at": "2026-12-11 11:02:39"
       },
       {
         "id": 491,
@@ -204442,7 +204784,7 @@ window.PORTAL_DATA = {
         "qualification": "12th Pass",
         "sector": "Defence",
         "state": "Uttar Pradesh",
-        "created_at": "2026-12-10 12:00:22"
+        "created_at": "2026-12-11 11:02:39"
       },
       {
         "id": 490,
@@ -204454,7 +204796,7 @@ window.PORTAL_DATA = {
         "qualification": "Post Graduate",
         "sector": "Defence",
         "state": "Delhi",
-        "created_at": "2026-12-10 12:00:22"
+        "created_at": "2026-12-11 11:02:39"
       },
       {
         "id": 489,
@@ -204478,7 +204820,7 @@ window.PORTAL_DATA = {
         "qualification": "Graduate",
         "sector": "Banking",
         "state": "Bihar",
-        "created_at": "2026-12-10 12:00:22"
+        "created_at": "2026-12-11 11:02:39"
       },
       {
         "id": 487,
@@ -204490,7 +204832,7 @@ window.PORTAL_DATA = {
         "qualification": "Graduate",
         "sector": "Defence",
         "state": "All India",
-        "created_at": "2026-12-10 12:00:22"
+        "created_at": "2026-12-11 11:02:39"
       },
       {
         "id": 440,
@@ -204502,7 +204844,7 @@ window.PORTAL_DATA = {
         "qualification": "Graduate",
         "sector": "Banking",
         "state": "All India",
-        "created_at": "2026-12-10 12:00:22"
+        "created_at": "2026-12-11 11:02:39"
       },
       {
         "id": 439,
@@ -204514,7 +204856,7 @@ window.PORTAL_DATA = {
         "qualification": "Graduate",
         "sector": "Central Govt",
         "state": "Uttar Pradesh",
-        "created_at": "2026-12-10 12:00:22"
+        "created_at": "2026-12-11 11:02:39"
       },
       {
         "id": 438,
@@ -204526,7 +204868,7 @@ window.PORTAL_DATA = {
         "qualification": "Graduate",
         "sector": "Banking",
         "state": "All India",
-        "created_at": "2026-12-10 12:00:22"
+        "created_at": "2026-12-11 11:02:39"
       },
       {
         "id": 437,
@@ -204538,7 +204880,7 @@ window.PORTAL_DATA = {
         "qualification": "ITI / Diploma",
         "sector": "Banking",
         "state": "All India",
-        "created_at": "2026-12-10 12:00:22"
+        "created_at": "2026-12-11 11:02:39"
       },
       {
         "id": 436,
@@ -204550,7 +204892,7 @@ window.PORTAL_DATA = {
         "qualification": "Post Graduate",
         "sector": "Banking",
         "state": "Rajasthan",
-        "created_at": "2026-12-10 12:00:22"
+        "created_at": "2026-12-11 11:02:39"
       },
       {
         "id": 435,
@@ -204562,7 +204904,7 @@ window.PORTAL_DATA = {
         "qualification": "Graduate",
         "sector": "Central Govt",
         "state": "Rajasthan",
-        "created_at": "2026-12-10 12:00:22"
+        "created_at": "2026-12-11 11:02:39"
       },
       {
         "id": 434,
@@ -204574,7 +204916,7 @@ window.PORTAL_DATA = {
         "qualification": "10th Pass",
         "sector": "Police",
         "state": "Uttar Pradesh",
-        "created_at": "2026-12-10 12:00:22"
+        "created_at": "2026-12-11 11:02:39"
       },
       {
         "id": 433,
@@ -204586,7 +204928,7 @@ window.PORTAL_DATA = {
         "qualification": "Graduate",
         "sector": "Banking",
         "state": "Bihar",
-        "created_at": "2026-12-10 12:00:22"
+        "created_at": "2026-12-11 11:02:39"
       },
       {
         "id": 432,
@@ -204598,7 +204940,7 @@ window.PORTAL_DATA = {
         "qualification": "Graduate",
         "sector": "Central Govt",
         "state": "All India",
-        "created_at": "2026-12-10 12:00:22"
+        "created_at": "2026-12-11 11:02:39"
       },
       {
         "id": 429,
@@ -204610,7 +204952,7 @@ window.PORTAL_DATA = {
         "qualification": "Graduate",
         "sector": "Central Govt",
         "state": "Uttar Pradesh",
-        "created_at": "2026-12-10 12:00:22"
+        "created_at": "2026-12-11 11:02:39"
       },
       {
         "id": 424,
@@ -204619,8 +204961,8 @@ window.PORTAL_DATA = {
         "action_url": "https://upsssc.gov.in/ResultsDire.aspx",
         "is_featured": false,
         "featured_badge": null,
-        "qualification": "Medical / Nursing",
-        "sector": "Central Govt",
+        "qualification": "Graduate",
+        "sector": "State",
         "state": "Uttar Pradesh",
         "created_at": "2026-12-10 13:55:15"
       },
@@ -204646,7 +204988,7 @@ window.PORTAL_DATA = {
         "qualification": "B.Ed / Teaching",
         "sector": "Teaching",
         "state": "Uttar Pradesh",
-        "created_at": "2026-12-10 12:00:22"
+        "created_at": "2026-12-11 11:02:39"
       },
       {
         "id": 414,
@@ -205426,7 +205768,7 @@ window.PORTAL_DATA = {
         "qualification": "Graduate",
         "sector": "Banking",
         "state": "Uttar Pradesh",
-        "created_at": "2026-12-10 12:00:22"
+        "created_at": "2026-12-11 11:02:39"
       },
       {
         "id": 9,
@@ -205539,28 +205881,40 @@ window.PORTAL_DATA = {
     ],
     "ADMIT_CARD": [
       {
+        "id": 585,
+        "title": "Rajasthan RSSB LDC / Junior Assistant Typing Test Exam Schedule 2026",
+        "tag": "New",
+        "action_url": "https://recruitment.rajasthan.gov.in/",
+        "is_featured": true,
+        "featured_badge": "Live",
+        "qualification": "Graduate",
+        "sector": "Defence",
+        "state": "Rajasthan",
+        "created_at": "2026-12-11 11:02:39"
+      },
+      {
         "id": 564,
         "title": "UPSC EPFO Assistant Provident Fund Commissioner APFC Exam Schedule 2026",
         "tag": "New",
         "action_url": "https://www.india.gov.in/",
         "is_featured": true,
-        "featured_badge": "Hot",
+        "featured_badge": "New",
         "qualification": "Graduate",
         "sector": "Banking",
         "state": "All India",
-        "created_at": "2026-12-10 12:00:22"
+        "created_at": "2026-12-11 11:02:39"
       },
       {
         "id": 563,
         "title": "UPPSC Medical Officer and Other Post Exam City 2026",
         "tag": "New",
         "action_url": "https://uppsc.up.nic.in/CandidatePages/ExmCityDetails/ExamDistrict_InputPage.aspx?/8bFzGHgwwRxiCDmIRUj7XBVGL79lLUvFbYPw7nMLE0D7xaU6X9dLVXEiWKfk1SgSPfZPbS12Cq6qYOj7tKw4rjpSYmH06hjmTA0LYTIzoGzEcmSkm2wKk0aO7gjMv4578mGua1vwT9G3pPqZNfZF1JBJciiixm49FGaiGEXAXWqwvTDIZx6FJeh13R96s7qiJZiMnI3a9o=",
-        "is_featured": true,
-        "featured_badge": "New",
+        "is_featured": false,
+        "featured_badge": null,
         "qualification": "Medical / Nursing",
         "sector": "Banking",
         "state": "Uttar Pradesh",
-        "created_at": "2026-12-10 12:00:22"
+        "created_at": "2026-12-11 11:02:39"
       },
       {
         "id": 562,
@@ -205572,7 +205926,7 @@ window.PORTAL_DATA = {
         "qualification": "Graduate",
         "sector": "Banking",
         "state": "Uttar Pradesh",
-        "created_at": "2026-12-10 12:00:22"
+        "created_at": "2026-12-11 11:02:39"
       },
       {
         "id": 561,
@@ -205584,7 +205938,7 @@ window.PORTAL_DATA = {
         "qualification": "ITI / Diploma",
         "sector": "Central Govt",
         "state": "All India",
-        "created_at": "2026-12-10 12:00:22"
+        "created_at": "2026-12-11 11:02:39"
       },
       {
         "id": 560,
@@ -205596,7 +205950,7 @@ window.PORTAL_DATA = {
         "qualification": "Graduate",
         "sector": "Banking",
         "state": "Bihar",
-        "created_at": "2026-12-10 12:00:22"
+        "created_at": "2026-12-11 11:02:39"
       },
       {
         "id": 521,
@@ -205608,7 +205962,7 @@ window.PORTAL_DATA = {
         "qualification": "Medical / Nursing",
         "sector": "Defence",
         "state": "All India",
-        "created_at": "2026-12-10 12:00:22"
+        "created_at": "2026-12-11 11:02:39"
       },
       {
         "id": 520,
@@ -205620,7 +205974,7 @@ window.PORTAL_DATA = {
         "qualification": "10th Pass",
         "sector": "Banking",
         "state": "All India",
-        "created_at": "2026-12-10 12:00:22"
+        "created_at": "2026-12-11 11:02:39"
       },
       {
         "id": 519,
@@ -205632,7 +205986,7 @@ window.PORTAL_DATA = {
         "qualification": "Post Graduate",
         "sector": "Teaching",
         "state": "Uttar Pradesh",
-        "created_at": "2026-12-10 12:00:22"
+        "created_at": "2026-12-11 11:02:39"
       },
       {
         "id": 518,
@@ -205644,7 +205998,7 @@ window.PORTAL_DATA = {
         "qualification": "Graduate",
         "sector": "Banking",
         "state": "All India",
-        "created_at": "2026-12-10 12:00:22"
+        "created_at": "2026-12-11 11:02:39"
       },
       {
         "id": 517,
@@ -205656,7 +206010,7 @@ window.PORTAL_DATA = {
         "qualification": "10th Pass",
         "sector": "Police",
         "state": "Uttar Pradesh",
-        "created_at": "2026-12-10 12:00:22"
+        "created_at": "2026-12-11 11:02:39"
       },
       {
         "id": 516,
@@ -205668,7 +206022,7 @@ window.PORTAL_DATA = {
         "qualification": "Graduate",
         "sector": "Central Govt",
         "state": "Uttar Pradesh",
-        "created_at": "2026-12-10 12:00:22"
+        "created_at": "2026-12-11 11:02:39"
       },
       {
         "id": 515,
@@ -205680,7 +206034,7 @@ window.PORTAL_DATA = {
         "qualification": "Graduate",
         "sector": "Judiciary",
         "state": "All India",
-        "created_at": "2026-12-10 12:00:22"
+        "created_at": "2026-12-11 11:02:39"
       },
       {
         "id": 514,
@@ -205692,7 +206046,7 @@ window.PORTAL_DATA = {
         "qualification": "Graduate",
         "sector": "Judiciary",
         "state": "All India",
-        "created_at": "2026-12-10 12:00:22"
+        "created_at": "2026-12-11 11:02:39"
       },
       {
         "id": 513,
@@ -205704,7 +206058,7 @@ window.PORTAL_DATA = {
         "qualification": "12th Pass",
         "sector": "Central Govt",
         "state": "Uttar Pradesh",
-        "created_at": "2026-12-10 12:00:22"
+        "created_at": "2026-12-11 11:02:39"
       },
       {
         "id": 512,
@@ -205716,7 +206070,7 @@ window.PORTAL_DATA = {
         "qualification": "Graduate",
         "sector": "Central Govt",
         "state": "Uttar Pradesh",
-        "created_at": "2026-12-10 12:00:22"
+        "created_at": "2026-12-11 11:02:39"
       },
       {
         "id": 511,
@@ -205728,7 +206082,7 @@ window.PORTAL_DATA = {
         "qualification": "ITI / Diploma",
         "sector": "Banking",
         "state": "Punjab",
-        "created_at": "2026-12-10 12:00:22"
+        "created_at": "2026-12-11 11:02:39"
       },
       {
         "id": 510,
@@ -205740,7 +206094,7 @@ window.PORTAL_DATA = {
         "qualification": "Graduate",
         "sector": "Central Govt",
         "state": "Uttar Pradesh",
-        "created_at": "2026-12-10 12:00:22"
+        "created_at": "2026-12-11 11:02:39"
       },
       {
         "id": 509,
@@ -205752,7 +206106,7 @@ window.PORTAL_DATA = {
         "qualification": "Graduate",
         "sector": "Central Govt",
         "state": "Uttar Pradesh",
-        "created_at": "2026-12-10 12:00:22"
+        "created_at": "2026-12-11 11:02:39"
       },
       {
         "id": 508,
@@ -205817,14 +206171,14 @@ window.PORTAL_DATA = {
       {
         "id": 503,
         "title": "Railway RRB NTPC 10+2 Under Graduate Exam Date 2026",
-        "tag": "New",
+        "tag": "Live",
         "action_url": "https://rrb.indianrailways.gov.in/-/image/1796730227276Tentative_schedule_notice_for_CBT_-1_under_CEN__07-2026__Hindi_(1).pdf/examsDocuments",
         "is_featured": false,
         "featured_badge": null,
         "qualification": "12th Pass",
         "sector": "Railways",
         "state": "All India",
-        "created_at": "2026-12-10 12:00:22"
+        "created_at": "2026-12-11 11:02:39"
       },
       {
         "id": 502,
@@ -205848,7 +206202,7 @@ window.PORTAL_DATA = {
         "qualification": "Post Graduate",
         "sector": "Banking",
         "state": "All India",
-        "created_at": "2026-12-10 12:00:22"
+        "created_at": "2026-12-11 11:02:39"
       },
       {
         "id": 464,
@@ -205868,11 +206222,11 @@ window.PORTAL_DATA = {
         "tag": "New",
         "action_url": "https://examinationservices.nic.in/examsysctet/downloadadmitcard/LoginCTET.aspx?enc=Ei4cajBkK1gZSfgr53ImFfEytN2I3LFrLvNrMJcZJNmO/XE3+xNuu3rFt9agQvt0",
         "is_featured": true,
-        "featured_badge": "Live",
+        "featured_badge": "Hot",
         "qualification": "12th Pass",
         "sector": "Defence",
         "state": "All India",
-        "created_at": "2026-12-10 12:00:22"
+        "created_at": "2026-12-11 11:02:39"
       },
       {
         "id": 462,
@@ -205884,19 +206238,19 @@ window.PORTAL_DATA = {
         "qualification": "Graduate",
         "sector": "Banking",
         "state": "Uttar Pradesh",
-        "created_at": "2026-12-10 12:00:22"
+        "created_at": "2026-12-11 11:02:39"
       },
       {
         "id": 461,
         "title": "Allahabad High Court RO / ARO, Computer Assistant Admit Card 2026",
-        "tag": "Live",
+        "tag": "Direct",
         "action_url": "https://cdn.digialm.com/EForms/configuredHtml/970/103540/IKuiiRXVDxSIXpGK42/login.html",
         "is_featured": false,
         "featured_badge": null,
         "qualification": "Graduate",
         "sector": "Judiciary",
         "state": "Uttar Pradesh",
-        "created_at": "2026-12-10 12:00:22"
+        "created_at": "2026-12-11 11:02:39"
       },
       {
         "id": 460,
@@ -205944,7 +206298,7 @@ window.PORTAL_DATA = {
         "qualification": "Graduate",
         "sector": "Banking",
         "state": "All India",
-        "created_at": "2026-12-10 12:00:22"
+        "created_at": "2026-12-11 11:02:39"
       },
       {
         "id": 456,
@@ -205968,7 +206322,7 @@ window.PORTAL_DATA = {
         "qualification": "Graduate",
         "sector": "Banking",
         "state": "Madhya Pradesh",
-        "created_at": "2026-12-10 12:00:22"
+        "created_at": "2026-12-11 11:02:39"
       },
       {
         "id": 454,
@@ -205992,7 +206346,7 @@ window.PORTAL_DATA = {
         "qualification": "Graduate",
         "sector": "Railways",
         "state": "All India",
-        "created_at": "2026-12-10 12:00:22"
+        "created_at": "2026-12-11 11:02:39"
       },
       {
         "id": 452,
@@ -206004,7 +206358,7 @@ window.PORTAL_DATA = {
         "qualification": "Post Graduate",
         "sector": "Banking",
         "state": "All India",
-        "created_at": "2026-12-10 12:00:22"
+        "created_at": "2026-12-11 11:02:39"
       },
       {
         "id": 451,
@@ -206028,7 +206382,7 @@ window.PORTAL_DATA = {
         "qualification": "Graduate",
         "sector": "Central Govt",
         "state": "Rajasthan",
-        "created_at": "2026-12-10 12:00:22"
+        "created_at": "2026-12-11 11:02:39"
       },
       {
         "id": 449,
@@ -206088,7 +206442,7 @@ window.PORTAL_DATA = {
         "qualification": "12th Pass",
         "sector": "Defence",
         "state": "All India",
-        "created_at": "2026-12-10 12:00:22"
+        "created_at": "2026-12-11 11:02:39"
       },
       {
         "id": 444,
@@ -206100,7 +206454,7 @@ window.PORTAL_DATA = {
         "qualification": "10th Pass",
         "sector": "Banking",
         "state": "Madhya Pradesh",
-        "created_at": "2026-12-10 12:00:22"
+        "created_at": "2026-12-11 11:02:39"
       },
       {
         "id": 443,
@@ -206124,7 +206478,7 @@ window.PORTAL_DATA = {
         "qualification": "B.Ed / Teaching",
         "sector": "Teaching",
         "state": "Uttar Pradesh",
-        "created_at": "2026-12-10 12:00:22"
+        "created_at": "2026-12-11 11:02:39"
       },
       {
         "id": 441,
@@ -207024,7 +207378,7 @@ window.PORTAL_DATA = {
         "qualification": "Graduate",
         "sector": "Railways",
         "state": "All India",
-        "created_at": "2026-12-10 12:00:22"
+        "created_at": "2026-12-11 11:02:39"
       },
       {
         "id": 39,
@@ -207060,7 +207414,7 @@ window.PORTAL_DATA = {
         "qualification": "10th Pass",
         "sector": "Defence",
         "state": "All India",
-        "created_at": "2026-12-10 12:00:22"
+        "created_at": "2026-12-11 11:02:39"
       },
       {
         "id": 36,
@@ -207069,10 +207423,10 @@ window.PORTAL_DATA = {
         "action_url": "https://stetregistration.cbrt.co.in/",
         "is_featured": false,
         "featured_badge": null,
-        "qualification": "12th Pass",
-        "sector": "Defence",
+        "qualification": "Graduate",
+        "sector": "State",
         "state": "Bihar",
-        "created_at": "2026-12-10 12:00:22"
+        "created_at": "2026-12-10 13:55:15"
       }
     ],
     "LATEST_JOB": [
@@ -207086,7 +207440,7 @@ window.PORTAL_DATA = {
         "qualification": "10th Pass",
         "sector": "Banking",
         "state": "Uttar Pradesh",
-        "created_at": "2026-12-10 12:00:22"
+        "created_at": "2026-12-11 11:02:39"
       },
       {
         "id": 573,
@@ -207098,7 +207452,7 @@ window.PORTAL_DATA = {
         "qualification": "Graduate",
         "sector": "Central Govt",
         "state": "All India",
-        "created_at": "2026-12-10 12:00:22"
+        "created_at": "2026-12-11 11:02:39"
       },
       {
         "id": 572,
@@ -207110,7 +207464,7 @@ window.PORTAL_DATA = {
         "qualification": "Medical / Nursing",
         "sector": "Banking",
         "state": "All India",
-        "created_at": "2026-12-10 12:00:22"
+        "created_at": "2026-12-11 11:02:39"
       },
       {
         "id": 571,
@@ -207122,7 +207476,7 @@ window.PORTAL_DATA = {
         "qualification": "ITI / Diploma",
         "sector": "Banking",
         "state": "All India",
-        "created_at": "2026-12-10 12:00:22"
+        "created_at": "2026-12-11 11:02:39"
       },
       {
         "id": 570,
@@ -207134,7 +207488,7 @@ window.PORTAL_DATA = {
         "qualification": "Graduate",
         "sector": "Central Govt",
         "state": "All India",
-        "created_at": "2026-12-10 12:00:22"
+        "created_at": "2026-12-11 11:02:39"
       },
       {
         "id": 569,
@@ -207146,7 +207500,7 @@ window.PORTAL_DATA = {
         "qualification": "Graduate",
         "sector": "Banking",
         "state": "All India",
-        "created_at": "2026-12-10 12:00:22"
+        "created_at": "2026-12-11 11:02:39"
       },
       {
         "id": 568,
@@ -207158,7 +207512,7 @@ window.PORTAL_DATA = {
         "qualification": "Graduate",
         "sector": "Banking",
         "state": "All India",
-        "created_at": "2026-12-10 12:00:22"
+        "created_at": "2026-12-11 11:02:39"
       },
       {
         "id": 567,
@@ -207170,7 +207524,7 @@ window.PORTAL_DATA = {
         "qualification": "10th Pass",
         "sector": "Defence",
         "state": "All India",
-        "created_at": "2026-12-10 12:00:22"
+        "created_at": "2026-12-11 11:02:39"
       },
       {
         "id": 566,
@@ -207182,7 +207536,7 @@ window.PORTAL_DATA = {
         "qualification": "Graduate",
         "sector": "Banking",
         "state": "Bihar",
-        "created_at": "2026-12-10 12:00:22"
+        "created_at": "2026-12-11 11:02:39"
       },
       {
         "id": 565,
@@ -207194,7 +207548,7 @@ window.PORTAL_DATA = {
         "qualification": "Graduate",
         "sector": "Banking",
         "state": "Bihar",
-        "created_at": "2026-12-10 12:00:22"
+        "created_at": "2026-12-11 11:02:39"
       },
       {
         "id": 540,
@@ -207206,7 +207560,7 @@ window.PORTAL_DATA = {
         "qualification": "ITI / Diploma",
         "sector": "Central Govt",
         "state": "All India",
-        "created_at": "2026-12-10 12:00:22"
+        "created_at": "2026-12-11 11:02:39"
       },
       {
         "id": 539,
@@ -207218,7 +207572,7 @@ window.PORTAL_DATA = {
         "qualification": "Medical / Nursing",
         "sector": "Medical / Health",
         "state": "All India",
-        "created_at": "2026-12-10 12:00:22"
+        "created_at": "2026-12-11 11:02:39"
       },
       {
         "id": 538,
@@ -207230,7 +207584,7 @@ window.PORTAL_DATA = {
         "qualification": "Graduate",
         "sector": "Banking",
         "state": "Uttar Pradesh",
-        "created_at": "2026-12-10 12:00:22"
+        "created_at": "2026-12-11 11:02:39"
       },
       {
         "id": 537,
@@ -207242,7 +207596,7 @@ window.PORTAL_DATA = {
         "qualification": "Graduate",
         "sector": "Banking",
         "state": "Punjab",
-        "created_at": "2026-12-10 12:00:22"
+        "created_at": "2026-12-11 11:02:39"
       },
       {
         "id": 536,
@@ -207254,7 +207608,7 @@ window.PORTAL_DATA = {
         "qualification": "Graduate",
         "sector": "Banking",
         "state": "All India",
-        "created_at": "2026-12-10 12:00:22"
+        "created_at": "2026-12-11 11:02:39"
       },
       {
         "id": 535,
@@ -207266,7 +207620,7 @@ window.PORTAL_DATA = {
         "qualification": "ITI / Diploma",
         "sector": "Banking",
         "state": "Uttar Pradesh",
-        "created_at": "2026-12-10 12:00:22"
+        "created_at": "2026-12-11 11:02:39"
       },
       {
         "id": 534,
@@ -207278,7 +207632,7 @@ window.PORTAL_DATA = {
         "qualification": "10th Pass",
         "sector": "Central Govt",
         "state": "All India",
-        "created_at": "2026-12-10 12:00:22"
+        "created_at": "2026-12-11 11:02:39"
       },
       {
         "id": 533,
@@ -207290,7 +207644,7 @@ window.PORTAL_DATA = {
         "qualification": "ITI / Diploma",
         "sector": "Railways",
         "state": "Uttar Pradesh",
-        "created_at": "2026-12-10 12:00:22"
+        "created_at": "2026-12-11 11:02:39"
       },
       {
         "id": 532,
@@ -207302,7 +207656,7 @@ window.PORTAL_DATA = {
         "qualification": "Medical / Nursing",
         "sector": "Medical / Health",
         "state": "Delhi",
-        "created_at": "2026-12-10 12:00:22"
+        "created_at": "2026-12-11 11:02:39"
       },
       {
         "id": 531,
@@ -207314,7 +207668,7 @@ window.PORTAL_DATA = {
         "qualification": "Graduate",
         "sector": "Banking",
         "state": "All India",
-        "created_at": "2026-12-10 12:00:22"
+        "created_at": "2026-12-11 11:02:39"
       },
       {
         "id": 530,
@@ -207326,7 +207680,7 @@ window.PORTAL_DATA = {
         "qualification": "12th Pass",
         "sector": "Banking",
         "state": "Bihar",
-        "created_at": "2026-12-10 12:00:22"
+        "created_at": "2026-12-11 11:02:39"
       },
       {
         "id": 529,
@@ -207338,7 +207692,7 @@ window.PORTAL_DATA = {
         "qualification": "Graduate",
         "sector": "Medical / Health",
         "state": "Madhya Pradesh",
-        "created_at": "2026-12-10 12:00:22"
+        "created_at": "2026-12-11 11:02:39"
       },
       {
         "id": 528,
@@ -207350,7 +207704,7 @@ window.PORTAL_DATA = {
         "qualification": "Graduate",
         "sector": "Education / Admission",
         "state": "Uttar Pradesh",
-        "created_at": "2026-12-10 12:00:22"
+        "created_at": "2026-12-11 11:02:39"
       },
       {
         "id": 527,
@@ -207362,7 +207716,7 @@ window.PORTAL_DATA = {
         "qualification": "Graduate",
         "sector": "Banking",
         "state": "Bihar",
-        "created_at": "2026-12-10 12:00:22"
+        "created_at": "2026-12-11 11:02:39"
       },
       {
         "id": 526,
@@ -207374,7 +207728,7 @@ window.PORTAL_DATA = {
         "qualification": "Graduate",
         "sector": "Banking",
         "state": "All India",
-        "created_at": "2026-12-10 12:00:22"
+        "created_at": "2026-12-11 11:02:39"
       },
       {
         "id": 525,
@@ -207386,7 +207740,7 @@ window.PORTAL_DATA = {
         "qualification": "Graduate",
         "sector": "Banking",
         "state": "Uttarakhand",
-        "created_at": "2026-12-10 12:00:22"
+        "created_at": "2026-12-11 11:02:39"
       },
       {
         "id": 524,
@@ -207398,7 +207752,7 @@ window.PORTAL_DATA = {
         "qualification": "Graduate",
         "sector": "Central Govt",
         "state": "All India",
-        "created_at": "2026-12-10 12:00:22"
+        "created_at": "2026-12-11 11:02:39"
       },
       {
         "id": 523,
@@ -207410,7 +207764,7 @@ window.PORTAL_DATA = {
         "qualification": "ITI / Diploma",
         "sector": "Central Govt",
         "state": "Delhi",
-        "created_at": "2026-12-10 12:00:22"
+        "created_at": "2026-12-11 11:02:39"
       },
       {
         "id": 522,
@@ -207422,7 +207776,7 @@ window.PORTAL_DATA = {
         "qualification": "Graduate",
         "sector": "Teaching",
         "state": "All India",
-        "created_at": "2026-12-10 12:00:22"
+        "created_at": "2026-12-11 11:02:39"
       },
       {
         "id": 477,
@@ -207458,7 +207812,7 @@ window.PORTAL_DATA = {
         "qualification": "Graduate",
         "sector": "Banking",
         "state": "Bihar",
-        "created_at": "2026-12-10 12:00:22"
+        "created_at": "2026-12-11 11:02:39"
       },
       {
         "id": 474,
@@ -207650,7 +208004,7 @@ window.PORTAL_DATA = {
         "qualification": "Law / LLB",
         "sector": "Banking",
         "state": "Uttar Pradesh",
-        "created_at": "2026-12-10 12:00:22"
+        "created_at": "2026-12-11 11:02:39"
       },
       {
         "id": 355,
@@ -207662,7 +208016,7 @@ window.PORTAL_DATA = {
         "qualification": "B.Ed / Teaching",
         "sector": "Teaching",
         "state": "Uttar Pradesh",
-        "created_at": "2026-12-10 12:00:22"
+        "created_at": "2026-12-11 11:02:39"
       },
       {
         "id": 354,
@@ -207686,7 +208040,7 @@ window.PORTAL_DATA = {
         "qualification": "Graduate",
         "sector": "Education / Admission",
         "state": "All India",
-        "created_at": "2026-12-10 12:00:22"
+        "created_at": "2026-12-11 11:02:39"
       },
       {
         "id": 352,
@@ -207722,7 +208076,7 @@ window.PORTAL_DATA = {
         "qualification": "10th Pass",
         "sector": "Police",
         "state": "Uttarakhand",
-        "created_at": "2026-12-10 12:00:22"
+        "created_at": "2026-12-11 11:02:39"
       },
       {
         "id": 349,
@@ -207746,7 +208100,7 @@ window.PORTAL_DATA = {
         "qualification": "12th Pass",
         "sector": "Central Govt",
         "state": "Uttar Pradesh",
-        "created_at": "2026-12-10 12:00:22"
+        "created_at": "2026-12-11 11:02:39"
       },
       {
         "id": 347,
@@ -208576,7 +208930,7 @@ window.PORTAL_DATA = {
         "qualification": "Graduate",
         "sector": "Banking",
         "state": "Rajasthan",
-        "created_at": "2026-12-10 12:00:22"
+        "created_at": "2026-12-11 11:02:39"
       },
       {
         "id": 582,
@@ -208588,7 +208942,7 @@ window.PORTAL_DATA = {
         "qualification": "ITI / Diploma",
         "sector": "Banking",
         "state": "All India",
-        "created_at": "2026-12-10 12:00:22"
+        "created_at": "2026-12-11 11:02:39"
       },
       {
         "id": 581,
@@ -208600,7 +208954,7 @@ window.PORTAL_DATA = {
         "qualification": "Graduate",
         "sector": "Central Govt",
         "state": "All India",
-        "created_at": "2026-12-10 12:00:22"
+        "created_at": "2026-12-11 11:02:39"
       },
       {
         "id": 580,
@@ -208612,7 +208966,7 @@ window.PORTAL_DATA = {
         "qualification": "Medical / Nursing",
         "sector": "Medical / Health",
         "state": "All India",
-        "created_at": "2026-12-10 12:00:22"
+        "created_at": "2026-12-11 11:02:39"
       },
       {
         "id": 579,
@@ -208624,7 +208978,7 @@ window.PORTAL_DATA = {
         "qualification": "Medical / Nursing",
         "sector": "Railways",
         "state": "All India",
-        "created_at": "2026-12-10 12:00:22"
+        "created_at": "2026-12-11 11:02:39"
       },
       {
         "id": 578,
@@ -208636,7 +208990,7 @@ window.PORTAL_DATA = {
         "qualification": "Medical / Nursing",
         "sector": "Medical / Health",
         "state": "All India",
-        "created_at": "2026-12-10 12:00:22"
+        "created_at": "2026-12-11 11:02:39"
       },
       {
         "id": 577,
@@ -208648,7 +209002,7 @@ window.PORTAL_DATA = {
         "qualification": "Graduate",
         "sector": "Judiciary",
         "state": "All India",
-        "created_at": "2026-12-10 12:00:22"
+        "created_at": "2026-12-11 11:02:39"
       },
       {
         "id": 576,
@@ -208660,7 +209014,7 @@ window.PORTAL_DATA = {
         "qualification": "Graduate",
         "sector": "Central Govt",
         "state": "All India",
-        "created_at": "2026-12-10 12:00:22"
+        "created_at": "2026-12-11 11:02:39"
       },
       {
         "id": 575,
@@ -208672,7 +209026,7 @@ window.PORTAL_DATA = {
         "qualification": "10th Pass",
         "sector": "Defence",
         "state": "All India",
-        "created_at": "2026-12-10 12:00:22"
+        "created_at": "2026-12-11 11:02:39"
       },
       {
         "id": 551,
@@ -208684,7 +209038,7 @@ window.PORTAL_DATA = {
         "qualification": "Graduate",
         "sector": "Banking",
         "state": "Madhya Pradesh",
-        "created_at": "2026-12-10 12:00:22"
+        "created_at": "2026-12-11 11:02:39"
       },
       {
         "id": 550,
@@ -208696,7 +209050,7 @@ window.PORTAL_DATA = {
         "qualification": "12th Pass",
         "sector": "Defence",
         "state": "Bihar",
-        "created_at": "2026-12-10 12:00:22"
+        "created_at": "2026-12-11 11:02:39"
       },
       {
         "id": 549,
@@ -208708,7 +209062,7 @@ window.PORTAL_DATA = {
         "qualification": "12th Pass",
         "sector": "Banking",
         "state": "Rajasthan",
-        "created_at": "2026-12-10 12:00:22"
+        "created_at": "2026-12-11 11:02:39"
       },
       {
         "id": 548,
@@ -208720,7 +209074,7 @@ window.PORTAL_DATA = {
         "qualification": "B.Ed / Teaching",
         "sector": "Teaching",
         "state": "Uttar Pradesh",
-        "created_at": "2026-12-10 12:00:22"
+        "created_at": "2026-12-11 11:02:39"
       },
       {
         "id": 547,
@@ -208732,7 +209086,7 @@ window.PORTAL_DATA = {
         "qualification": "Graduate",
         "sector": "Banking",
         "state": "Delhi",
-        "created_at": "2026-12-10 12:00:22"
+        "created_at": "2026-12-11 11:02:39"
       },
       {
         "id": 546,
@@ -208744,7 +209098,7 @@ window.PORTAL_DATA = {
         "qualification": "10th Pass",
         "sector": "Defence",
         "state": "Madhya Pradesh",
-        "created_at": "2026-12-10 12:00:22"
+        "created_at": "2026-12-11 11:02:39"
       },
       {
         "id": 545,
@@ -208756,7 +209110,7 @@ window.PORTAL_DATA = {
         "qualification": "Graduate",
         "sector": "Banking",
         "state": "Uttarakhand",
-        "created_at": "2026-12-10 12:00:22"
+        "created_at": "2026-12-11 11:02:39"
       },
       {
         "id": 544,
@@ -208768,7 +209122,7 @@ window.PORTAL_DATA = {
         "qualification": "Graduate",
         "sector": "Education / Admission",
         "state": "All India",
-        "created_at": "2026-12-10 12:00:22"
+        "created_at": "2026-12-11 11:02:39"
       },
       {
         "id": 543,
@@ -208780,7 +209134,7 @@ window.PORTAL_DATA = {
         "qualification": "Graduate",
         "sector": "Banking",
         "state": "All India",
-        "created_at": "2026-12-10 12:00:22"
+        "created_at": "2026-12-11 11:02:39"
       },
       {
         "id": 542,
@@ -208792,7 +209146,7 @@ window.PORTAL_DATA = {
         "qualification": "Graduate",
         "sector": "Central Govt",
         "state": "Uttar Pradesh",
-        "created_at": "2026-12-10 12:00:22"
+        "created_at": "2026-12-11 11:02:39"
       },
       {
         "id": 541,
@@ -208804,7 +209158,7 @@ window.PORTAL_DATA = {
         "qualification": "Graduate",
         "sector": "Central Govt",
         "state": "Uttar Pradesh",
-        "created_at": "2026-12-10 12:00:22"
+        "created_at": "2026-12-11 11:02:39"
       },
       {
         "id": 484,
@@ -208816,7 +209170,7 @@ window.PORTAL_DATA = {
         "qualification": "Graduate",
         "sector": "Central Govt",
         "state": "All India",
-        "created_at": "2026-12-10 12:00:22"
+        "created_at": "2026-12-11 11:02:39"
       },
       {
         "id": 483,
@@ -208828,7 +209182,7 @@ window.PORTAL_DATA = {
         "qualification": "Graduate",
         "sector": "Judiciary",
         "state": "Madhya Pradesh",
-        "created_at": "2026-12-10 12:00:22"
+        "created_at": "2026-12-11 11:02:39"
       },
       {
         "id": 482,
@@ -208840,7 +209194,7 @@ window.PORTAL_DATA = {
         "qualification": "Graduate",
         "sector": "Defence",
         "state": "Delhi",
-        "created_at": "2026-12-10 12:00:22"
+        "created_at": "2026-12-11 11:02:39"
       },
       {
         "id": 481,
@@ -208852,7 +209206,7 @@ window.PORTAL_DATA = {
         "qualification": "Graduate",
         "sector": "Central Govt",
         "state": "Uttar Pradesh",
-        "created_at": "2026-12-10 12:00:22"
+        "created_at": "2026-12-11 11:02:39"
       },
       {
         "id": 480,
@@ -208864,7 +209218,7 @@ window.PORTAL_DATA = {
         "qualification": "Graduate",
         "sector": "Central Govt",
         "state": "Uttar Pradesh",
-        "created_at": "2026-12-10 12:00:22"
+        "created_at": "2026-12-11 11:02:39"
       },
       {
         "id": 479,
@@ -208876,7 +209230,7 @@ window.PORTAL_DATA = {
         "qualification": "Graduate",
         "sector": "Banking",
         "state": "Madhya Pradesh",
-        "created_at": "2026-12-10 12:00:22"
+        "created_at": "2026-12-11 11:02:39"
       },
       {
         "id": 478,
@@ -208888,7 +209242,7 @@ window.PORTAL_DATA = {
         "qualification": "Graduate",
         "sector": "Teaching",
         "state": "Uttar Pradesh",
-        "created_at": "2026-12-10 12:00:22"
+        "created_at": "2026-12-11 11:02:39"
       },
       {
         "id": 376,
@@ -208900,7 +209254,7 @@ window.PORTAL_DATA = {
         "qualification": "Graduate",
         "sector": "Judiciary",
         "state": "Uttar Pradesh",
-        "created_at": "2026-12-10 12:00:22"
+        "created_at": "2026-12-11 11:02:39"
       },
       {
         "id": 375,
@@ -208912,7 +209266,7 @@ window.PORTAL_DATA = {
         "qualification": "Diploma / Engineering",
         "sector": "Central Govt",
         "state": "All India",
-        "created_at": "2026-12-10 12:00:22"
+        "created_at": "2026-12-11 11:02:39"
       },
       {
         "id": 374,
@@ -209056,7 +209410,7 @@ window.PORTAL_DATA = {
         "qualification": "Medical / Nursing",
         "sector": "Central Govt",
         "state": "Uttar Pradesh",
-        "created_at": "2026-12-10 12:00:22"
+        "created_at": "2026-12-11 11:02:39"
       },
       {
         "id": 362,
@@ -209174,7 +209528,7 @@ window.PORTAL_DATA = {
         "is_featured": false,
         "featured_badge": null,
         "qualification": "Graduate",
-        "sector": "Central Govt",
+        "sector": "State",
         "state": "Uttar Pradesh",
         "created_at": "2026-12-10 13:55:15"
       },
@@ -209224,7 +209578,7 @@ window.PORTAL_DATA = {
         "qualification": "Graduate",
         "sector": "Judiciary",
         "state": "All India",
-        "created_at": "2026-12-10 12:00:22"
+        "created_at": "2026-12-11 11:02:39"
       },
       {
         "id": 134,
@@ -209380,7 +209734,7 @@ window.PORTAL_DATA = {
         "qualification": "10th Pass",
         "sector": "Defence",
         "state": "All India",
-        "created_at": "2026-12-10 12:00:22"
+        "created_at": "2026-12-11 11:02:39"
       },
       {
         "id": 61,
@@ -209392,7 +209746,7 @@ window.PORTAL_DATA = {
         "qualification": "10th Pass",
         "sector": "Defence",
         "state": "All India",
-        "created_at": "2026-12-10 12:00:22"
+        "created_at": "2026-12-11 11:02:39"
       }
     ],
     "SYLLABUS": [
@@ -209406,7 +209760,7 @@ window.PORTAL_DATA = {
         "qualification": "Law / LLB",
         "sector": "Banking",
         "state": "Uttar Pradesh",
-        "created_at": "2026-12-10 12:00:22"
+        "created_at": "2026-12-11 11:02:39"
       },
       {
         "id": 390,
@@ -209418,7 +209772,7 @@ window.PORTAL_DATA = {
         "qualification": "12th Pass",
         "sector": "Central Govt",
         "state": "Uttar Pradesh",
-        "created_at": "2026-12-10 12:00:22"
+        "created_at": "2026-12-11 11:02:39"
       },
       {
         "id": 389,
@@ -209430,7 +209784,7 @@ window.PORTAL_DATA = {
         "qualification": "B.Ed / Teaching",
         "sector": "Teaching",
         "state": "Uttar Pradesh",
-        "created_at": "2026-12-10 12:00:22"
+        "created_at": "2026-12-11 11:02:39"
       },
       {
         "id": 388,
@@ -209442,7 +209796,7 @@ window.PORTAL_DATA = {
         "qualification": "12th Pass",
         "sector": "Defence",
         "state": "All India",
-        "created_at": "2026-12-10 12:00:22"
+        "created_at": "2026-12-11 11:02:39"
       },
       {
         "id": 387,
@@ -209454,7 +209808,7 @@ window.PORTAL_DATA = {
         "qualification": "Diploma / Engineering",
         "sector": "Central Govt",
         "state": "All India",
-        "created_at": "2026-12-10 12:00:22"
+        "created_at": "2026-12-11 11:02:39"
       },
       {
         "id": 386,
@@ -209466,7 +209820,7 @@ window.PORTAL_DATA = {
         "qualification": "B.Ed / Teaching",
         "sector": "Teaching",
         "state": "Uttar Pradesh",
-        "created_at": "2026-12-10 12:00:22"
+        "created_at": "2026-12-11 11:02:39"
       },
       {
         "id": 385,
@@ -209478,7 +209832,7 @@ window.PORTAL_DATA = {
         "qualification": "Medical / Nursing",
         "sector": "Central Govt",
         "state": "Uttar Pradesh",
-        "created_at": "2026-12-10 12:00:22"
+        "created_at": "2026-12-11 11:02:39"
       },
       {
         "id": 384,
@@ -209490,7 +209844,7 @@ window.PORTAL_DATA = {
         "qualification": "Graduate",
         "sector": "Central Govt",
         "state": "Uttar Pradesh",
-        "created_at": "2026-12-10 12:00:22"
+        "created_at": "2026-12-11 11:02:39"
       },
       {
         "id": 383,
@@ -209502,7 +209856,7 @@ window.PORTAL_DATA = {
         "qualification": "Graduate",
         "sector": "Central Govt",
         "state": "Uttar Pradesh",
-        "created_at": "2026-12-10 12:00:22"
+        "created_at": "2026-12-11 11:02:39"
       },
       {
         "id": 382,
@@ -209514,7 +209868,7 @@ window.PORTAL_DATA = {
         "qualification": "Post Graduate",
         "sector": "Teaching",
         "state": "Uttar Pradesh",
-        "created_at": "2026-12-10 12:00:22"
+        "created_at": "2026-12-11 11:02:39"
       },
       {
         "id": 381,
@@ -209526,7 +209880,7 @@ window.PORTAL_DATA = {
         "qualification": "Graduate",
         "sector": "Central Govt",
         "state": "Uttar Pradesh",
-        "created_at": "2026-12-10 12:00:22"
+        "created_at": "2026-12-11 11:02:39"
       },
       {
         "id": 380,
@@ -209538,7 +209892,7 @@ window.PORTAL_DATA = {
         "qualification": "ITI / Diploma",
         "sector": "Banking",
         "state": "All India",
-        "created_at": "2026-12-10 12:00:22"
+        "created_at": "2026-12-11 11:02:39"
       },
       {
         "id": 379,
@@ -209550,7 +209904,7 @@ window.PORTAL_DATA = {
         "qualification": "Graduate",
         "sector": "Teaching",
         "state": "Uttar Pradesh",
-        "created_at": "2026-12-10 12:00:22"
+        "created_at": "2026-12-11 11:02:39"
       },
       {
         "id": 378,
@@ -209562,7 +209916,7 @@ window.PORTAL_DATA = {
         "qualification": "Graduate",
         "sector": "Central Govt",
         "state": "Uttar Pradesh",
-        "created_at": "2026-12-10 12:00:22"
+        "created_at": "2026-12-11 11:02:39"
       },
       {
         "id": 377,
@@ -209574,7 +209928,7 @@ window.PORTAL_DATA = {
         "qualification": "Graduate",
         "sector": "Banking",
         "state": "Rajasthan",
-        "created_at": "2026-12-10 12:00:22"
+        "created_at": "2026-12-11 11:02:39"
       },
       {
         "id": 282,
@@ -209622,7 +209976,7 @@ window.PORTAL_DATA = {
         "qualification": "Medical / Nursing",
         "sector": "Central Govt",
         "state": "Uttar Pradesh",
-        "created_at": "2026-12-10 12:00:22"
+        "created_at": "2026-12-11 11:02:39"
       },
       {
         "id": 148,
@@ -209634,7 +209988,7 @@ window.PORTAL_DATA = {
         "qualification": "12th Pass",
         "sector": "Banking",
         "state": "Rajasthan",
-        "created_at": "2026-12-10 12:00:22"
+        "created_at": "2026-12-11 11:02:39"
       },
       {
         "id": 147,
@@ -209646,7 +210000,7 @@ window.PORTAL_DATA = {
         "qualification": "Graduate",
         "sector": "Central Govt",
         "state": "Uttar Pradesh",
-        "created_at": "2026-12-10 12:00:22"
+        "created_at": "2026-12-11 11:02:39"
       },
       {
         "id": 146,
@@ -209658,7 +210012,7 @@ window.PORTAL_DATA = {
         "qualification": "Graduate",
         "sector": "Judiciary",
         "state": "Uttar Pradesh",
-        "created_at": "2026-12-10 12:00:22"
+        "created_at": "2026-12-11 11:02:39"
       },
       {
         "id": 145,
@@ -209670,7 +210024,7 @@ window.PORTAL_DATA = {
         "qualification": "Graduate",
         "sector": "Central Govt",
         "state": "Uttar Pradesh",
-        "created_at": "2026-12-10 12:00:22"
+        "created_at": "2026-12-11 11:02:39"
       },
       {
         "id": 144,
@@ -209682,7 +210036,7 @@ window.PORTAL_DATA = {
         "qualification": "Medical / Nursing",
         "sector": "Education / Admission",
         "state": "Madhya Pradesh",
-        "created_at": "2026-12-10 12:00:22"
+        "created_at": "2026-12-11 11:02:39"
       },
       {
         "id": 143,
@@ -209694,7 +210048,7 @@ window.PORTAL_DATA = {
         "qualification": "Graduate",
         "sector": "Judiciary",
         "state": "Bihar",
-        "created_at": "2026-12-10 12:00:22"
+        "created_at": "2026-12-11 11:02:39"
       },
       {
         "id": 142,
@@ -209706,7 +210060,7 @@ window.PORTAL_DATA = {
         "qualification": "B.Ed / Teaching",
         "sector": "Teaching",
         "state": "Haryana",
-        "created_at": "2026-12-10 12:00:22"
+        "created_at": "2026-12-11 11:02:39"
       },
       {
         "id": 141,
@@ -209718,7 +210072,7 @@ window.PORTAL_DATA = {
         "qualification": "B.Ed / Teaching",
         "sector": "Teaching",
         "state": "Uttar Pradesh",
-        "created_at": "2026-12-10 12:00:22"
+        "created_at": "2026-12-11 11:02:39"
       },
       {
         "id": 86,
@@ -209792,7 +210146,7 @@ window.PORTAL_DATA = {
         "qualification": "Graduate",
         "sector": "Central Govt",
         "state": "Uttar Pradesh",
-        "created_at": "2026-12-10 12:00:22"
+        "created_at": "2026-12-11 11:02:39"
       },
       {
         "id": 553,
@@ -209804,11 +210158,11 @@ window.PORTAL_DATA = {
         "qualification": "Diploma / Engineering",
         "sector": "Banking",
         "state": "Uttar Pradesh",
-        "created_at": "2026-12-10 12:00:22"
+        "created_at": "2026-12-11 11:02:39"
       },
       {
         "id": 552,
-        "title": "BSEB Bihar DELED Admission Online Form 2027",
+        "title": "BSEB Bihar DELED Admission Online Form 2027 | Date Extended",
         "tag": "New",
         "action_url": "https://deledregistration.cbrt.co.in./",
         "is_featured": false,
@@ -209816,7 +210170,7 @@ window.PORTAL_DATA = {
         "qualification": "Diploma / Engineering",
         "sector": "Banking",
         "state": "Bihar",
-        "created_at": "2026-12-10 12:00:22"
+        "created_at": "2026-12-11 11:02:39"
       },
       {
         "id": 486,
@@ -209828,7 +210182,7 @@ window.PORTAL_DATA = {
         "qualification": "Graduate",
         "sector": "Education / Admission",
         "state": "All India",
-        "created_at": "2026-12-10 12:00:22"
+        "created_at": "2026-12-11 11:02:39"
       },
       {
         "id": 485,
@@ -209840,7 +210194,7 @@ window.PORTAL_DATA = {
         "qualification": "Graduate",
         "sector": "Education / Admission",
         "state": "All India",
-        "created_at": "2026-12-10 12:00:22"
+        "created_at": "2026-12-11 11:02:39"
       },
       {
         "id": 422,
@@ -209852,7 +210206,7 @@ window.PORTAL_DATA = {
         "qualification": "Graduate",
         "sector": "Education / Admission",
         "state": "All India",
-        "created_at": "2026-12-10 12:00:22"
+        "created_at": "2026-12-11 11:02:39"
       },
       {
         "id": 411,
@@ -209864,7 +210218,7 @@ window.PORTAL_DATA = {
         "qualification": "10th Pass",
         "sector": "Banking",
         "state": "All India",
-        "created_at": "2026-12-10 12:00:22"
+        "created_at": "2026-12-11 11:02:39"
       },
       {
         "id": 410,
@@ -209876,7 +210230,7 @@ window.PORTAL_DATA = {
         "qualification": "Graduate",
         "sector": "Education / Admission",
         "state": "All India",
-        "created_at": "2026-12-10 12:00:22"
+        "created_at": "2026-12-11 11:02:39"
       },
       {
         "id": 409,
@@ -209888,7 +210242,7 @@ window.PORTAL_DATA = {
         "qualification": "12th Pass",
         "sector": "Banking",
         "state": "All India",
-        "created_at": "2026-12-10 12:00:22"
+        "created_at": "2026-12-11 11:02:39"
       },
       {
         "id": 408,
@@ -209900,7 +210254,7 @@ window.PORTAL_DATA = {
         "qualification": "Graduate",
         "sector": "Banking",
         "state": "All India",
-        "created_at": "2026-12-10 12:00:22"
+        "created_at": "2026-12-11 11:02:39"
       },
       {
         "id": 407,
@@ -209912,7 +210266,7 @@ window.PORTAL_DATA = {
         "qualification": "Graduate",
         "sector": "Banking",
         "state": "All India",
-        "created_at": "2026-12-10 12:00:22"
+        "created_at": "2026-12-11 11:02:39"
       },
       {
         "id": 406,
@@ -209936,7 +210290,7 @@ window.PORTAL_DATA = {
         "qualification": "10th Pass",
         "sector": "Banking",
         "state": "Uttar Pradesh",
-        "created_at": "2026-12-10 12:00:22"
+        "created_at": "2026-12-11 11:02:39"
       },
       {
         "id": 404,
@@ -209948,7 +210302,7 @@ window.PORTAL_DATA = {
         "qualification": "Post Graduate",
         "sector": "Education / Admission",
         "state": "All India",
-        "created_at": "2026-12-10 12:00:22"
+        "created_at": "2026-12-11 11:02:39"
       },
       {
         "id": 403,
@@ -209960,7 +210314,7 @@ window.PORTAL_DATA = {
         "qualification": "Post Graduate",
         "sector": "Banking",
         "state": "All India",
-        "created_at": "2026-12-10 12:00:22"
+        "created_at": "2026-12-11 11:02:39"
       },
       {
         "id": 402,
@@ -209972,7 +210326,7 @@ window.PORTAL_DATA = {
         "qualification": "B.Ed / Teaching",
         "sector": "Teaching",
         "state": "All India",
-        "created_at": "2026-12-10 12:00:22"
+        "created_at": "2026-12-11 11:02:39"
       },
       {
         "id": 401,
@@ -209984,7 +210338,7 @@ window.PORTAL_DATA = {
         "qualification": "Graduate",
         "sector": "Education / Admission",
         "state": "All India",
-        "created_at": "2026-12-10 12:00:22"
+        "created_at": "2026-12-11 11:02:39"
       },
       {
         "id": 400,
@@ -209996,7 +210350,7 @@ window.PORTAL_DATA = {
         "qualification": "Graduate",
         "sector": "Education / Admission",
         "state": "Bihar",
-        "created_at": "2026-12-10 12:00:22"
+        "created_at": "2026-12-11 11:02:39"
       },
       {
         "id": 399,
@@ -210008,7 +210362,7 @@ window.PORTAL_DATA = {
         "qualification": "Graduate",
         "sector": "Banking",
         "state": "All India",
-        "created_at": "2026-12-10 12:00:22"
+        "created_at": "2026-12-11 11:02:39"
       },
       {
         "id": 398,
@@ -210020,7 +210374,7 @@ window.PORTAL_DATA = {
         "qualification": "Post Graduate",
         "sector": "Education / Admission",
         "state": "Uttar Pradesh",
-        "created_at": "2026-12-10 12:00:22"
+        "created_at": "2026-12-11 11:02:39"
       },
       {
         "id": 397,
@@ -210032,7 +210386,7 @@ window.PORTAL_DATA = {
         "qualification": "Graduate",
         "sector": "Education / Admission",
         "state": "Uttar Pradesh",
-        "created_at": "2026-12-10 12:00:22"
+        "created_at": "2026-12-11 11:02:39"
       },
       {
         "id": 396,
@@ -210044,7 +210398,7 @@ window.PORTAL_DATA = {
         "qualification": "Graduate",
         "sector": "Banking",
         "state": "All India",
-        "created_at": "2026-12-10 12:00:22"
+        "created_at": "2026-12-11 11:02:39"
       },
       {
         "id": 395,
@@ -210056,7 +210410,7 @@ window.PORTAL_DATA = {
         "qualification": "Graduate",
         "sector": "Education / Admission",
         "state": "All India",
-        "created_at": "2026-12-10 12:00:22"
+        "created_at": "2026-12-11 11:02:39"
       },
       {
         "id": 394,
@@ -210068,7 +210422,7 @@ window.PORTAL_DATA = {
         "qualification": "Graduate",
         "sector": "Banking",
         "state": "Bihar",
-        "created_at": "2026-12-10 12:00:22"
+        "created_at": "2026-12-11 11:02:39"
       },
       {
         "id": 393,
@@ -210080,7 +210434,7 @@ window.PORTAL_DATA = {
         "qualification": "ITI / Diploma",
         "sector": "Banking",
         "state": "Uttar Pradesh",
-        "created_at": "2026-12-10 12:00:22"
+        "created_at": "2026-12-11 11:02:39"
       },
       {
         "id": 392,
@@ -210092,7 +210446,7 @@ window.PORTAL_DATA = {
         "qualification": "ITI / Diploma",
         "sector": "Banking",
         "state": "All India",
-        "created_at": "2026-12-10 12:00:22"
+        "created_at": "2026-12-11 11:02:39"
       },
       {
         "id": 268,
@@ -210252,24 +210606,130 @@ window.PORTAL_DATA = {
       }
     ]
   },
-  "recruitments": {},
+  "recruitments": {
+    "ssc-cgl-2026-online-form": {
+      "id": 1,
+      "title": "SSC CGL 2026 Combined Graduate Level Examination",
+      "slug": "ssc-cgl-2026-online-form",
+      "organization": "Staff Selection Commission (SSC)",
+      "category": "Central",
+      "total_posts": 17727,
+      "qualification": "Bachelor Degree in Any Stream from Recognized University in India.",
+      "age_limit": "18 - 32 Years (Age relaxation as per rules)",
+      "fee_details": "General / OBC / EWS: \u20b9100 | SC / ST / PH / All Female: \u20b90",
+      "start_date": "2026-06-24",
+      "last_date": "2026-07-24",
+      "exam_date": "September - October 2026",
+      "apply_url": "https://ssc.gov.in/",
+      "notification_pdf_url": "https://ssc.gov.in/",
+      "official_website_url": "https://ssc.gov.in/",
+      "description": "Staff Selection Commission (SSC) has released the Combined Graduate Level CGL 2026 recruitment notification for 17,727 vacancies across various Group B & C central government departments.",
+      "status": "PUBLISHED",
+      "created_at": "2026-10-06 15:58:59",
+      "updated_at": "2026-10-06 15:58:59"
+    },
+    "rrb-technician-cen-02-2026": {
+      "id": 2,
+      "title": "Railway RRB Technician CEN 02/2026 Online Form",
+      "slug": "rrb-technician-cen-02-2026",
+      "organization": "Railway Recruitment Boards (RRB)",
+      "category": "Railway",
+      "total_posts": 9144,
+      "qualification": "10th Matric with ITI / NCVT or 10+2 with Physics & Math or Diploma in Engineering.",
+      "age_limit": "18 - 33 Years",
+      "fee_details": "General / OBC / EWS: \u20b9500 | SC / ST / Ex-Servicemen: \u20b9250 (Refundable upon CBT)",
+      "start_date": "2026-03-09",
+      "last_date": "2026-04-08",
+      "exam_date": "October - November 2026",
+      "apply_url": "https://cdn.digialm.com/EForms/configuredHtml/33166/102294/Index.html",
+      "notification_pdf_url": "https://rrcjaipur.in/storeWebFiles/1006_11602307.PDF",
+      "official_website_url": "https://www.rrcjaipur.in/",
+      "description": "Railway Recruitment Boards invite online applications for 9,144 Technician Grade I Signal and Technician Grade III vacancies in Indian Railways.",
+      "status": "PUBLISHED",
+      "created_at": "2026-10-06 15:58:59",
+      "updated_at": "2026-10-06 15:58:59"
+    },
+    "up-police-constable-2026": {
+      "id": 3,
+      "title": "UP Police Constable 60,244 Posts Recruitment 2026",
+      "slug": "up-police-constable-2026",
+      "organization": "UPPRPB Uttar Pradesh Police",
+      "category": "State Police",
+      "total_posts": 60244,
+      "qualification": "10+2 Intermediate Exam Passed from Any Recognized Board in India.",
+      "age_limit": "18 - 25 Years (Male) | 18 - 28 Years (Female)",
+      "fee_details": "All Categories: \u20b9400",
+      "start_date": "2026-01-01",
+      "last_date": "2026-01-16",
+      "exam_date": "August 2026",
+      "apply_url": "https://uppbpb.gov.in/Home/DirectRecruitment",
+      "notification_pdf_url": "https://uppbpb.gov.in/FilesUploaded/Notice/CONST%2025%20PET%20DATE%20CHANGE%2005-10-20268ce76324-7901-4b25-bfc4-4ba081a9c7fc.pdf",
+      "official_website_url": "https://uppbpb.gov.in/",
+      "description": "Uttar Pradesh Police Recruitment & Promotion Board (UPPRPB) invites online application for 60,244 Constable Civil Police posts.",
+      "status": "PUBLISHED",
+      "created_at": "2026-10-06 15:58:59",
+      "updated_at": "2026-10-06 15:58:59"
+    },
+    "ibps-po-mt-xiv-2026": {
+      "id": 4,
+      "title": "IBPS PO / MT XIV Recruitment 2026",
+      "slug": "ibps-po-mt-xiv-2026",
+      "organization": "Institute of Banking Personnel Selection (IBPS)",
+      "category": "Banking",
+      "total_posts": 4455,
+      "qualification": "Graduation Degree in Any Stream from Recognized University in India.",
+      "age_limit": "20 - 30 Years",
+      "fee_details": "General / OBC / EWS: \u20b9850 | SC / ST / PwD: \u20b9175",
+      "start_date": "2026-08-01",
+      "last_date": "2026-08-28",
+      "exam_date": "October 2026",
+      "apply_url": "https://ibpsonline.ibps.in/",
+      "notification_pdf_url": "https://www.ibps.in/index.php/management-trainees/",
+      "official_website_url": "https://www.ibps.in/",
+      "description": "IBPS has invited applications for the recruitment of Probationary Officers (PO) / Management Trainees (MT) in Participating Commercial Banks.",
+      "status": "PUBLISHED",
+      "created_at": "2026-10-06 15:58:59",
+      "updated_at": "2026-10-06 15:58:59"
+    },
+    "supreme-court-junior-court-assistant-2026": {
+      "id": 5,
+      "title": "Supreme Court of India Junior Court Assistant Online Form 2026",
+      "slug": "supreme-court-junior-court-assistant-2026",
+      "organization": "Supreme Court of India (SCI)",
+      "category": "Court / Law",
+      "total_posts": 210,
+      "qualification": "Bachelor Degree in Any Stream with English Typing 35 wpm & Computer Knowledge.",
+      "age_limit": "18 - 30 Years",
+      "fee_details": "General / OBC / EWS: \u20b9500 | SC / ST / PH: \u20b9250",
+      "start_date": "2026-08-15",
+      "last_date": "2026-09-10",
+      "exam_date": "November 2026",
+      "apply_url": "https://www.sci.gov.in/recruitments/",
+      "notification_pdf_url": "https://cdnbbsr.s3waas.gov.in/s3ec0490f1f4972d133619a60c30f3559e/uploads/2026/10/20261012100.pdf",
+      "official_website_url": "https://www.sci.gov.in/recruitments/",
+      "description": "Supreme Court of India (SCI) invites online applications for the post of Junior Court Assistant (Group B Non-Gazetted).",
+      "status": "PUBLISHED",
+      "created_at": "2026-10-06 15:58:59",
+      "updated_at": "2026-10-06 15:58:59"
+    }
+  },
   "adminStats": {
-    "total_updates": 500,
+    "total_updates": 501,
     "pending_staging": 0,
-    "approved_staging": 500,
-    "total_recruitments": 0,
-    "active_watchdogs": 25,
-    "last_crawl": "2026-12-10 12:00 IST (SarkariResult.com Live Sync)"
+    "approved_staging": 501,
+    "total_recruitments": 5,
+    "active_watchdogs": 95,
+    "last_crawl": "2026-12-11 11:02 IST (SarkariResult.com Live Sync)"
   },
   "stagingPending": [],
   "stagingApproved": [
     {
-      "id": 500,
+      "id": 11636,
       "source_portal": "Staff Selection Commission (SSC)",
       "source_url": "https://www.mha.gov.in/en/notifications/vacancies",
       "title": "UPSSSC Stenographer 2024 Skill Test Result 2026",
       "category": "RESULT",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://www.mha.gov.in/en/notifications/vacancies",
       "action_url": "https://www.mha.gov.in/en/notifications/vacancies",
       "extracted_data": {
@@ -210280,18 +210740,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-11-18 20:21:48",
       "qualification_level": "Graduate",
       "sector": "State",
-      "state": "Uttar Pradesh",
-      "created_at": "2026-11-18 20:21:48"
+      "state": "Uttar Pradesh"
     },
     {
-      "id": 499,
+      "id": 11635,
       "source_portal": "Uttar Pradesh Subordinate Service Selection Commission (UPSSSC)",
       "source_url": "https://www.rrcjaipur.in/",
       "title": "UPSSSC Stenographer 2023 Skill Test Result 2026",
       "category": "RESULT",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://rrcjaipur.in/storeWebFiles/1006_11602307.PDF",
       "action_url": "https://cdn.digialm.com/EForms/configuredHtml/33166/102294/login.html",
       "extracted_data": {
@@ -210302,18 +210762,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-11-18 20:21:48",
       "qualification_level": "Graduate",
       "sector": "State",
-      "state": "Uttar Pradesh",
-      "created_at": "2026-11-18 20:21:48"
+      "state": "Uttar Pradesh"
     },
     {
-      "id": 498,
+      "id": 11634,
       "source_portal": "Bihar Public Service Commission (BPSC)",
       "source_url": "https://upsssc.gov.in/View_Notices.aspx",
       "title": "BPSC Assistant Section Officer ASO 2025 Mains Result",
       "category": "RESULT",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://upsssc.gov.in/View_Notices.aspx",
       "action_url": "https://upsssc.gov.in/ResultsDire.aspx",
       "extracted_data": {
@@ -210324,18 +210784,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-11-18 20:21:48",
       "qualification_level": "Graduate",
       "sector": "State",
-      "state": "Bihar",
-      "created_at": "2026-11-18 20:21:48"
+      "state": "Bihar"
     },
     {
-      "id": 497,
+      "id": 11633,
       "source_portal": "Uttar Pradesh Public Service Commission UPPSC",
       "source_url": "https://uppbpb.gov.in/Home/Result",
       "title": "UPPSC LT Grade Assistant Teacher 2025 Mains Result | Updated",
       "category": "RESULT",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://uppbpb.gov.in/FilesUploaded/Notice/72006016e1ebae-500c-4578-98d2-0e511181b7a7.pdf",
       "action_url": "https://uppbpb.gov.in/Home/DirectRecruitment",
       "extracted_data": {
@@ -210346,18 +210806,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-11-18 20:21:48",
       "qualification_level": "Graduate",
       "sector": "State",
-      "state": "Uttar Pradesh",
-      "created_at": "2026-11-18 20:21:48"
+      "state": "Uttar Pradesh"
     },
     {
-      "id": 496,
+      "id": 11632,
       "source_portal": "Rajasthan Public Service Commission",
       "source_url": "https://www.rrcjaipur.in/",
       "title": "RPSC TGT Senior Teacher Gr II Result 2026 | Updated",
       "category": "RESULT",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://rrcjaipur.in/storeWebFiles/1005_12061494.PDF",
       "action_url": "https://cdn.digialm.com/EForms/configuredHtml/33166/102294/login.html",
       "extracted_data": {
@@ -210368,18 +210828,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-11-18 20:21:48",
       "qualification_level": "B.Ed / Teaching",
       "sector": "Banking",
-      "state": "Rajasthan",
-      "created_at": "2026-11-18 20:21:48"
+      "state": "Rajasthan"
     },
     {
-      "id": 495,
+      "id": 11631,
       "source_portal": "Staff Selection Commission SSC",
       "source_url": "https://ssc.gov.in/",
       "title": "SSC CPO SI 2025 PET Result 2026",
       "category": "RESULT",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://ssc.gov.in/api/attachment/uploads/masterData/Results/LIST_1_29102026.pdf",
       "action_url": "https://ssc.gov.in/login",
       "extracted_data": {
@@ -210390,18 +210850,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-11-20 18:34:05",
       "qualification_level": "Graduate",
       "sector": "Banking",
-      "state": "Delhi",
-      "created_at": "2026-11-20 18:34:05"
+      "state": "Delhi"
     },
     {
-      "id": 494,
+      "id": 11630,
       "source_portal": "Rajasthan Staff Selection Board RSSB RSMSSB",
       "source_url": "https://rsmssb.rajasthan.gov.in/",
       "title": "Rajasthan RSSB Driver 2024 Result",
       "category": "RESULT",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://rssb.rajasthan.gov.in/storage/news_item/1793273757.pdf",
       "action_url": "https://www.india.gov.in/",
       "extracted_data": {
@@ -210412,18 +210872,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-11-20 18:34:05",
       "qualification_level": "Graduate",
       "sector": "Defence",
-      "state": "Rajasthan",
-      "created_at": "2026-11-20 18:34:05"
+      "state": "Rajasthan"
     },
     {
-      "id": 493,
+      "id": 11629,
       "source_portal": "Railway Recruitment Boards (RRB)",
       "source_url": "https://indianrailways.gov.in/",
       "title": "Railway RRB NTPC 10+2 UG Level CBT II Result | CEN 07/2025",
       "category": "RESULT",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://www.rrbpatna.gov.in/pdf/Citi%20Intimation%20Slip%20Notice%20CEN%2007-2025%20English.pdf",
       "action_url": "https://rrb.digialm.com//EForms/configuredHtml/33128/100181/login.html",
       "extracted_data": {
@@ -210434,18 +210894,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-11-20 18:34:05",
       "qualification_level": "10th/12th/Graduate",
       "sector": "Railway",
-      "state": "All India",
-      "created_at": "2026-11-20 18:34:05"
+      "state": "All India"
     },
     {
-      "id": 492,
+      "id": 11628,
       "source_portal": "Bihar Public Service Commission (BPSC)",
       "source_url": "https://bpsc.bihar.gov.in/",
       "title": "BPSC AES Assistant Environmental Scientist Result 2026",
       "category": "RESULT",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/Results-882025-Assistant-Environmental-Scientist-Written-Exam_BPSC-20261030-rvdpno.pdf",
       "action_url": "https://bpsconline.bihar.gov.in/candidate/login",
       "extracted_data": {
@@ -210456,18 +210916,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-11-20 18:34:05",
       "qualification_level": "Graduate",
       "sector": "State",
-      "state": "Bihar",
-      "created_at": "2026-11-20 18:34:05"
+      "state": "Bihar"
     },
     {
-      "id": 491,
+      "id": 11627,
       "source_portal": "Government Recruitment Commission",
       "source_url": "https://upcisb.upsdc.gov.in/",
       "title": "UPCISB UP Cooperative Bank Various Post Result 2026",
       "category": "RESULT",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://www.india.gov.in/",
       "action_url": "https://www.india.gov.in/",
       "extracted_data": {
@@ -210478,18 +210938,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-12-11 11:02:39",
       "qualification_level": "Graduate",
       "sector": "Banking",
-      "state": "Uttar Pradesh",
-      "created_at": "2026-12-10 12:00:22"
+      "state": "Uttar Pradesh"
     },
     {
-      "id": 490,
+      "id": 11626,
       "source_portal": "Union Public Service Commission UPSC",
       "source_url": "https://upsc.gov.in/whats-new",
       "title": "UPSC Combined Geo Scientist 2026 Marks",
       "category": "RESULT",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://www.upsc.gov.in/sites/default/files/MksRcdCndtsCGeoSnstM-2026-Engl-30102026.pdf",
       "action_url": "https://upsconline.nic.in/login",
       "extracted_data": {
@@ -210500,18 +210960,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-11-21 18:12:48",
       "qualification_level": "Graduate",
       "sector": "Central",
-      "state": "All India",
-      "created_at": "2026-11-21 18:12:48"
+      "state": "All India"
     },
     {
-      "id": 489,
+      "id": 11625,
       "source_portal": "Indian Bank",
       "source_url": "https://indianbank.bank.in/",
       "title": "Indian Bank Specialist Officer SO Result 2026 | Score Card | Interview Details",
       "category": "RESULT",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://indianbank.bank.in/wp-content/uploads/2026/04/Advertisment-for-Recruitment-of-Specialist-Officers-2026-27_08042026.pdf",
       "action_url": "https://indianbank.bank.in/documents/20117/34414/List%20of%20Provisionally%20selected%20candidates2026_10_29_14_08_27.pdf/7d3d36ab-bb42-9667-65ce-e92bf3ac0bfd",
       "extracted_data": {
@@ -210522,18 +210982,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-11-21 19:21:18",
       "qualification_level": "Graduate",
       "sector": "Bank",
-      "state": "All India",
-      "created_at": "2026-11-21 19:21:18"
+      "state": "All India"
     },
     {
-      "id": 488,
+      "id": 11624,
       "source_portal": "Union Public Service Commission (UPSC)",
       "source_url": "https://upsc.gov.in/",
       "title": "UPSC CDS I 2026 Final Result",
       "category": "RESULT",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://www.upsc.gov.in/sites/default/files/FR-CDSE-I-2026-Engl-021126.pdf",
       "action_url": "https://upsconline.nic.in/login",
       "extracted_data": {
@@ -210544,18 +211004,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-11-21 19:44:50",
       "qualification_level": "Graduate",
       "sector": "Central",
-      "state": "All India",
-      "created_at": "2026-11-21 19:44:50"
+      "state": "All India"
     },
     {
-      "id": 487,
+      "id": 11623,
       "source_portal": "Staff Selection Commission SSC",
       "source_url": "https://ssc.gov.in/",
       "title": "SSC GD Constable 2026 Marks / Score Card",
       "category": "RESULT",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/writeup_03112026.pdf",
       "action_url": "https://ssc.gov.in/login",
       "extracted_data": {
@@ -210566,18 +211026,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-11-21 19:44:50",
       "qualification_level": "10th Pass",
       "sector": "Banking",
-      "state": "All India",
-      "created_at": "2026-11-21 19:44:50"
+      "state": "All India"
     },
     {
-      "id": 486,
+      "id": 11622,
       "source_portal": "Reserve Bank of India RBI",
       "source_url": "https://opportunities.rbi.org.in/scripts/vacancies.aspx",
       "title": "RBI Office Attendant Score Card 2026",
       "category": "RESULT",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://rbidocs.rbi.org.in/rdocs/content/pdfs/CutOffTable04112026.pdf",
       "action_url": "https://www.india.gov.in/",
       "extracted_data": {
@@ -210588,18 +211048,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-11-21 19:44:50",
       "qualification_level": "12th Pass",
       "sector": "Banking",
-      "state": "All India",
-      "created_at": "2026-11-21 19:44:50"
+      "state": "All India"
     },
     {
-      "id": 485,
+      "id": 11621,
       "source_portal": "Rajasthan Staff Selection Board RSSB RSMSSB",
       "source_url": "https://rssb.rajasthan.gov.in/",
       "title": "RSSB Women Supervisor Result 2026",
       "category": "RESULT",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://rssb.rajasthan.gov.in/storage/result_item/1793801154.pdf",
       "action_url": "https://recruitment.rajasthan.gov.in/knowlocationservlet",
       "extracted_data": {
@@ -210610,18 +211070,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-11-21 19:44:50",
       "qualification_level": "Graduate",
       "sector": "Defence",
-      "state": "Rajasthan",
-      "created_at": "2026-11-21 19:44:50"
+      "state": "Rajasthan"
     },
     {
-      "id": 484,
+      "id": 11620,
       "source_portal": "Pension Fund Regulatory and Development Authority PFRDA",
       "source_url": "https://www.pfrda.org.in/",
       "title": "PFRDA Officer Grade A Assistant Manager Stage I Result 2026",
       "category": "RESULT",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://www.india.gov.in/",
       "action_url": "https://www.india.gov.in/",
       "extracted_data": {
@@ -210632,18 +211092,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-11-21 19:44:50",
       "qualification_level": "Graduate",
       "sector": "Central Govt",
-      "state": "All India",
-      "created_at": "2026-11-21 19:44:50"
+      "state": "All India"
     },
     {
-      "id": 483,
+      "id": 11619,
       "source_portal": "Staff Selection Commission SSC",
       "source_url": "https://ssc.gov.in/",
       "title": "SSC Combined Hindi Translators JHT 2025 FRTA Result",
       "category": "RESULT",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://ssc.gov.in/api/attachment/uploads/masterData/Results/ROLL_05112026.pdf",
       "action_url": "https://ssc.gov.in/login",
       "extracted_data": {
@@ -210654,18 +211114,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-11-21 19:44:50",
       "qualification_level": "Graduate",
       "sector": "Central Govt",
-      "state": "All India",
-      "created_at": "2026-11-21 19:44:50"
+      "state": "All India"
     },
     {
-      "id": 482,
+      "id": 11618,
       "source_portal": "Union Public Service Commission UPSC",
       "source_url": "https://upsc.gov.in/",
       "title": "UPSC Civil Services Mains Result 2026",
       "category": "RESULT",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://www.upsc.gov.in/sites/default/files/WR-CSM-2026-Engl-RollList-05112026.pdf",
       "action_url": "https://upsconline.nic.in/",
       "extracted_data": {
@@ -210676,18 +211136,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-11-21 19:44:50",
       "qualification_level": "Graduate",
       "sector": "Central",
-      "state": "All India",
-      "created_at": "2026-11-21 19:44:50"
+      "state": "All India"
     },
     {
-      "id": 481,
+      "id": 11617,
       "source_portal": "University of Kota Rajasthan",
       "source_url": "https://uok.ac.in/category.php?catid=89&pageid=721&page=SET%20Examination%202026",
       "title": "Rajasthan State Eligibility Test SET Result 2026",
       "category": "RESULT",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://uok.ac.in/pdf/set2026/UOK_SET_RESULT_2026.pdf",
       "action_url": "https://recruitment.rajasthan.gov.in/rectlogingetadmitcard",
       "extracted_data": {
@@ -210698,18 +211158,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-11-21 19:44:50",
       "qualification_level": "Graduate",
       "sector": "Central Govt",
-      "state": "Rajasthan",
-      "created_at": "2026-11-21 19:44:50"
+      "state": "Rajasthan"
     },
     {
-      "id": 480,
+      "id": 11616,
       "source_portal": "Bihar Public Service Commission (BPSC)",
       "source_url": "https://bpsc.bihar.gov.in/",
       "title": "BPSC 71th Mains Exam Result 2026",
       "category": "RESULT",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/Important-Notice-DV-Integrated-71st-CCE_BPSC-20261118-jenxth.pdf",
       "action_url": "https://bpsc.bihar.gov.in/",
       "extracted_data": {
@@ -210720,18 +211180,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-11-21 19:44:50",
       "qualification_level": "Graduate",
       "sector": "State",
-      "state": "Bihar",
-      "created_at": "2026-11-21 19:44:50"
+      "state": "Bihar"
     },
     {
-      "id": 479,
+      "id": 11615,
       "source_portal": "Government Recruitment Commission",
       "source_url": "https://www.india.gov.in/",
       "title": "CBSE Board Class 10th, 12th Date Sheet 2027",
       "category": "RESULT",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://www.india.gov.in/",
       "action_url": "https://www.india.gov.in/",
       "extracted_data": {
@@ -210742,18 +211202,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-11-21 19:44:50",
       "qualification_level": "10th Pass",
       "sector": "Education / Admission",
-      "state": "All India",
-      "created_at": "2026-11-21 19:44:50"
+      "state": "All India"
     },
     {
-      "id": 478,
+      "id": 11614,
       "source_portal": "Staff Selection Commission (SSC)",
       "source_url": "https://upsssc.gov.in/",
       "title": "UPSSSC BCG Technician 2024 Result",
       "category": "RESULT",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://upsssc.gov.in//ViewPdf.aspx?D+YIgFTQHc8yfsQYcF/xqwPfSkirF66x4shQJ9S3SjU=",
       "action_url": "https://upsssc.gov.in/ResultsDire.aspx",
       "extracted_data": {
@@ -210764,18 +211224,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-11-21 19:44:50",
       "qualification_level": "Graduate",
       "sector": "State",
-      "state": "Uttar Pradesh",
-      "created_at": "2026-11-21 19:44:50"
+      "state": "Uttar Pradesh"
     },
     {
-      "id": 477,
+      "id": 11613,
       "source_portal": "Government Recruitment Commission",
       "source_url": "https://www.india.gov.in/",
       "title": "ICSE Board Time Table 2027",
       "category": "RESULT",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://www.india.gov.in/",
       "action_url": "https://www.india.gov.in/",
       "extracted_data": {
@@ -210786,18 +211246,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-11-21 19:44:50",
       "qualification_level": "Graduate",
       "sector": "Education / Admission",
-      "state": "All India",
-      "created_at": "2026-11-21 19:44:50"
+      "state": "All India"
     },
     {
-      "id": 476,
+      "id": 11612,
       "source_portal": "Government Recruitment Commission",
       "source_url": "https://www.india.gov.in/",
       "title": "ISC Board Time Table 2027",
       "category": "RESULT",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://www.india.gov.in/",
       "action_url": "https://www.india.gov.in/",
       "extracted_data": {
@@ -210808,18 +211268,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-11-21 19:44:50",
       "qualification_level": "Graduate",
       "sector": "Education / Admission",
-      "state": "All India",
-      "created_at": "2026-11-21 19:44:50"
+      "state": "All India"
     },
     {
-      "id": 475,
+      "id": 11611,
       "source_portal": "Punjab National Bank PNB",
       "source_url": "https://pnb.bank.in/",
       "title": "PNB LBO Result 2026",
       "category": "RESULT",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://www.india.gov.in/",
       "action_url": "https://www.india.gov.in/",
       "extracted_data": {
@@ -210830,18 +211290,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-11-21 19:44:50",
       "qualification_level": "Graduate",
       "sector": "Banking",
-      "state": "Punjab",
-      "created_at": "2026-11-21 19:44:50"
+      "state": "Punjab"
     },
     {
-      "id": 474,
+      "id": 11610,
       "source_portal": "United India Insurance Company Limited (UIIC)",
       "source_url": "https://uiic.co.in/",
       "title": "United India Insurance UIIC AO Tier I Result 2026",
       "category": "RESULT",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://uiic.co.in/web/sites/default/files/Recruitment_UiiC/UIIC-AO-notification-2026%20final.pdf",
       "action_url": "https://www.india.gov.in/",
       "extracted_data": {
@@ -210852,18 +211312,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-11-21 19:44:50",
       "qualification_level": "Graduate",
       "sector": "Central Govt",
-      "state": "All India",
-      "created_at": "2026-11-21 19:44:50"
+      "state": "All India"
     },
     {
-      "id": 473,
+      "id": 11609,
       "source_portal": "Railway Recruitment Boards (RRB)",
       "source_url": "https://indianrailways.gov.in/",
       "title": "Railway RRB Group D CEN 09/2025 Result / Score Card",
       "category": "RESULT",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://rrbahmedabad.gov.in/wp-content/uploads/2026/01/Corrigendum-4-CEN-09-2025-02.03.2026-Hindi.pdf",
       "action_url": "https://rrb.digialm.com/EForms/configuredHtml/33128/101714/login.html",
       "extracted_data": {
@@ -210874,18 +211334,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-11-21 19:44:50",
       "qualification_level": "10th/12th/Graduate",
       "sector": "Railway",
-      "state": "All India",
-      "created_at": "2026-11-21 19:44:50"
+      "state": "All India"
     },
     {
-      "id": 472,
+      "id": 11608,
       "source_portal": "Uttarakhand Board of School Education (UBSE)",
       "source_url": "https://ukutet.com/",
       "title": "Uttarakhand UTET Result 2026",
       "category": "RESULT",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://ukutet.com/",
       "action_url": "https://ukutet.com/",
       "extracted_data": {
@@ -210896,18 +211356,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-11-21 19:44:50",
       "qualification_level": "B.Ed / Teaching",
       "sector": "Teaching",
-      "state": "Uttarakhand",
-      "created_at": "2026-11-21 19:44:50"
+      "state": "Uttarakhand"
     },
     {
-      "id": 471,
+      "id": 11607,
       "source_portal": "Uttar Pradesh Police Recruitment & Promotion Board (UPPRPB)",
       "source_url": "https://uppbpb.gov.in/",
       "title": "UP Police Constable 2025 Score Card / Marks",
       "category": "RESULT",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://uppbpb.gov.in/FilesUploaded/Notice/CONST%2025%20VIGGYAPTI%2016-11-2026e9f869c6-bb93-4210-acb5-e17dabd0d0c4.pdf",
       "action_url": "https://upcons2025.com/conmailrequest/loginpage.aspx",
       "extracted_data": {
@@ -210918,18 +211378,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-11-21 19:44:50",
       "qualification_level": "12th",
       "sector": "Police",
-      "state": "Uttar Pradesh",
-      "created_at": "2026-11-21 19:44:50"
+      "state": "Uttar Pradesh"
     },
     {
-      "id": 470,
+      "id": 11606,
       "source_portal": "Defence Research & Development Organization DRDO",
       "source_url": "https://www.drdo.gov.in/",
       "title": "DRDO CEPTAM 11 Final Result",
       "category": "RESULT",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://www.drdo.gov.in/drdo/sites/default/files/vacancy/CEPTAM_Notice_05032026.pdf",
       "action_url": "https://drdo.res.in/ceptam_noticeboard/drentrystatus/",
       "extracted_data": {
@@ -210940,18 +211400,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-11-21 19:44:50",
       "qualification_level": "Graduate",
       "sector": "Central Govt",
-      "state": "All India",
-      "created_at": "2026-11-21 19:44:50"
+      "state": "All India"
     },
     {
-      "id": 469,
+      "id": 11605,
       "source_portal": "Staff Selection Commission (SSC)",
       "source_url": "https://ssc.gov.in/",
       "title": "UKSSSC Exam Calendar 2026",
       "category": "RESULT",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://ssc.gov.in/",
       "action_url": "https://ssc.gov.in/",
       "extracted_data": {
@@ -210962,18 +211422,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-11-21 19:44:50",
       "qualification_level": "12th Pass",
       "sector": "Defence",
-      "state": "Uttarakhand",
-      "created_at": "2026-11-21 19:44:50"
+      "state": "Uttarakhand"
     },
     {
-      "id": 468,
+      "id": 11604,
       "source_portal": "Staff Selection Commission SSC",
       "source_url": "https://ssc.gov.in/",
       "title": "SSC 10+2 CHSL 2025 Tier II Marks",
       "category": "RESULT",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://ssc.gov.in/api/attachment/uploads/masterData/Results/List_07102026.pdf",
       "action_url": "https://ssc.gov.in/login",
       "extracted_data": {
@@ -210984,18 +211444,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-11-21 19:44:50",
       "qualification_level": "12th",
       "sector": "Central",
-      "state": "All India",
-      "created_at": "2026-11-21 19:44:50"
+      "state": "All India"
     },
     {
-      "id": 467,
+      "id": 11603,
       "source_portal": "Uttar Pradesh Subordinate Service Selection Commission (UPSSSC)",
       "source_url": "https://upsssc.gov.in/",
       "title": "UPSSSC UP Vidhan Bhawan Guard / Fireman Eligibility Result 2026",
       "category": "RESULT",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://upsssc.gov.in//ViewPdf.aspx?ngEtdaUC9p3RcuztWKjE7BF4GBloOsHX9XZfaDcLwUw=",
       "action_url": "https://upsssc.gov.in/ResultsDire.aspx",
       "extracted_data": {
@@ -211006,18 +211466,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-11-21 19:44:50",
       "qualification_level": "Graduate",
       "sector": "State",
-      "state": "Uttar Pradesh",
-      "created_at": "2026-11-21 19:44:50"
+      "state": "Uttar Pradesh"
     },
     {
-      "id": 466,
+      "id": 11602,
       "source_portal": "Uttar Pradesh Subordinate Service Selection Commission (UPSSSC)",
       "source_url": "https://upsssc.gov.in/",
       "title": "UPSSSC Auditor and Assistant Accountant Eligibility Result 2026",
       "category": "RESULT",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://upsssc.gov.in//ViewPdf.aspx?ngEtdaUC9p1/xYyxlIIzMCYGAWZpCUo7eRPdV8AJ2wY=",
       "action_url": "https://upsssc.gov.in/ResultsDire.aspx",
       "extracted_data": {
@@ -211028,40 +211488,40 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-11-21 19:44:50",
       "qualification_level": "Graduate",
       "sector": "State",
-      "state": "Uttar Pradesh",
-      "created_at": "2026-11-21 19:44:50"
+      "state": "Uttar Pradesh"
     },
     {
-      "id": 465,
+      "id": 11601,
       "source_portal": "Bihar School Examination Board (BSEB)",
       "source_url": "https://biharboardonline.com/",
       "title": "Bihar STET Admit Card 2026",
       "category": "ADMIT_CARD",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://www.india.gov.in/",
       "action_url": "https://stetregistration.cbrt.co.in/",
       "extracted_data": {
-        "education": "12th Pass",
+        "education": "Graduate",
         "last_date": "Active 2026",
         "registration_url": "https://stetregistration.cbrt.co.in/",
         "login_url": "https://stetregistration.cbrt.co.in/"
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
-      "qualification_level": "12th Pass",
-      "sector": "Defence",
-      "state": "Bihar",
-      "created_at": "2026-12-10 12:00:22"
+      "created_at": "2026-12-10 13:55:15",
+      "qualification_level": "Graduate",
+      "sector": "State",
+      "state": "Bihar"
     },
     {
-      "id": 464,
+      "id": 11600,
       "source_portal": "Government Recruitment Commission",
       "source_url": "http://www.ssbrectt.gov.in/default.aspx",
       "title": "SSB Head Constable Ministerial 2020 DV Admit card 2026",
       "category": "ADMIT_CARD",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://www.india.gov.in/",
       "action_url": "https://applyssb.com/admitcards_dme_hcmin/applicationAfterIndex",
       "extracted_data": {
@@ -211072,18 +211532,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-12-11 11:02:39",
       "qualification_level": "10th Pass",
       "sector": "Defence",
-      "state": "All India",
-      "created_at": "2026-12-10 12:00:22"
+      "state": "All India"
     },
     {
-      "id": 463,
+      "id": 11599,
       "source_portal": "Staff Selection Commission (SSC)",
       "source_url": "https://joaps.iitd.ac.in/login",
       "title": "UPSSSC Junior Assistant Admit Card 2026 Advt. No. 12-Exam/2024",
       "category": "ADMIT_CARD",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://joaps.iitd.ac.in/login",
       "action_url": "https://joaps.iitd.ac.in/login",
       "extracted_data": {
@@ -211094,18 +211554,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-11-18 20:21:48",
       "qualification_level": "Graduate",
       "sector": "State",
-      "state": "Uttar Pradesh",
-      "created_at": "2026-11-18 20:21:48"
+      "state": "Uttar Pradesh"
     },
     {
-      "id": 462,
+      "id": 11598,
       "source_portal": "High Court of Delhi (DHC)",
       "source_url": "https://www.uprtou.ac.in/",
       "title": "Delhi High Court Senior Personal Assistant SPA Typing Test Exam City Details 2026",
       "category": "ADMIT_CARD",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://www.uprtou.ac.in/",
       "action_url": "https://www.uprtou.ac.in/",
       "extracted_data": {
@@ -211116,18 +211576,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-11-18 20:21:48",
       "qualification_level": "Graduate",
       "sector": "Judiciary",
-      "state": "Delhi",
-      "created_at": "2026-11-18 20:21:48"
+      "state": "Delhi"
     },
     {
-      "id": 461,
+      "id": 11597,
       "source_portal": "Railway Recruitment Boards (RRB)",
       "source_url": "https://ibps.in/",
       "title": "IBPS RRB 15th Officer Assistant Pre Admit Card 2026",
       "category": "ADMIT_CARD",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://www.ibps.in/wp-content/uploads/IMPORTANT-NOTICE_Edit_Window_RRBs.pdf",
       "action_url": "http://ibpsreg.ibps.in/rrboaxvaug26/opyexcla_nov26/login.php?appid=938356007e1899e1dcd222a992f77ba0",
       "extracted_data": {
@@ -211138,18 +211598,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-12-11 11:02:39",
       "qualification_level": "Graduate",
       "sector": "Railways",
-      "state": "All India",
-      "created_at": "2026-12-10 12:00:22"
+      "state": "All India"
     },
     {
-      "id": 460,
+      "id": 11596,
       "source_portal": "Rajasthan Public Service Commission (RPSC)",
       "source_url": "https://iimcat.ac.in/",
       "title": "RPSC Protection Officer Exam City Details 2026 for 12 Post",
       "category": "ADMIT_CARD",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://iimcat.ac.in/",
       "action_url": "https://iimcat.ac.in/",
       "extracted_data": {
@@ -211160,18 +211620,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-11-18 20:21:48",
       "qualification_level": "Graduate",
       "sector": "Banking",
-      "state": "Rajasthan",
-      "created_at": "2026-11-18 20:21:48"
+      "state": "Rajasthan"
     },
     {
-      "id": 459,
+      "id": 11595,
       "source_portal": "IIM Indian Institute of Management IIM",
       "source_url": "https://nta.ac.in/",
       "title": "IIM CAT 2026 Admit Card",
       "category": "ADMIT_CARD",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://nta.ac.in/NoticeBoardArchive",
       "action_url": "https://exams.nta.nic.in/rimcee/",
       "extracted_data": {
@@ -211182,18 +211642,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-11-18 20:21:48",
       "qualification_level": "Graduate",
       "sector": "Education / Admission",
-      "state": "All India",
-      "created_at": "2026-11-18 20:21:48"
+      "state": "All India"
     },
     {
-      "id": 458,
+      "id": 11594,
       "source_portal": "National Insurance Company Limited NICL",
       "source_url": "https://upsssc.gov.in/View_Notices.aspx",
       "title": "National Insurance NICL AO Pre Admit Card 2026",
       "category": "ADMIT_CARD",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://upsssc.gov.in/View_Notices.aspx",
       "action_url": "https://upsssc.gov.in/ResultsDire.aspx",
       "extracted_data": {
@@ -211204,18 +211664,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-11-18 20:21:48",
       "qualification_level": "Graduate",
       "sector": "Central Govt",
-      "state": "All India",
-      "created_at": "2026-11-18 20:21:48"
+      "state": "All India"
     },
     {
-      "id": 457,
+      "id": 11593,
       "source_portal": "Institute of Banking Personnel Selection (IBPS)",
       "source_url": "https://www.ibps.in/index.php/recruitment/",
       "title": "MPA Class I & II Officers Recruitment Online Form 2026",
       "category": "ADMIT_CARD",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://www.ibps.in/wp-content/uploads/Addendum-06.10.pdf",
       "action_url": "https://ibpsreg.ibps.in/mpajul26/",
       "extracted_data": {
@@ -211226,18 +211686,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-10-10 18:00:00",
       "qualification_level": "10th Pass",
       "sector": "Banking",
-      "state": "All India",
-      "created_at": "2026-10-10 18:00:00"
+      "state": "All India"
     },
     {
-      "id": 456,
+      "id": 11592,
       "source_portal": "High Court of Judicature at Allahabad",
       "source_url": "https://www.allahabadhighcourt.in/",
       "title": "Allahabad High Court Private Secretary Admit Card 2026",
       "category": "ADMIT_CARD",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://www.allahabadhighcourt.in/event/event_27547_13-11-2026.pdf",
       "action_url": "https://cdn.digialm.com/EForms/configuredHtml/970/103300/0y8mziEd1Eo3Ftg5pK/login.html",
       "extracted_data": {
@@ -211248,18 +211708,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-11-20 18:34:05",
       "qualification_level": "Graduate",
       "sector": "Judiciary",
-      "state": "Uttar Pradesh",
-      "created_at": "2026-11-20 18:34:05"
+      "state": "Uttar Pradesh"
     },
     {
-      "id": 455,
+      "id": 11591,
       "source_portal": "Institute of Banking Personnel Selection (IBPS)",
       "source_url": "https://ibps.in",
       "title": "NIT Rourkela Non-Faculty Positions Recruitment Online Form 2026",
       "category": "ADMIT_CARD",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://ibps.in",
       "action_url": "https://ibpsreg.ibps.in/nitrjul26/",
       "extracted_data": {
@@ -211270,18 +211730,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-10-10 18:05:00",
       "qualification_level": "Graduate",
       "sector": "Banking",
-      "state": "Uttarakhand",
-      "created_at": "2026-10-10 18:05:00"
+      "state": "Uttarakhand"
     },
     {
-      "id": 454,
+      "id": 11590,
       "source_portal": "Union Public Service Commission UPSC",
       "source_url": "https://upsc.gov.in/",
       "title": "RPSC Asst. Director & Sr. Scientific Officer Admit Card 2026",
       "category": "ADMIT_CARD",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://rpsc.rajasthan.gov.in/examdashboard",
       "action_url": "https://rpsc.rajasthan.gov.in/admitcardnew",
       "extracted_data": {
@@ -211292,18 +211752,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-10-10 21:00:00",
       "qualification_level": "Graduate",
       "sector": "State",
-      "state": "Rajasthan",
-      "created_at": "2026-10-10 21:00:00"
+      "state": "Rajasthan"
     },
     {
-      "id": 453,
+      "id": 11589,
       "source_portal": "Staff Selection Commission SSC",
       "source_url": "https://ssc.gov.in/",
       "title": "RPSC Sr. Scientific Officer Exam Hall Ticket 2026",
       "category": "ADMIT_CARD",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://rpsc.rajasthan.gov.in/examdashboard",
       "action_url": "https://rpsc.rajasthan.gov.in/admitcardnew",
       "extracted_data": {
@@ -211314,18 +211774,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-10-10 21:00:01",
       "qualification_level": "Graduate",
       "sector": "State",
-      "state": "Rajasthan",
-      "created_at": "2026-10-10 21:00:01"
+      "state": "Rajasthan"
     },
     {
-      "id": 452,
+      "id": 11588,
       "source_portal": "Rajasthan Staff Selection Board RSSB RSMSSB",
       "source_url": "https://www.india.gov.in/",
       "title": "RPSC Rajasthan State & Subordinate Services Online Form 2026",
       "category": "LATEST_JOB",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://rpsc.rajasthan.gov.in/advertisements",
       "action_url": "https://rpsc.rajasthan.gov.in/applyonline",
       "extracted_data": {
@@ -211336,18 +211796,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-10-10 21:01:02",
       "qualification_level": "Graduate",
       "sector": "State",
-      "state": "Rajasthan",
-      "created_at": "2026-10-10 21:01:02"
+      "state": "Rajasthan"
     },
     {
-      "id": 451,
+      "id": 11587,
       "source_portal": "Staff Selection Commission (SSC)",
       "source_url": "https://cgept.parikshasaarthi.in/candidate/login",
       "title": "UP Police Constable & Sub-Inspector Direct Recruitment Notice 2026",
       "category": "LATEST_JOB",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://uppbpb.gov.in/FilesUploaded/Notice/CONST%2025%20PET%20DATE%20CHANGE%2005-10-20268ce76324-7901-4b25-bfc4-4ba081a9c7fc.pdf",
       "action_url": "https://uppbpb.gov.in/Home/DirectRecruitment",
       "extracted_data": {
@@ -211358,18 +211818,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-10-10 21:01:03",
       "qualification_level": "12th",
       "sector": "Police",
-      "state": "Uttar Pradesh",
-      "created_at": "2026-10-10 21:01:03"
+      "state": "Uttar Pradesh"
     },
     {
-      "id": 450,
+      "id": 11586,
       "source_portal": "Supreme Court of India SCI",
       "source_url": "https://www.sci.gov.in/",
       "title": "UP Police Computer Operator & Programmer Grade-II Online Form 2026",
       "category": "LATEST_JOB",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://uppbpb.gov.in/FilesUploaded/Notice/IMG_0001%20(1)302f9caa-6591-4f12-ba17-4a9f3509d97d.pdf",
       "action_url": "https://uppbpb.gov.in/Home/DirectRecruitment",
       "extracted_data": {
@@ -211380,18 +211840,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-10-10 21:02:04",
       "qualification_level": "12th",
       "sector": "Police",
-      "state": "Uttar Pradesh",
-      "created_at": "2026-10-10 21:02:04"
+      "state": "Uttar Pradesh"
     },
     {
-      "id": 449,
+      "id": 11585,
       "source_portal": "Madhya Pradesh Employee Selection Board (MPESB)",
       "source_url": "https://esb.mp.gov.in/e_default.html",
       "title": "UPPSC Provisionally Selected Candidates List Advt. No. A-5/E-1/2026 Result",
       "category": "RESULT",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://uppsc.up.nic.in/CMS/Recruitment/EI.pdf",
       "action_url": "https://otr.pariksha.nic.in/",
       "extracted_data": {
@@ -211402,18 +211862,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-10-10 21:02:05",
       "qualification_level": "Graduate",
       "sector": "State",
-      "state": "Uttar Pradesh",
-      "created_at": "2026-10-10 21:02:05"
+      "state": "Uttar Pradesh"
     },
     {
-      "id": 448,
+      "id": 11584,
       "source_portal": "Uttar Pradesh Education Service Selection Commission (UPESSC)",
       "source_url": "https://upessc.up.gov.in/",
       "title": "IBPS Hindi Officer Online Exam Call Letter 2026",
       "category": "ADMIT_CARD",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://www.ibps.in/wp-content/uploads/Addendum-06.10.pdf",
       "action_url": "https://ibpsonline.ibps.in/",
       "extracted_data": {
@@ -211424,18 +211884,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-10-10 21:03:06",
       "qualification_level": "Graduate",
       "sector": "Bank",
-      "state": "All India",
-      "created_at": "2026-10-10 21:03:06"
+      "state": "All India"
     },
     {
-      "id": 447,
+      "id": 11583,
       "source_portal": "State Bank of India SBI",
       "source_url": "https://sbi.bank.in/",
       "title": "Allahabad High Court eCourts Phase-III Technical Staff Recruitment 2026",
       "category": "LATEST_JOB",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://www.allahabadhighcourt.in/event/event_19076_02-07-2024.pdf",
       "action_url": "https://apps.allahabadhighcourt.in/hjs/",
       "extracted_data": {
@@ -211446,18 +211906,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-10-10 21:03:07",
       "qualification_level": "Graduate",
       "sector": "State",
-      "state": "Uttar Pradesh",
-      "created_at": "2026-10-10 21:03:07"
+      "state": "Uttar Pradesh"
     },
     {
-      "id": 446,
+      "id": 11582,
       "source_portal": "High Court of Madhya Pradesh (MPHC)",
       "source_url": "https://portal.mphc.gov.in/",
       "title": "Allahabad High Court Law Clerk (Trainee) & Steno Notification 2026",
       "category": "LATEST_JOB",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://www.allahabadhighcourt.in/event/event_19076_02-07-2024.pdf",
       "action_url": "https://apps.allahabadhighcourt.in/hjs/",
       "extracted_data": {
@@ -211468,18 +211928,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-10-10 21:04:08",
       "qualification_level": "Graduate",
       "sector": "State",
-      "state": "Uttar Pradesh",
-      "created_at": "2026-10-10 21:04:08"
+      "state": "Uttar Pradesh"
     },
     {
-      "id": 445,
+      "id": 11581,
       "source_portal": "State Bank of India SBI",
       "source_url": "https://sbi.bank.in/",
       "title": "Allahabad High Court Candidate Document & Photo Verification Notice 2026",
       "category": "ADMIT_CARD",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://www.allahabadhighcourt.in/event/event_19076_02-07-2024.pdf",
       "action_url": "https://www.allahabadhighcourt.in/egatepass.html",
       "extracted_data": {
@@ -211490,18 +211950,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-10-10 21:04:09",
       "qualification_level": "Graduate",
       "sector": "State",
-      "state": "Uttar Pradesh",
-      "created_at": "2026-10-10 21:04:09"
+      "state": "Uttar Pradesh"
     },
     {
-      "id": 444,
+      "id": 11580,
       "source_portal": "Bihar School Examination Board (BSEB)",
       "source_url": "https://biharboardonline.com/",
       "title": "Allahabad High Court Group C & D Cadre Service Rules & Syllabus 2026",
       "category": "SYLLABUS",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://www.allahabadhighcourt.in/event/event_19076_02-07-2024.pdf",
       "action_url": "https://www.allahabadhighcourt.in/uphjs.html",
       "extracted_data": {
@@ -211512,18 +211972,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-10-10 21:05:10",
       "qualification_level": "10th/12th/Graduate",
       "sector": "State",
-      "state": "Uttar Pradesh",
-      "created_at": "2026-10-10 21:05:10"
+      "state": "Uttar Pradesh"
     },
     {
-      "id": 443,
+      "id": 11579,
       "source_portal": "Border Security Force (BSF)",
       "source_url": "https://rectt.bsf.gov.in/login",
       "title": "Allahabad High Court Advocates & Judicial Staff Final Allotment List 2026",
       "category": "RESULT",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://www.allahabadhighcourt.in/event/event_19076_02-07-2024.pdf",
       "action_url": "https://apps.allahabadhighcourt.in/hjs/",
       "extracted_data": {
@@ -211534,18 +211994,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-10-10 21:05:11",
       "qualification_level": "Graduate",
       "sector": "State",
-      "state": "Uttar Pradesh",
-      "created_at": "2026-10-10 21:05:11"
+      "state": "Uttar Pradesh"
     },
     {
-      "id": 442,
+      "id": 11578,
       "source_portal": "Rajasthan Staff Selection Board (RSSB)",
       "source_url": "https://rssb.rajasthan.gov.in/",
       "title": "Allahabad High Court Exam & Interview e-Gate Pass Portal 2026",
       "category": "ADMIT_CARD",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://www.allahabadhighcourt.in/event/event_19076_02-07-2024.pdf",
       "action_url": "https://www.allahabadhighcourt.in/egatepass.html",
       "extracted_data": {
@@ -211556,18 +212016,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-10-10 21:06:12",
       "qualification_level": "Graduate",
       "sector": "State",
-      "state": "Uttar Pradesh",
-      "created_at": "2026-10-10 21:06:12"
+      "state": "Uttar Pradesh"
     },
     {
-      "id": 441,
+      "id": 11577,
       "source_portal": "Central Industrial Security Force (CISF)",
       "source_url": "https://cisfrectt.in/",
       "title": "HSSC Haryana Primary Teacher (PRT Mewat Cadre) Marks & Result 2026",
       "category": "RESULT",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://hssc.gov.in/file/ac1f23cd-9f7f-1923-819f-9e104a82000c/result",
       "action_url": "https://hssc.gov.in/applyOnline",
       "extracted_data": {
@@ -211578,18 +212038,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-10-10 21:06:13",
       "qualification_level": "12th/Graduate",
       "sector": "Teaching",
-      "state": "Haryana",
-      "created_at": "2026-10-10 21:06:13"
+      "state": "Haryana"
     },
     {
-      "id": 440,
+      "id": 11576,
       "source_portal": "Central Industrial Security Force (CISF)",
       "source_url": "https://cisfrectt.cisf.gov.in/",
       "title": "CISF Constable Tradesman 2024 Answer Key 2026",
       "category": "ANSWER_KEY",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://cisfrectt.cisf.gov.in/file_open.php?fnm=zy59kv5iSNgzpzLTtsnMM_CtF4wAhcAobbHD7X7Qt96ypQpsxRlvpzJ5jG8TL5Z46qtcdNQpHyBsTn4mSQ2Gm6VL_XI4MpPH1HGICx5DZio",
       "action_url": "https://cdn.digialm.com//EForms/configuredHtml/1258/103242/y4tDwHLgKSH0m7qEmL/login.html",
       "extracted_data": {
@@ -211600,18 +212060,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-12-11 11:02:39",
       "qualification_level": "10th Pass",
       "sector": "Defence",
-      "state": "All India",
-      "created_at": "2026-12-10 12:00:22"
+      "state": "All India"
     },
     {
-      "id": 439,
+      "id": 11575,
       "source_portal": "Central Industrial Security Force (CISF)",
       "source_url": "https://cisfrectt.in/",
       "title": "CISF Constable / Fire Recruitment 2024 Answer Key 2026",
       "category": "ANSWER_KEY",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://cisfrectt.cisf.gov.in/file_open.php?fnm=zy59kv5iSNgzpzLTtsnMM_CtF4wAhcAobbHD7X7Qt96ypQpsxRlvpzJ5jG8TL5Z46qtcdNQpHyBsTn4mSQ2Gm6VL_XI4MpPH1HGICx5DZio",
       "action_url": "https://cdn.digialm.com//EForms/configuredHtml/1258/103242/y4tDwHLgKSH0m7qEmL/login.html",
       "extracted_data": {
@@ -211622,18 +212082,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-12-11 11:02:39",
       "qualification_level": "10th Pass",
       "sector": "Defence",
-      "state": "All India",
-      "created_at": "2026-12-10 12:00:22"
+      "state": "All India"
     },
     {
-      "id": 438,
+      "id": 11574,
       "source_portal": "Union Public Service Commission UPSC",
       "source_url": "https://upsc.gov.in/",
       "title": "HSSC Haryana CET Group-C & Group-D Final Merit Result 2026",
       "category": "RESULT",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://hssc.gov.in/file/ac1f23cd-9f7f-1923-819f-9e104a82000c/result",
       "action_url": "https://hssc.gov.in/applyOnline",
       "extracted_data": {
@@ -211644,18 +212104,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-10-10 21:08:16",
       "qualification_level": "10th/12th/Graduate",
       "sector": "State",
-      "state": "Haryana",
-      "created_at": "2026-10-10 21:08:16"
+      "state": "Haryana"
     },
     {
-      "id": 437,
+      "id": 11573,
       "source_portal": "Railway Recruitment Boards (RRB)",
       "source_url": "https://indianrailways.gov.in/",
       "title": "HSSC Haryana Staff Selection Various Posts Online Form 2026",
       "category": "LATEST_JOB",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://hssc.gov.in/notifications",
       "action_url": "https://hssc.gov.in/applyOnline",
       "extracted_data": {
@@ -211666,18 +212126,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-10-10 21:08:17",
       "qualification_level": "12th/Graduate",
       "sector": "State",
-      "state": "Haryana",
-      "created_at": "2026-10-10 21:08:17"
+      "state": "Haryana"
     },
     {
-      "id": 436,
+      "id": 11572,
       "source_portal": "National Testing Agency (NTA)",
       "source_url": "https://exams.nta.nic.in/",
       "title": "HSSC Haryana Police & Group-C Advt 06/2026 Recruitment Notification",
       "category": "LATEST_JOB",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://hssc.gov.in/notifications",
       "action_url": "https://hssc.gov.in/applyOnline",
       "extracted_data": {
@@ -211688,18 +212148,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-10-10 21:09:18",
       "qualification_level": "12th/Graduate",
       "sector": "Police",
-      "state": "Haryana",
-      "created_at": "2026-10-10 21:09:18"
+      "state": "Haryana"
     },
     {
-      "id": 435,
+      "id": 11571,
       "source_portal": "Railway Recruitment Boards (RRB)",
       "source_url": "https://indianrailways.gov.in/",
       "title": "HSSC Haryana CET Group-D Advt 05/2026 Online Registration Form",
       "category": "LATEST_JOB",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://hssc.gov.in/notifications",
       "action_url": "https://hssc.gov.in/applyOnline",
       "extracted_data": {
@@ -211710,18 +212170,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-10-10 21:09:19",
       "qualification_level": "10th",
       "sector": "State",
-      "state": "Haryana",
-      "created_at": "2026-10-10 21:09:19"
+      "state": "Haryana"
     },
     {
-      "id": 434,
+      "id": 11570,
       "source_portal": "All India Bar Examination AIBE 22nd",
       "source_url": "https://www.allindiabarexamination.com/",
       "title": "DSSSB Delhi Nursing Officer, LDC & TGT Latest Result & Cutoff 2026",
       "category": "RESULT",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://dsssbonline.nic.in/",
       "action_url": "https://dsssbonline.nic.in/",
       "extracted_data": {
@@ -211732,18 +212192,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-10-10 21:10:20",
       "qualification_level": "12th/Graduate",
       "sector": "State",
-      "state": "Delhi",
-      "created_at": "2026-10-10 21:10:20"
+      "state": "Delhi"
     },
     {
-      "id": 433,
+      "id": 11569,
       "source_portal": "Uttar Pradesh Subordinate Service Selection Commission (UPSSSC)",
       "source_url": "https://upsssc.gov.in//default.aspx",
       "title": "DSSSB Delhi Online CBT Exam e-Admit Card Download 2026",
       "category": "ADMIT_CARD",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://dsssbonline.nic.in/",
       "action_url": "https://dsssbonline.nic.in/AdmitCardEntry.aspx",
       "extracted_data": {
@@ -211754,18 +212214,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-10-10 21:10:21",
       "qualification_level": "12th/Graduate",
       "sector": "State",
-      "state": "Delhi",
-      "created_at": "2026-10-10 21:10:21"
+      "state": "Delhi"
     },
     {
-      "id": 432,
+      "id": 11568,
       "source_portal": "UPSSSC Platoon Commander, Block Organizer",
       "source_url": "https://upessc.up.gov.in/",
       "title": "RPSC RAS & Lecturer Examination Scheme & Revised Syllabus 2026",
       "category": "SYLLABUS",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://rpsc.rajasthan.gov.in/Static/Others/innovations.pdf",
       "action_url": "https://rpsc.rajasthan.gov.in/syllabus",
       "extracted_data": {
@@ -211776,18 +212236,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-10-10 21:11:22",
       "qualification_level": "Graduate",
       "sector": "State",
-      "state": "Rajasthan",
-      "created_at": "2026-10-10 21:11:22"
+      "state": "Rajasthan"
     },
     {
-      "id": 431,
+      "id": 11567,
       "source_portal": "Staff Selection Commission SSC",
       "source_url": "https://ssc.gov.in/",
       "title": "RPSC One Time Registration (OTR) & Recruitment Online Form 2026",
       "category": "LATEST_JOB",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://rpsc.rajasthan.gov.in/advertisements",
       "action_url": "https://sso.rajasthan.gov.in/signin",
       "extracted_data": {
@@ -211798,18 +212258,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-10-10 21:11:23",
       "qualification_level": "Graduate",
       "sector": "State",
-      "state": "Rajasthan",
-      "created_at": "2026-10-10 21:11:23"
+      "state": "Rajasthan"
     },
     {
-      "id": 430,
+      "id": 11566,
       "source_portal": "Armed Force Medical Service AFMS",
       "source_url": "https://join.afms.gov.in/",
       "title": "RPSC RAS, 1st Grade & 2nd Grade Teacher Official Answer Key 2026",
       "category": "ANSWER_KEY",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://rpsc.rajasthan.gov.in/answerkeys",
       "action_url": "https://sso.rajasthan.gov.in/signin",
       "extracted_data": {
@@ -211820,18 +212280,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-10-10 21:12:24",
       "qualification_level": "Graduate",
       "sector": "Teaching",
-      "state": "Rajasthan",
-      "created_at": "2026-10-10 21:12:24"
+      "state": "Rajasthan"
     },
     {
-      "id": 429,
+      "id": 11565,
       "source_portal": "Bihar Combined Entrance Competitive Examination Board (BCECEB)",
       "source_url": "https://bceceboard.bihar.gov.in/HEALTH22_Index.php",
       "title": "RPSC Computer Based Recruitment Test (CBRT) Exam Schedule & City Slip 2026",
       "category": "ADMIT_CARD",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://rpsc.rajasthan.gov.in/examdashboard",
       "action_url": "https://rpsc.rajasthan.gov.in/admitcardnew",
       "extracted_data": {
@@ -211842,18 +212302,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-10-10 21:12:25",
       "qualification_level": "Graduate",
       "sector": "State",
-      "state": "Rajasthan",
-      "created_at": "2026-10-10 21:12:25"
+      "state": "Rajasthan"
     },
     {
-      "id": 428,
+      "id": 11564,
       "source_portal": "Supreme Court of India SCI",
       "source_url": "https://www.sci.gov.in/",
       "title": "RPSC Rajasthan Statistical Officer, Programmer & AE Recruitment 2026",
       "category": "LATEST_JOB",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://rpsc.rajasthan.gov.in/advertisements",
       "action_url": "https://rpsc.rajasthan.gov.in/applyonline",
       "extracted_data": {
@@ -211864,18 +212324,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-10-10 21:13:26",
       "qualification_level": "Graduate",
       "sector": "State",
-      "state": "Rajasthan",
-      "created_at": "2026-10-10 21:13:26"
+      "state": "Rajasthan"
     },
     {
-      "id": 427,
+      "id": 11563,
       "source_portal": "Uttar Pradesh Subordinate Service Selection Commission (UPSSSC)",
       "source_url": "https://upsssc.gov.in/",
       "title": "UP Police Sub-Inspector (Civil Police) & Platoon Commander Online Form 2026",
       "category": "LATEST_JOB",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://uppbpb.gov.in/FilesUploaded/Notice/CONST%2025%20PET%20DATE%20CHANGE%2005-10-20268ce76324-7901-4b25-bfc4-4ba081a9c7fc.pdf",
       "action_url": "https://uppbpb.gov.in/Home/DirectRecruitment",
       "extracted_data": {
@@ -211886,18 +212346,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-10-10 21:13:27",
       "qualification_level": "12th",
       "sector": "Police",
-      "state": "Uttar Pradesh",
-      "created_at": "2026-10-10 21:13:27"
+      "state": "Uttar Pradesh"
     },
     {
-      "id": 426,
+      "id": 11562,
       "source_portal": "Supreme Court of India SCI",
       "source_url": "https://www.sci.gov.in/",
       "title": "UP Police ASI (Clerk, Intelligence & Accounts) DV/PST Result 2026",
       "category": "RESULT",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://uppbpb.gov.in/FilesUploaded/Notice/72006016e1ebae-500c-4578-98d2-0e511181b7a7.pdf",
       "action_url": "https://uppbpb.gov.in/Home/DirectRecruitment",
       "extracted_data": {
@@ -211908,18 +212368,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-10-10 21:14:28",
       "qualification_level": "12th",
       "sector": "Police",
-      "state": "Uttar Pradesh",
-      "created_at": "2026-10-10 21:14:28"
+      "state": "Uttar Pradesh"
     },
     {
-      "id": 425,
+      "id": 11561,
       "source_portal": "Railway Recruitment Boards (RRB)",
       "source_url": "https://www.rrbapply.gov.in/#/auth/landing",
       "title": "UP Police Radio Cadre Head Operator & Assistant Operator Final Result 2026",
       "category": "RESULT",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://uppbpb.gov.in/FilesUploaded/Notice/IMG_0001%20(1)302f9caa-6591-4f12-ba17-4a9f3509d97d.pdf",
       "action_url": "https://uppbpb.gov.in/Home/DirectRecruitment",
       "extracted_data": {
@@ -211930,18 +212390,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-10-10 21:14:29",
       "qualification_level": "12th",
       "sector": "Police",
-      "state": "Uttar Pradesh",
-      "created_at": "2026-10-10 21:14:29"
+      "state": "Uttar Pradesh"
     },
     {
-      "id": 424,
+      "id": 11560,
       "source_portal": "National Insurance Company Limited (NICL)",
       "source_url": "https://nationalinsurance.nic.co.in/",
       "title": "UP Police Constable Skilled Sports Quota Direct Recruitment 2026",
       "category": "LATEST_JOB",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://uppbpb.gov.in/FilesUploaded/Notice/IMG_0001%20(2)9fee29e8-3f95-4e0f-b3d9-361939b7f366.pdf",
       "action_url": "https://uppbpb.gov.in/Home/DirectRecruitment",
       "extracted_data": {
@@ -211952,18 +212412,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-10-10 21:15:30",
       "qualification_level": "12th",
       "sector": "Police",
-      "state": "Uttar Pradesh",
-      "created_at": "2026-10-10 21:15:30"
+      "state": "Uttar Pradesh"
     },
     {
-      "id": 423,
+      "id": 11559,
       "source_portal": "Bihar Vidhan Sabha",
       "source_url": "https://vidhansabha.bihar.gov.in/Recruitment%20Notice.html",
       "title": "UP Police Jail Warder, Fireman & Mounted Police Recruitment 2026",
       "category": "LATEST_JOB",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://uppbpb.gov.in/FilesUploaded/Notice/IMG_000230026fef-8a62-4883-93b2-a06f847d065c.pdf",
       "action_url": "https://uppbpb.gov.in/Home/DirectRecruitment",
       "extracted_data": {
@@ -211974,18 +212434,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-10-10 21:15:31",
       "qualification_level": "12th",
       "sector": "Police",
-      "state": "Uttar Pradesh",
-      "created_at": "2026-10-10 21:15:31"
+      "state": "Uttar Pradesh"
     },
     {
-      "id": 422,
+      "id": 11558,
       "source_portal": "Banaras Hindu University (BHU)",
       "source_url": "https://bhu.ac.in/Site/Home/1_2_7047_Main-Site",
       "title": "UP Police Constable & SI Physical Efficiency Test (PET) Admit Card 2026",
       "category": "ADMIT_CARD",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://uppbpb.gov.in/FilesUploaded/Notice/HG_03-10-2026d59cc153-9562-47ee-a56a-a1eede0e6ef0.pdf",
       "action_url": "https://uppbpb.gov.in/Home/DirectRecruitment",
       "extracted_data": {
@@ -211996,18 +212456,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-10-10 21:16:32",
       "qualification_level": "12th",
       "sector": "Police",
-      "state": "Uttar Pradesh",
-      "created_at": "2026-10-10 21:16:32"
+      "state": "Uttar Pradesh"
     },
     {
-      "id": 421,
+      "id": 11557,
       "source_portal": "Government Recruitment Commission",
       "source_url": "https://indianbank.bank.in/en/career",
       "title": "UP Police Constable & Sub-Inspector Written Exam Pattern & Syllabus 2026",
       "category": "SYLLABUS",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://uppbpb.gov.in/Home/Manual",
       "action_url": "https://uppbpb.gov.in/Home/Manual",
       "extracted_data": {
@@ -212018,18 +212478,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-10-10 21:16:33",
       "qualification_level": "12th",
       "sector": "Police",
-      "state": "Uttar Pradesh",
-      "created_at": "2026-10-10 21:16:33"
+      "state": "Uttar Pradesh"
     },
     {
-      "id": 420,
+      "id": 11556,
       "source_portal": "Hindustan Copper Limited HCL",
       "source_url": "https://www.hindustancopper.com/Home",
       "title": "UP Police Direct Recruitment Active Vacancies Portal 2026",
       "category": "LATEST_JOB",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://uppbpb.gov.in/FilesUploaded/Notice/CONST%2025%20PET%20DATE%20CHANGE%2005-10-20268ce76324-7901-4b25-bfc4-4ba081a9c7fc.pdf",
       "action_url": "https://uppbpb.gov.in/Home/DirectRecruitment",
       "extracted_data": {
@@ -212040,18 +212500,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-10-10 21:17:34",
       "qualification_level": "12th",
       "sector": "Police",
-      "state": "Uttar Pradesh",
-      "created_at": "2026-10-10 21:17:34"
+      "state": "Uttar Pradesh"
     },
     {
-      "id": 419,
+      "id": 11555,
       "source_portal": "Central Railway CR Railway Recruitment Cell RRC CR Mumbai Region",
       "source_url": "https://rrccr.com/home/home",
       "title": "UPPSC Result of Advt. No. D-2/E-1/2024 Uttar Pradesh AYUSH Department",
       "category": "RESULT",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://uppsc.up.nic.in/CMS/Recruitment/EIM.pdf",
       "action_url": "https://otr.pariksha.nic.in/",
       "extracted_data": {
@@ -212062,18 +212522,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-10-10 21:17:35",
       "qualification_level": "Graduate",
       "sector": "State",
-      "state": "Uttar Pradesh",
-      "created_at": "2026-10-10 21:17:35"
+      "state": "Uttar Pradesh"
     },
     {
-      "id": 418,
+      "id": 11554,
       "source_portal": "Northern Railway NR Railway Recruitment Cell RRC NR Delhi Region",
       "source_url": "https://rrcnr.org/",
       "title": "UPPSC Result of Advt. No. D-1/E-1/2026 Medical Education Department",
       "category": "RESULT",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://uppsc.up.nic.in/CMS/Recruitment/EO.pdf",
       "action_url": "https://otr.pariksha.nic.in/",
       "extracted_data": {
@@ -212084,18 +212544,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-10-10 21:18:36",
       "qualification_level": "Graduate",
       "sector": "State",
-      "state": "Uttar Pradesh",
-      "created_at": "2026-10-10 21:18:36"
+      "state": "Uttar Pradesh"
     },
     {
-      "id": 417,
+      "id": 11553,
       "source_portal": "Career Indian Air Force Join Indian Air Force",
       "source_url": "https://afcat.edcil.co.in/index.html",
       "title": "UPPSC Result of Advt. No. D-4/E-1/2025 UP AYUSH (Ayurveda) Medical Officer",
       "category": "RESULT",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://uppsc.up.nic.in/CMS/Recruitment/SI.pdf",
       "action_url": "https://otr.pariksha.nic.in/",
       "extracted_data": {
@@ -212106,18 +212566,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-10-10 21:18:37",
       "qualification_level": "Graduate",
       "sector": "State",
-      "state": "Uttar Pradesh",
-      "created_at": "2026-10-10 21:18:37"
+      "state": "Uttar Pradesh"
     },
     {
-      "id": 416,
+      "id": 11552,
       "source_portal": "Delhi Subordinate Service Selection Board (DSSSB)",
       "source_url": "https://dsssb.delhi.gov.in/",
       "title": "UPPSC Combined State / Upper Subordinate (PCS) Prelims & Mains Syllabus 2026",
       "category": "SYLLABUS",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://uppsc.up.nic.in/CMS/Recruitment/EI.pdf",
       "action_url": "https://uppsc.up.nic.in/CandidatePages/Notifications.aspx",
       "extracted_data": {
@@ -212128,18 +212588,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-10-10 21:19:38",
       "qualification_level": "Graduate",
       "sector": "State",
-      "state": "Uttar Pradesh",
-      "created_at": "2026-10-10 21:19:38"
+      "state": "Uttar Pradesh"
     },
     {
-      "id": 415,
+      "id": 11551,
       "source_portal": "Uttar Pradesh Public Service Commission (UPPSC)",
       "source_url": "https://uppsc.up.nic.in/",
       "title": "UPPSC Review Officer (RO/ARO) & Block Education Officer Syllabus 2026",
       "category": "SYLLABUS",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://uppsc.up.nic.in/CMS/Recruitment/EO.pdf",
       "action_url": "https://uppsc.up.nic.in/CandidatePages/Notifications.aspx",
       "extracted_data": {
@@ -212150,18 +212610,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-10-10 21:19:39",
       "qualification_level": "Graduate",
       "sector": "State",
-      "state": "Uttar Pradesh",
-      "created_at": "2026-10-10 21:19:39"
+      "state": "Uttar Pradesh"
     },
     {
-      "id": 414,
+      "id": 11550,
       "source_portal": "Government Recruitment Commission",
       "source_url": "https://www.eximbankindia.in/careers",
       "title": "UPPSC Combined State Engineering & Medical Officer Online Form 2026",
       "category": "LATEST_JOB",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://uppsc.up.nic.in/CMS/Recruitment/EI.pdf",
       "action_url": "https://otr.pariksha.nic.in/",
       "extracted_data": {
@@ -212172,18 +212632,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-10-10 21:20:40",
       "qualification_level": "Graduate",
       "sector": "State",
-      "state": "Uttar Pradesh",
-      "created_at": "2026-10-10 21:20:40"
+      "state": "Uttar Pradesh"
     },
     {
-      "id": 413,
+      "id": 11549,
       "source_portal": "Government Recruitment Commission",
       "source_url": "https://www.isro.gov.in/",
       "title": "UPPSC OTR Registration & Direct Recruitment Online Form 2026",
       "category": "LATEST_JOB",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://uppsc.up.nic.in/CandidatePages/Notifications.aspx",
       "action_url": "https://otr.pariksha.nic.in/",
       "extracted_data": {
@@ -212194,18 +212654,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-10-10 21:20:41",
       "qualification_level": "Graduate",
       "sector": "State",
-      "state": "Uttar Pradesh",
-      "created_at": "2026-10-10 21:20:41"
+      "state": "Uttar Pradesh"
     },
     {
-      "id": 412,
+      "id": 11548,
       "source_portal": "Assam Rifles AR",
       "source_url": "https://www.assamrifles.gov.in/",
       "title": "UPPSC Gazetted Officer & Lecturer Recruitment Notifications 2026",
       "category": "LATEST_JOB",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://uppsc.up.nic.in/CMS/Recruitment/EIM.pdf",
       "action_url": "https://otr.pariksha.nic.in/",
       "extracted_data": {
@@ -212216,18 +212676,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-10-10 21:21:42",
       "qualification_level": "Graduate",
       "sector": "State",
-      "state": "Uttar Pradesh",
-      "created_at": "2026-10-10 21:21:42"
+      "state": "Uttar Pradesh"
     },
     {
-      "id": 411,
+      "id": 11547,
       "source_portal": "Uttar Pradesh District Program Officer",
       "source_url": "https://upanganwadibharti.in/",
       "title": "NTA Joint CSIR-UGC NET 2026 Online Form & Information Bulletin",
       "category": "ADMISSION",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://nta.ac.in/NoticeBoardArchive",
       "action_url": "https://csirnet.nta.ac.in/",
       "extracted_data": {
@@ -212238,18 +212698,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-10-10 21:21:43",
       "qualification_level": "Post Graduate",
       "sector": "Teaching",
-      "state": "All India",
-      "created_at": "2026-10-10 21:21:43"
+      "state": "All India"
     },
     {
-      "id": 410,
+      "id": 11546,
       "source_portal": "Uttar Pradesh District Program Officer",
       "source_url": "https://upanganwadibharti.in/",
       "title": "SBI PO & Junior Associates Recruitment Final Results Archive 2026",
       "category": "RESULT",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://sbi.bank.in/web/careers/recruitment-results-archive",
       "action_url": "https://ibpsonline.ibps.in/",
       "extracted_data": {
@@ -212260,18 +212720,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-10-10 21:22:44",
       "qualification_level": "Graduate",
       "sector": "Bank",
-      "state": "All India",
-      "created_at": "2026-10-10 21:22:44"
+      "state": "All India"
     },
     {
-      "id": 409,
+      "id": 11545,
       "source_portal": "Government Recruitment Commission",
       "source_url": "https://cmpcollege.ac.in/",
       "title": "SBI Specialist Cadre & Circle Based Officer (CBO) Final Result 2026",
       "category": "RESULT",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://sbi.bank.in/web/careers/recruitment-results-archive",
       "action_url": "https://ibpsonline.ibps.in/",
       "extracted_data": {
@@ -212282,18 +212742,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-10-10 21:22:45",
       "qualification_level": "Graduate",
       "sector": "Bank",
-      "state": "All India",
-      "created_at": "2026-10-10 21:22:45"
+      "state": "All India"
     },
     {
-      "id": 408,
+      "id": 11544,
       "source_portal": "Atomic Energy Education Society (AEES)",
       "source_url": "https://www.aees.gov.in/",
       "title": "IBPS CRP Specialist Officers (CRP-SPL-XVI) Online Form 2026",
       "category": "LATEST_JOB",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://www.ibps.in/wp-content/uploads/Addendum-06.10.pdf",
       "action_url": "https://ibpsonline.ibps.in/",
       "extracted_data": {
@@ -212304,18 +212764,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-10-10 21:23:46",
       "qualification_level": "Graduate",
       "sector": "Bank",
-      "state": "All India",
-      "created_at": "2026-10-10 21:23:46"
+      "state": "All India"
     },
     {
-      "id": 407,
+      "id": 11543,
       "source_portal": "Uttar Pradesh Education Service Selection Commission (UPESSC)",
       "source_url": "https://upessc.up.gov.in/",
       "title": "IBPS CRP Probationary Officers / Management Trainees (CRP-PO/MT-XVI) 2026",
       "category": "LATEST_JOB",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://www.ibps.in/index.php/management-trainees/",
       "action_url": "https://ibpsonline.ibps.in/",
       "extracted_data": {
@@ -212326,18 +212786,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-10-10 21:23:47",
       "qualification_level": "Graduate",
       "sector": "Bank",
-      "state": "All India",
-      "created_at": "2026-10-10 21:23:47"
+      "state": "All India"
     },
     {
-      "id": 406,
+      "id": 11542,
       "source_portal": "Uttar Pradesh Education Service Selection Commission (UPESSC)",
       "source_url": "https://upessc.up.gov.in/",
       "title": "IBPS CRP PO/MT-XVI Prelims & Mains Merit List Result 2026",
       "category": "RESULT",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://www.ibps.in/index.php/management-trainees/",
       "action_url": "https://ibpsonline.ibps.in/",
       "extracted_data": {
@@ -212348,18 +212808,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-10-10 21:24:48",
       "qualification_level": "Graduate",
       "sector": "Bank",
-      "state": "All India",
-      "created_at": "2026-10-10 21:24:48"
+      "state": "All India"
     },
     {
-      "id": 405,
+      "id": 11541,
       "source_portal": "Railway Recruitment Boards (RRB)",
       "source_url": "https://rrb.indianrailways.gov.in/",
       "title": "IBPS CRP Customer Service Associates (CRP-CSA-XVI Clerk) Online Form 2026",
       "category": "LATEST_JOB",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://www.ibps.in/index.php/clerical-cadre/",
       "action_url": "https://ibpsonline.ibps.in/",
       "extracted_data": {
@@ -212370,18 +212830,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-10-10 21:24:49",
       "qualification_level": "Graduate",
       "sector": "Bank",
-      "state": "All India",
-      "created_at": "2026-10-10 21:24:49"
+      "state": "All India"
     },
     {
-      "id": 404,
+      "id": 11540,
       "source_portal": "Uttar Pradesh Education Service Selection Commission (UPESSC)",
       "source_url": "https://upessc.up.gov.in/",
       "title": "IBPS Banking Personnel Recruitment & Annual Exam Calendar 2026-27",
       "category": "LATEST_JOB",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://www.ibps.in/index.php/recruitment/",
       "action_url": "https://ibpsonline.ibps.in/",
       "extracted_data": {
@@ -212392,18 +212852,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-10-10 21:25:50",
       "qualification_level": "Graduate",
       "sector": "Bank",
-      "state": "All India",
-      "created_at": "2026-10-10 21:25:50"
+      "state": "All India"
     },
     {
-      "id": 403,
+      "id": 11539,
       "source_portal": "Uttar Pradesh Public Service Commission (UPPSC)",
       "source_url": "https://uppsc.up.nic.in/",
       "title": "IBPS CBT Examination Normalization & Equi-Percentile Scoring Notice 2026",
       "category": "ANSWER_KEY",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://www.ibps.in/wp-content/uploads/Addendum-06.10.pdf",
       "action_url": "https://ibpsonline.ibps.in/",
       "extracted_data": {
@@ -212414,18 +212874,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-10-10 21:25:51",
       "qualification_level": "Graduate",
       "sector": "Bank",
-      "state": "All India",
-      "created_at": "2026-10-10 21:25:51"
+      "state": "All India"
     },
     {
-      "id": 402,
+      "id": 11538,
       "source_portal": "Uttar Pradesh Subordinate Service Selection Commission (UPSSSC)",
       "source_url": "https://upsssc.gov.in/",
       "title": "Canara Bank Engagement of Graduate Apprentices Online Form 2026 (3,000 Posts)",
       "category": "LATEST_JOB",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://www.ibps.in/wp-content/uploads/Addendum-06.10.pdf",
       "action_url": "https://ibpsreg.ibps.in/cabgasep26/",
       "extracted_data": {
@@ -212436,18 +212896,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-10-10 21:26:52",
       "qualification_level": "Graduate",
       "sector": "Bank",
-      "state": "All India",
-      "created_at": "2026-10-10 21:26:52"
+      "state": "All India"
     },
     {
-      "id": 401,
+      "id": 11537,
       "source_portal": "NLC India Limited",
       "source_url": "https://www.nlcindia.in/website/en/careers/jobs/currentopenings.html",
       "title": "KUCBL Recruitment of Managers and Assistant Managers Online Form 2026",
       "category": "LATEST_JOB",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://www.ibps.in/wp-content/uploads/Addendum-06.10.pdf",
       "action_url": "https://ibpsonline.ibps.in/",
       "extracted_data": {
@@ -212458,18 +212918,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-10-10 21:26:53",
       "qualification_level": "Graduate",
       "sector": "Banking",
-      "state": "All India",
-      "created_at": "2026-10-10 21:26:53"
+      "state": "All India"
     },
     {
-      "id": 400,
+      "id": 11536,
       "source_portal": "Staff Selection Commission (SSC)",
       "source_url": "https://sssc.uk.gov.in/",
       "title": "IBPS Provisional Allotment under Reserve List for CRP-RRBs-XIV 2026",
       "category": "RESULT",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://www.ibps.in/wp-content/uploads/IMPORTANT-NOTICE_Edit_Window_RRBs.pdf",
       "action_url": "https://ibpsonline.ibps.in/",
       "extracted_data": {
@@ -212480,18 +212940,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-10-10 21:27:54",
       "qualification_level": "Graduate",
       "sector": "Bank",
-      "state": "All India",
-      "created_at": "2026-10-10 21:27:54"
+      "state": "All India"
     },
     {
-      "id": 399,
+      "id": 11535,
       "source_portal": "Rajasthan Staff Selection Board (RSSB)",
       "source_url": "https://rssb.rajasthan.gov.in/",
       "title": "IBPS Online Preliminary Exam Call Letter for CRP-CSA-XVI (Clerk) 2026",
       "category": "ADMIT_CARD",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://www.ibps.in/index.php/clerical-cadre/",
       "action_url": "https://ibpsonline.ibps.in/",
       "extracted_data": {
@@ -212502,18 +212962,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-10-10 21:27:55",
       "qualification_level": "Graduate",
       "sector": "Bank",
-      "state": "All India",
-      "created_at": "2026-10-10 21:27:55"
+      "state": "All India"
     },
     {
-      "id": 398,
+      "id": 11534,
       "source_portal": "Board of Secondary Education, BSEH Haryana",
       "source_url": "https://htet2026.org/",
       "title": "IBPS CRP Regional Rural Banks Phase-XV (Officer Scale I, II, III & OA) 2026",
       "category": "LATEST_JOB",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://www.ibps.in/wp-content/uploads/IMPORTANT-NOTICE_Edit_Window_RRBs.pdf",
       "action_url": "https://ibpsonline.ibps.in/",
       "extracted_data": {
@@ -212524,18 +212984,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-10-10 21:28:56",
       "qualification_level": "Graduate",
       "sector": "Bank",
-      "state": "All India",
-      "created_at": "2026-10-10 21:28:56"
+      "state": "All India"
     },
     {
-      "id": 397,
+      "id": 11533,
       "source_portal": "The Agricultural Scientists Recruitment Board (ASRB) (ICAR)",
       "source_url": "https://asrb.gov.in/",
       "title": "IBPS Research Associate & IT Engineer Recruitment Online Form 2026",
       "category": "LATEST_JOB",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://www.ibps.in/wp-content/uploads/Addendum-06.10.pdf",
       "action_url": "https://ibpsonline.ibps.in/",
       "extracted_data": {
@@ -212546,18 +213006,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-10-10 21:28:57",
       "qualification_level": "Graduate",
       "sector": "Bank",
-      "state": "All India",
-      "created_at": "2026-10-10 21:28:57"
+      "state": "All India"
     },
     {
-      "id": 396,
+      "id": 11532,
       "source_portal": "PGCIL Power Grid Corporation of India Limited PGCIL",
       "source_url": "https://www.powergrid.in/en/home",
       "title": "NTA NIFT Entrance Examination (NIFTEE) 2027 Online Admission Form",
       "category": "ADMISSION",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://nta.ac.in/NoticeBoardArchive",
       "action_url": "https://exams.nta.nic.in/niftee/",
       "extracted_data": {
@@ -212568,18 +213028,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-10-10 21:29:58",
       "qualification_level": "12th/Graduate",
       "sector": "Central",
-      "state": "All India",
-      "created_at": "2026-10-10 21:29:58"
+      "state": "All India"
     },
     {
-      "id": 395,
+      "id": 11531,
       "source_portal": "Union Public Service Commission (UPSC)",
       "source_url": "https://upsc.gov.in/",
       "title": "NTA ICAR All India Entrance Examination (ICAR-AIEEA / AICE-JRF) 2026",
       "category": "ADMISSION",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://nta.ac.in/NoticeBoardArchive",
       "action_url": "https://exams.nta.nic.in/icar/",
       "extracted_data": {
@@ -212590,18 +213050,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-10-10 21:29:59",
       "qualification_level": "12th/Graduate",
       "sector": "Central",
-      "state": "All India",
-      "created_at": "2026-10-10 21:29:59"
+      "state": "All India"
     },
     {
-      "id": 394,
+      "id": 11530,
       "source_portal": "Rajasthan Staff Selection Board RSSB RSMSSB",
       "source_url": "https://rssb.rajasthan.gov.in/",
       "title": "NTA All India AYUSH Post Graduate Entrance Test (AIAPGET) 2026 Form",
       "category": "ADMISSION",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://nta.ac.in/NoticeBoardArchive",
       "action_url": "https://exams.nta.nic.in/AIAPGET/",
       "extracted_data": {
@@ -212612,18 +213072,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-10-10 21:30:00",
       "qualification_level": "Graduate",
       "sector": "Central",
-      "state": "All India",
-      "created_at": "2026-10-10 21:30:00"
+      "state": "All India"
     },
     {
-      "id": 393,
+      "id": 11529,
       "source_portal": "National Testing Agency (NTA)",
       "source_url": "https://exams.nta.nic.in/aiapget/",
       "title": "NTA AIAPGET 2026 Final Scorecard & All India Rank Result",
       "category": "RESULT",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://nta.ac.in/NoticeBoardArchive",
       "action_url": "https://exams.nta.nic.in/AIAPGET/",
       "extracted_data": {
@@ -212634,18 +213094,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-10-10 21:30:01",
       "qualification_level": "Graduate",
       "sector": "Central",
-      "state": "All India",
-      "created_at": "2026-10-10 21:30:01"
+      "state": "All India"
     },
     {
-      "id": 392,
+      "id": 11528,
       "source_portal": "Madhya Pradesh Employee Selection Board (MPESB)",
       "source_url": "https://esb.mp.gov.in/e_default.html",
       "title": "NTA Common Management Admission Test (CMAT) 2027 Online Form",
       "category": "ADMISSION",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://nta.ac.in/NoticeBoardArchive",
       "action_url": "https://exams.nta.ac.in/",
       "extracted_data": {
@@ -212656,18 +213116,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-10-10 21:31:02",
       "qualification_level": "Graduate",
       "sector": "Central",
-      "state": "All India",
-      "created_at": "2026-10-10 21:31:02"
+      "state": "All India"
     },
     {
-      "id": 391,
+      "id": 11527,
       "source_portal": "Border Security Force (BSF)",
       "source_url": "https://bsf.gov.in/",
       "title": "NTA National Common Entrance Test (NCET) 4-Year ITEP Admission 2026",
       "category": "ADMISSION",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://nta.ac.in/NoticeBoardArchive",
       "action_url": "https://exams.nta.nic.in/ncet/",
       "extracted_data": {
@@ -212678,18 +213138,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-10-10 21:31:03",
       "qualification_level": "12th",
       "sector": "Teaching",
-      "state": "All India",
-      "created_at": "2026-10-10 21:31:03"
+      "state": "All India"
     },
     {
-      "id": 390,
+      "id": 11526,
       "source_portal": "SSC Staff Selection Commission SSC",
       "source_url": "https://ssc.gov.in/",
       "title": "NTA NCET 2026 Exam City Intimation Slip & Admit Card Download",
       "category": "ADMIT_CARD",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://nta.ac.in/NoticeBoardArchive",
       "action_url": "https://exams.nta.nic.in/ncet/",
       "extracted_data": {
@@ -212700,18 +213160,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-10-10 21:32:04",
       "qualification_level": "12th",
       "sector": "Teaching",
-      "state": "All India",
-      "created_at": "2026-10-10 21:32:04"
+      "state": "All India"
     },
     {
-      "id": 389,
+      "id": 11525,
       "source_portal": "Uttar Pradesh Subordinate Service Selection Commission (UPSSSC)",
       "source_url": "https://upsssc.gov.in/",
       "title": "NTA All India Sainik Schools Entrance Exam (AISSEE) 2027 Online Form",
       "category": "ADMISSION",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://nta.ac.in/NoticeBoardArchive",
       "action_url": "https://exams.nta.nic.in/sainik-school-society/",
       "extracted_data": {
@@ -212722,18 +213182,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-10-10 21:32:05",
       "qualification_level": "All",
       "sector": "Defence",
-      "state": "All India",
-      "created_at": "2026-10-10 21:32:05"
+      "state": "All India"
     },
     {
-      "id": 388,
+      "id": 11524,
       "source_portal": "Uttar Pradesh Subordinate Service Selection Commission (UPSSSC)",
       "source_url": "http://upsssc.gov.in/Default.aspx",
       "title": "NTA Common University Entrance Test PG (CUET-PG) 2027 Online Form",
       "category": "ADMISSION",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://nta.ac.in/NoticeBoardArchive",
       "action_url": "https://exams.nta.nic.in/cuet-pg/",
       "extracted_data": {
@@ -212744,18 +213204,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-10-10 21:33:06",
       "qualification_level": "Graduate",
       "sector": "Central",
-      "state": "All India",
-      "created_at": "2026-10-10 21:33:06"
+      "state": "All India"
     },
     {
-      "id": 387,
+      "id": 11523,
       "source_portal": "Staff Selection Commission SSC",
       "source_url": "https://ssc.gov.in/",
       "title": "NTA Common University Entrance Test UG (CUET-UG) 2027 Registration",
       "category": "ADMISSION",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://nta.ac.in/NoticeBoardArchive",
       "action_url": "https://exams.nta.ac.in/",
       "extracted_data": {
@@ -212766,18 +213226,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-10-10 21:33:07",
       "qualification_level": "12th",
       "sector": "Central",
-      "state": "All India",
-      "created_at": "2026-10-10 21:33:07"
+      "state": "All India"
     },
     {
-      "id": 386,
+      "id": 11522,
       "source_portal": "High Court of Judicature at Patna (PHC)",
       "source_url": "https://patnahighcourt.gov.in/",
       "title": "NTA Joint Entrance Examination JEE (Main) 2027 Session-I Registration",
       "category": "ADMISSION",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://nta.ac.in/NoticeBoardArchive",
       "action_url": "https://jeemain.nta.nic.in/",
       "extracted_data": {
@@ -212788,18 +213248,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-10-10 21:34:08",
       "qualification_level": "12th",
       "sector": "Central",
-      "state": "All India",
-      "created_at": "2026-10-10 21:34:08"
+      "state": "All India"
     },
     {
-      "id": 385,
+      "id": 11521,
       "source_portal": "Railway Recruitment Boards (RRB)",
       "source_url": "https://indianrailways.gov.in/",
       "title": "NTA National Eligibility Cum Entrance Test (NEET-UG) 2027 Online Form",
       "category": "ADMISSION",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://nta.ac.in/NoticeBoardArchive",
       "action_url": "https://neet.nta.nic.in/",
       "extracted_data": {
@@ -212810,18 +213270,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-10-10 21:34:09",
       "qualification_level": "12th",
       "sector": "Central",
-      "state": "All India",
-      "created_at": "2026-10-10 21:34:09"
+      "state": "All India"
     },
     {
-      "id": 384,
+      "id": 11520,
       "source_portal": "Indian Space Research Organization (ISRO) Centralized Recruitment Board ICRB",
       "source_url": "https://www.isro.gov.in/",
       "title": "UPSC NDA & NA (I) 2026 Examination Written Result Declared",
       "category": "RESULT",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://upsconline.gov.in/upsc/OTRP/",
       "action_url": "https://upsconline.nic.in/",
       "extracted_data": {
@@ -212832,18 +213292,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-10-10 21:35:10",
       "qualification_level": "Graduate",
       "sector": "Central",
-      "state": "All India",
-      "created_at": "2026-10-10 21:35:10"
+      "state": "All India"
     },
     {
-      "id": 383,
+      "id": 11519,
       "source_portal": "Uttar Pradesh Education Service Selection Commission UPESSC",
       "source_url": "https://upessc.up.gov.in/",
       "title": "UPSC Civil Services CSE 2026 Preliminary Examination Online Form",
       "category": "LATEST_JOB",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://upsconline.gov.in/upsc/OTRP/",
       "action_url": "https://upsconline.gov.in/upsc/OTRP/",
       "extracted_data": {
@@ -212854,18 +213314,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-10-10 21:35:11",
       "qualification_level": "Graduate",
       "sector": "Central",
-      "state": "All India",
-      "created_at": "2026-10-10 21:35:11"
+      "state": "All India"
     },
     {
-      "id": 382,
+      "id": 11518,
       "source_portal": "IAF Indian Air Force",
       "source_url": "https://iafrecruitment.edcil.co.in/airmen/",
       "title": "SSC CGL 2026 Combined Graduate Level Examination Online Form (17,727 Posts)",
       "category": "LATEST_JOB",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://ssc.gov.in/",
       "action_url": "https://ssc.gov.in/",
       "extracted_data": {
@@ -212876,18 +213336,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-10-10 21:36:12",
       "qualification_level": "Graduate",
       "sector": "Central",
-      "state": "All India",
-      "created_at": "2026-10-10 21:36:12"
+      "state": "All India"
     },
     {
-      "id": 381,
+      "id": 11517,
       "source_portal": "Join Indian Airforce",
       "source_url": "https://iafrecruitment.edcil.co.in/agniveervayu/",
       "title": "SSC CGL 2026 Tier-I & Tier-II Revised Examination Schedule & Admit Card",
       "category": "ADMIT_CARD",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://ssc.gov.in/",
       "action_url": "https://ssc.gov.in/",
       "extracted_data": {
@@ -212898,18 +213358,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-10-10 21:36:13",
       "qualification_level": "Graduate",
       "sector": "Central",
-      "state": "All India",
-      "created_at": "2026-10-10 21:36:13"
+      "state": "All India"
     },
     {
-      "id": 380,
+      "id": 11516,
       "source_portal": "Uttar Pradesh Subordinate Service Selection Commission (UPSSSC)",
       "source_url": "https://upsssc.gov.in/",
       "title": "SSC Stenographer Grade C & D 2026 CBT Admit Card Download",
       "category": "ADMIT_CARD",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://ssc.gov.in/",
       "action_url": "https://ssc.gov.in/",
       "extracted_data": {
@@ -212920,18 +213380,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-10-10 21:37:14",
       "qualification_level": "12th",
       "sector": "Central",
-      "state": "All India",
-      "created_at": "2026-10-10 21:37:14"
+      "state": "All India"
     },
     {
-      "id": 379,
+      "id": 11515,
       "source_portal": "Uttar Pradesh Subordinate Service Selection Commission (UPSSSC)",
       "source_url": "https://upsssc.gov.in//default.aspx",
       "title": "Railway RRB NTPC Graduate Level (CEN 05/2026) Online Application Form",
       "category": "LATEST_JOB",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://rrcjaipur.in/storeWebFiles/1006_11602307.PDF",
       "action_url": "https://cdn.digialm.com/EForms/configuredHtml/33166/102294/Index.html",
       "extracted_data": {
@@ -212942,18 +213402,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-10-10 21:37:15",
       "qualification_level": "10th/12th/Graduate",
       "sector": "Railway",
-      "state": "All India",
-      "created_at": "2026-10-10 21:37:15"
+      "state": "All India"
     },
     {
-      "id": 378,
+      "id": 11514,
       "source_portal": "National Board of Examination (NBE)",
       "source_url": "https://natboard.edu.in/",
       "title": "UP Police Sub Inspector (SI) & Platoon Commander 2026 Recruitment",
       "category": "LATEST_JOB",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://uppbpb.gov.in/FilesUploaded/Notice/CONST%2025%20PET%20DATE%20CHANGE%2005-10-20268ce76324-7901-4b25-bfc4-4ba081a9c7fc.pdf",
       "action_url": "https://uppbpb.gov.in/Home/DirectRecruitment",
       "extracted_data": {
@@ -212964,18 +213424,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-10-10 21:38:16",
       "qualification_level": "12th",
       "sector": "Police",
-      "state": "Uttar Pradesh",
-      "created_at": "2026-10-10 21:38:16"
+      "state": "Uttar Pradesh"
     },
     {
-      "id": 377,
+      "id": 11513,
       "source_portal": "Uttarakhand Board of School Education (UBSE)",
       "source_url": "https://ukutet.com/",
       "title": "SSC Combined Higher Secondary (10+2) CHSL Tier-I Admit Card 2026",
       "category": "ADMIT_CARD",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://ssc.gov.in/",
       "action_url": "https://ssc.gov.in/",
       "extracted_data": {
@@ -212986,18 +213446,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-10-10 21:38:17",
       "qualification_level": "12th",
       "sector": "Central",
-      "state": "All India",
-      "created_at": "2026-10-10 21:38:17"
+      "state": "All India"
     },
     {
-      "id": 376,
+      "id": 11512,
       "source_portal": "University of Kota Rajasthan",
       "source_url": "https://uok.ac.in/category.php?catid=89&pageid=721&page=SET%20Examination%202026",
       "title": "Rajasthan State Eligibility Test SET Answer Key 2026",
       "category": "ANSWER_KEY",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://uok.ac.in/pdf/NOTIFICATION-04%20WEBSITE%2031-Jul-2026%2011-28-10.pdf",
       "action_url": "https://uok.ac.in/SetRes2026.php",
       "extracted_data": {
@@ -213008,18 +213468,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-11-21 19:44:50",
       "qualification_level": "Graduate",
       "sector": "Central Govt",
-      "state": "Rajasthan",
-      "created_at": "2026-11-21 19:44:50"
+      "state": "Rajasthan"
     },
     {
-      "id": 375,
+      "id": 11511,
       "source_portal": "Madhya Pradesh Employee Selection Board (MPESB)",
       "source_url": "https://esb.mp.gov.in/e_default.html",
       "title": "MPESB Group 2 Sub Group 4 Patwari and Other Post Answer Key 2026",
       "category": "ANSWER_KEY",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://esb.mp.gov.in/Advertisement/ADV_2026/Group2_SG4_2026_FormDate_extended_notice_18082026.pdf",
       "action_url": "https://g2sg4crt2026.cbtexam.in/Home/ListofExam.aspx",
       "extracted_data": {
@@ -213030,18 +213490,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-11-21 19:44:50",
       "qualification_level": "12th/Graduate",
       "sector": "State",
-      "state": "Madhya Pradesh",
-      "created_at": "2026-11-21 19:44:50"
+      "state": "Madhya Pradesh"
     },
     {
-      "id": 374,
+      "id": 11510,
       "source_portal": "Staff Selection Commission SSC",
       "source_url": "https://ssc.gov.in/",
       "title": "SSC Selection Post 14th Answer Key 2026",
       "category": "ANSWER_KEY",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/writeup_rhq.pdf",
       "action_url": "https://ssc.gov.in/login",
       "extracted_data": {
@@ -213052,18 +213512,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-11-21 19:44:50",
       "qualification_level": "10th Pass",
       "sector": "Central Govt",
-      "state": "All India",
-      "created_at": "2026-11-21 19:44:50"
+      "state": "All India"
     },
     {
-      "id": 373,
+      "id": 11509,
       "source_portal": "Railway Recruitment Boards (RRB)",
       "source_url": "https://indianrailways.gov.in/",
       "title": "Railway RRB Technician CEN 02/2026 Answer Key 2026",
       "category": "ANSWER_KEY",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://www.rrbthiruvananthapuram.gov.in/assets/pdf/FAQ_CEN_022026.pdf",
       "action_url": "https://rrb.digialm.com/EForms/configuredHtml/33128/102593/W0Bq2R5HxK9c3BqWQc/login.html",
       "extracted_data": {
@@ -213074,18 +213534,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-12-07 00:13:08",
       "qualification_level": "10th/12th/Graduate",
       "sector": "Railway",
-      "state": "All India",
-      "created_at": "2026-12-07 00:13:08"
+      "state": "All India"
     },
     {
-      "id": 372,
+      "id": 11508,
       "source_portal": "Railway Recruitment Boards (RRB)",
       "source_url": "https://rrb.indianrailways.gov.in/",
       "title": "Railway RRB Section Controller Answer Key 2026 | CEN 03/2026",
       "category": "ANSWER_KEY",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://www.india.gov.in/",
       "action_url": "https://rrb.digialm.com//EForms/configuredHtml/33128/102721/lM441ZzlGKrNhupJK6/login.html",
       "extracted_data": {
@@ -213096,18 +213556,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-12-07 00:13:08",
       "qualification_level": "10th/12th/Graduate",
       "sector": "Railway",
-      "state": "All India",
-      "created_at": "2026-12-07 00:13:08"
+      "state": "All India"
     },
     {
-      "id": 371,
+      "id": 11507,
       "source_portal": "Indian Space Research Organization (ISRO) Centralized Recruitment Board",
       "source_url": "https://www.isro.gov.in/",
       "title": "ISRO ICRB Scientist Engineer Revised Answer Key 2026",
       "category": "ANSWER_KEY",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://www.isro.gov.in/media_isro/pdf/recruitmentNotice/2026/July/GATE_Bilingual_Advertisement_2026_28072026.pdf",
       "action_url": "https://cdn.digialm.com//EForms/configuredHtml/1258/96897/login.html",
       "extracted_data": {
@@ -213118,18 +213578,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-12-07 00:13:08",
       "qualification_level": "Graduate",
       "sector": "Education / Admission",
-      "state": "All India",
-      "created_at": "2026-12-07 00:13:08"
+      "state": "All India"
     },
     {
-      "id": 370,
+      "id": 11506,
       "source_portal": "Uttar Pradesh Subordinate Service Selection Commission (UPSSSC)",
       "source_url": "https://upsssc.gov.in/",
       "title": "UPSSSC PET 2026 Answer Key",
       "category": "ANSWER_KEY",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://drive.google.com/file/d/1am-ZsQqrTWbWqb71c9JailoJiTQKdoqe/view?usp=sharing",
       "action_url": "https://examqp.com/upssscPET26ShiftI01v07e/",
       "extracted_data": {
@@ -213140,18 +213600,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-12-07 00:13:08",
       "qualification_level": "Graduate",
       "sector": "State",
-      "state": "Uttar Pradesh",
-      "created_at": "2026-12-07 00:13:08"
+      "state": "Uttar Pradesh"
     },
     {
-      "id": 369,
+      "id": 11505,
       "source_portal": "Border Security Force (BSF)",
       "source_url": "https://www.india.gov.in/",
       "title": "BSF Head Constable RO / RM 2025 Answer Key",
       "category": "ANSWER_KEY",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://www.india.gov.in/",
       "action_url": "https://www.india.gov.in/",
       "extracted_data": {
@@ -213162,18 +213622,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-12-07 00:13:08",
       "qualification_level": "10th Pass",
       "sector": "Defence",
-      "state": "All India",
-      "created_at": "2026-12-07 00:13:08"
+      "state": "All India"
     },
     {
-      "id": 368,
+      "id": 11504,
       "source_portal": "Staff Selection Commission SSC",
       "source_url": "https://ssc.gov.in/",
       "title": "SSC GD Constable 2026 Final Answer Key",
       "category": "ANSWER_KEY",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/writeup_03112026.pdf",
       "action_url": "https://sscexams.cbexams.com/Gd2026sdsFinalkeysLandingpage/loginnew.aspx",
       "extracted_data": {
@@ -213184,18 +213644,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-12-07 00:13:08",
       "qualification_level": "10th Pass",
       "sector": "Banking",
-      "state": "All India",
-      "created_at": "2026-12-07 00:13:08"
+      "state": "All India"
     },
     {
-      "id": 367,
+      "id": 11503,
       "source_portal": "Staff Selection Commission SSC",
       "source_url": "https://ssc.gov.in/",
       "title": "SSC Combined Graduate Level CGL Tier I Answer Key 2026",
       "category": "ANSWER_KEY",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/writeup_04112026.pdf",
       "action_url": "https://ssc.gov.in/login",
       "extracted_data": {
@@ -213206,18 +213666,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-12-07 00:13:08",
       "qualification_level": "Graduate",
       "sector": "Central Govt",
-      "state": "All India",
-      "created_at": "2026-12-07 00:13:08"
+      "state": "All India"
     },
     {
-      "id": 366,
+      "id": 11502,
       "source_portal": "Supreme Court of India SCI",
       "source_url": "https://www.sci.gov.in/",
       "title": "Supreme Court of India Senior Personal Assistant Answer Key 2026",
       "category": "ANSWER_KEY",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://cdnbbsr.s3waas.gov.in/s3ec0490f1f4972d133619a60c30f3559e/uploads/2026/10/2026101325.pdf",
       "action_url": "https://cdn3.digialm.com/EForms/configuredHtml/32912/102864/14v7jBxcoPI08LH2vw/login.html",
       "extracted_data": {
@@ -213228,18 +213688,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-12-11 11:02:39",
       "qualification_level": "Graduate",
       "sector": "Judiciary",
-      "state": "All India",
-      "created_at": "2026-12-10 12:00:22"
+      "state": "All India"
     },
     {
-      "id": 365,
+      "id": 11501,
       "source_portal": "Uttar Pradesh Education Service Selection Commission (UPESSC)",
       "source_url": "https://upessc.up.gov.in/",
       "title": "UPESSC UP Special TET Answer Key 2026",
       "category": "ANSWER_KEY",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://upessc.up.gov.in/Notice/fb6e-2112-4a1d-b1d7-22f8.pdf",
       "action_url": "https://www.upessc.net/nov2026specialtetqc/Login.aspx",
       "extracted_data": {
@@ -213250,18 +213710,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-12-07 00:13:08",
       "qualification_level": "B.Ed / Teaching",
       "sector": "Teaching",
-      "state": "Uttar Pradesh",
-      "created_at": "2026-12-07 00:13:08"
+      "state": "Uttar Pradesh"
     },
     {
-      "id": 364,
+      "id": 11500,
       "source_portal": "Indian Railway, Railway Recruitment Board RRB",
       "source_url": "https://www.rrbapply.gov.in/#/auth/landing",
       "title": "Railway RRB Junior Engineer JE Answer Key CEN 04/2026",
       "category": "ANSWER_KEY",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://www.india.gov.in/",
       "action_url": "https://rrb.digialm.com//EForms/configuredHtml/33244/102815/9hhNyUtYzKG0WENxBk/login.html",
       "extracted_data": {
@@ -213272,18 +213732,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-12-07 00:13:08",
       "qualification_level": "10th/12th/Graduate",
       "sector": "Railway",
-      "state": "All India",
-      "created_at": "2026-12-07 00:13:08"
+      "state": "All India"
     },
     {
-      "id": 363,
+      "id": 11499,
       "source_portal": "Railway Recruitment Boards (RRB)",
       "source_url": "https://indianrailways.gov.in/",
       "title": "Railway RRB ALP Answer Key 2026 | CEN 01/2026",
       "category": "ANSWER_KEY",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://www.india.gov.in/",
       "action_url": "https://rrb.digialm.com/EForms/configuredHtml/33244/102956/cOPXnjiLXCY5nEw5Vt/login.html",
       "extracted_data": {
@@ -213294,18 +213754,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-12-07 00:13:08",
       "qualification_level": "10th/12th/Graduate",
       "sector": "Railway",
-      "state": "All India",
-      "created_at": "2026-12-07 00:13:08"
+      "state": "All India"
     },
     {
-      "id": 362,
+      "id": 11498,
       "source_portal": "Uttar Pradesh Subordinate Service Selection Commission (UPSSSC)",
       "source_url": "https://upsssc.gov.in//default.aspx",
       "title": "UPSSSC Lower PCS Mains Revised Answer Key 2026",
       "category": "ANSWER_KEY",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://upsssc.gov.in//ViewPdf.aspx?LeBgLPSGPet1MyfO0eOSuUd3gj2eAtZLFvkka1uXyPo=",
       "action_url": "https://ssc.gov.in/",
       "extracted_data": {
@@ -213316,18 +213776,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-12-10 13:55:15",
       "qualification_level": "Graduate",
-      "sector": "Central Govt",
-      "state": "Uttar Pradesh",
-      "created_at": "2026-12-10 13:55:15"
+      "sector": "State",
+      "state": "Uttar Pradesh"
     },
     {
-      "id": 361,
+      "id": 11497,
       "source_portal": "Uttar Pradesh Subordinate Service Selection Commission (UPSSSC)",
       "source_url": "http://upsssc.gov.in/Default.aspx",
       "title": "UPSSSC Pharmacists Ayurvedic 2024 Revised Answer Key",
       "category": "ANSWER_KEY",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://drive.google.com/file/d/1m-NpfwvfkSTdh7B-wMbcN-ib5gku4Oyc/view",
       "action_url": "https://ssc.gov.in/",
       "extracted_data": {
@@ -213338,18 +213798,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-11-21 19:44:50",
       "qualification_level": "Graduate",
       "sector": "State",
-      "state": "Uttar Pradesh",
-      "created_at": "2026-11-21 19:44:50"
+      "state": "Uttar Pradesh"
     },
     {
-      "id": 360,
+      "id": 11496,
       "source_portal": "Uttar Pradesh Education Service Selection Commission (UPESSC)",
       "source_url": "https://upessc.up.gov.in/",
       "title": "UPTET 2026 Syllabus",
       "category": "SYLLABUS",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://upessc.up.gov.in/Notice/f098-447d-4906-08fa-259b.pdf",
       "action_url": "https://uptet.upessc.org/otr/",
       "extracted_data": {
@@ -213360,18 +213820,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-12-11 11:02:39",
       "qualification_level": "B.Ed / Teaching",
       "sector": "Teaching",
-      "state": "Uttar Pradesh",
-      "created_at": "2026-12-10 12:00:22"
+      "state": "Uttar Pradesh"
     },
     {
-      "id": 359,
+      "id": 11495,
       "source_portal": "Jharkhand Academic Council",
       "source_url": "https://jacexamportal.in/",
       "title": "Jharkhand Teacher Eligibility Test JHTET Syllabus 2026",
       "category": "SYLLABUS",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://jac-projects.s3.ap-south-1.amazonaws.com/JHTET_2026/PRODUCTION_CANDIDATE_DOCS/NOTICES/1790664361_6bff44bde7.pdf?response-content-type=application%2Fpdf&response-content-disposition=inline&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAYBPIGXBXP63UTJ4E%2F20261029%2Fap-south-1%2Fs3%2Faws4_request&X-Amz-Date=20261029T080644Z&X-Amz-SignedHeaders=host&X-Amz-Expires=3600&X-Amz-Signature=b063dc11ce600ff9deb765ffc91d348703495884828aee8caad705ee70913f4d",
       "action_url": "https://jactetonline.com/",
       "extracted_data": {
@@ -213382,18 +213842,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-12-11 11:02:39",
       "qualification_level": "B.Ed / Teaching",
       "sector": "Teaching",
-      "state": "Haryana",
-      "created_at": "2026-12-10 12:00:22"
+      "state": "Haryana"
     },
     {
-      "id": 358,
+      "id": 11494,
       "source_portal": "Patna High Court PHC",
       "source_url": "https://patnahighcourt.gov.in/",
       "title": "Patna High Court Technical Assistant Syllabus 2026",
       "category": "SYLLABUS",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://www.india.gov.in/",
       "action_url": "https://phc-recruitment.com/",
       "extracted_data": {
@@ -213404,18 +213864,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-12-11 11:02:39",
       "qualification_level": "Graduate",
       "sector": "Judiciary",
-      "state": "Bihar",
-      "created_at": "2026-12-10 12:00:22"
+      "state": "Bihar"
     },
     {
-      "id": 357,
+      "id": 11493,
       "source_portal": "Madhya Pradesh Employees Selection Board (MPESB)",
       "source_url": "https://esb.mp.gov.in/e_default.html",
       "title": "MPESB Nursing Officer, Sister Tutor Syllabus 2026",
       "category": "SYLLABUS",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://www.india.gov.in/",
       "action_url": "https://esb.mponline.gov.in/Portal/Examinations/Vyapam/examsList.aspx",
       "extracted_data": {
@@ -213426,18 +213886,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-12-11 11:02:39",
       "qualification_level": "Medical / Nursing",
       "sector": "Education / Admission",
-      "state": "Madhya Pradesh",
-      "created_at": "2026-12-10 12:00:22"
+      "state": "Madhya Pradesh"
     },
     {
-      "id": 356,
+      "id": 11492,
       "source_portal": "Uttar Pradesh Subordinate Service Selection Commission (UPSSSC)",
       "source_url": "https://upsssc.gov.in/",
       "title": "UPSSSC UP Vidhan Bhawan Guard / Fireman Syllabus 2026",
       "category": "SYLLABUS",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://upsssc.gov.in/ViewPdf.aspx?Y4xbAdM1Qk3NFZsKvFUIS5GrgH7FqWWLlUWSnON7Kjw=",
       "action_url": "https://upsssc.gov.in//AllNotifications.aspx",
       "extracted_data": {
@@ -213448,18 +213908,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-12-11 11:02:39",
       "qualification_level": "Graduate",
       "sector": "Central Govt",
-      "state": "Uttar Pradesh",
-      "created_at": "2026-12-10 12:00:22"
+      "state": "Uttar Pradesh"
     },
     {
-      "id": 355,
+      "id": 11491,
       "source_portal": "Allahabad High Court",
       "source_url": "https://www.allahabadhighcourt.in/",
       "title": "Allahabad High Court RO, ARO, Computer Assistant Exam Syllabus 2026",
       "category": "SYLLABUS",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://allahabadhighcourt.in/event/event_27753_04-12-2026.pdf",
       "action_url": "https://examinationservices.nic.in/recsys2026/root/Home.aspx?enc=Ei4cajBkK1gZSfgr53ImFdjoojMEdElwjdIyoUFL7zFG0/iUe3TLUpr8BDubooUX",
       "extracted_data": {
@@ -213470,18 +213930,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-12-11 11:02:39",
       "qualification_level": "Graduate",
       "sector": "Judiciary",
-      "state": "Uttar Pradesh",
-      "created_at": "2026-12-10 12:00:22"
+      "state": "Uttar Pradesh"
     },
     {
-      "id": 354,
+      "id": 11490,
       "source_portal": "Uttar Pradesh Subordinate Service Selection Commission (UPSSSC)",
       "source_url": "https://upsssc.gov.in/",
       "title": "UPSSSC Auditor and Assistant Accountant Syllabus 2026",
       "category": "SYLLABUS",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://upsssc.gov.in/ViewPdf.aspx?Y4xbAdM1Qk3LVYO8KZLbg0TRB/mCKrGKQNGqrHViKeU=",
       "action_url": "https://upsssc.gov.in//AllNotifications.aspx",
       "extracted_data": {
@@ -213492,18 +213952,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-12-11 11:02:39",
       "qualification_level": "Graduate",
       "sector": "Central Govt",
-      "state": "Uttar Pradesh",
-      "created_at": "2026-12-10 12:00:22"
+      "state": "Uttar Pradesh"
     },
     {
-      "id": 353,
+      "id": 11489,
       "source_portal": "Rajasthan Staff Selection Board (RSSB)",
       "source_url": "https://rssb.rajasthan.gov.in/",
       "title": "Rajasthan RSSB 10+2 Senior Secondary CET Syllabus 2026",
       "category": "SYLLABUS",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://www.india.gov.in/",
       "action_url": "https://sso.rajasthan.gov.in/",
       "extracted_data": {
@@ -213514,18 +213974,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-12-11 11:02:39",
       "qualification_level": "12th Pass",
       "sector": "Banking",
-      "state": "Rajasthan",
-      "created_at": "2026-12-10 12:00:22"
+      "state": "Rajasthan"
     },
     {
-      "id": 352,
+      "id": 11488,
       "source_portal": "Uttar Pradesh Subordinate Service Selection Commission (UPSSSC)",
       "source_url": "http://upsssc.gov.in/Default.aspx",
       "title": "UPSSSC Pharmacist Ayurvedic 2024 Syllabus",
       "category": "SYLLABUS",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://upsssc.gov.in/ViewPdf.aspx?o3zvZdcK2dQwmfnZQx07jiRfeUEF/gbivozqXZZS/SA=",
       "action_url": "https://bit.ly/3pA3Wgj",
       "extracted_data": {
@@ -213536,1118 +213996,1118 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-12-11 11:02:39",
       "qualification_level": "Medical / Nursing",
       "sector": "Central Govt",
-      "state": "Uttar Pradesh",
-      "created_at": "2026-12-10 12:00:22"
+      "state": "Uttar Pradesh"
     },
     {
-      "id": 351,
+      "id": 11487,
       "source_portal": "UPSC (Union Public Service Commission)",
       "source_url": "https://upsconline.gov.in/upsc/OTRP/",
       "title": "UPSC Civil Services Mains 2026 Written Result & Interview Schedule",
       "category": "RESULT",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://upsconline.gov.in/upsc/OTRP/",
       "action_url": "https://upsconline.nic.in/",
       "extracted_data": {
         "education": "Graduate",
         "last_date": "Active 2026",
-        "registration_url": "",
-        "login_url": ""
+        "registration_url": null,
+        "login_url": null
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-10-10 22:10:00",
       "qualification_level": "Graduate",
       "sector": "Central",
-      "state": "All India",
-      "created_at": "2026-10-10 22:10:00"
+      "state": "All India"
     },
     {
-      "id": 350,
+      "id": 11486,
       "source_portal": "SSC (Staff Selection Commission)",
       "source_url": "https://ssc.gov.in/",
       "title": "SSC CGL 2026 Tier-I Final Marks & Qualifying Cutoff List",
       "category": "RESULT",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://ssc.gov.in/",
       "action_url": "https://ssc.gov.in/",
       "extracted_data": {
         "education": "Graduate",
         "last_date": "Active 2026",
-        "registration_url": "",
-        "login_url": ""
+        "registration_url": null,
+        "login_url": null
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-10-10 22:11:00",
       "qualification_level": "Graduate",
       "sector": "Central",
-      "state": "All India",
-      "created_at": "2026-10-10 22:11:00"
+      "state": "All India"
     },
     {
-      "id": 349,
+      "id": 11485,
       "source_portal": "Railway RRB Central",
       "source_url": "https://www.rrcjaipur.in/",
       "title": "RRB Technician Grade I & III CEN 02/2025 Document Verification Result 2026",
       "category": "RESULT",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://www.rrcjaipur.in/",
       "action_url": "https://cdn.digialm.com/EForms/configuredHtml/33166/102294/login.html",
       "extracted_data": {
         "education": "10th/12th/Graduate",
         "last_date": "Active 2026",
-        "registration_url": "",
-        "login_url": ""
+        "registration_url": null,
+        "login_url": null
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-10-10 22:12:00",
       "qualification_level": "10th/12th/Graduate",
       "sector": "Railway",
-      "state": "All India",
-      "created_at": "2026-10-10 22:12:00"
+      "state": "All India"
     },
     {
-      "id": 348,
+      "id": 11484,
       "source_portal": "IBPS (Banking Personnel Selection)",
       "source_url": "https://www.ibps.in/index.php/management-trainees/",
       "title": "IBPS PO / MT CRP-XVI Prelims Scorecard & Cutoff Marks 2026",
       "category": "RESULT",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://www.ibps.in/index.php/management-trainees/",
       "action_url": "https://ibpsonline.ibps.in/",
       "extracted_data": {
         "education": "Graduate",
         "last_date": "Active 2026",
-        "registration_url": "",
-        "login_url": ""
+        "registration_url": null,
+        "login_url": null
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-10-10 22:13:00",
       "qualification_level": "Graduate",
       "sector": "Bank",
-      "state": "All India",
-      "created_at": "2026-10-10 22:13:00"
+      "state": "All India"
     },
     {
-      "id": 347,
+      "id": 11483,
       "source_portal": "UPPSC (Uttar Pradesh PSC)",
       "source_url": "https://uppsc.up.nic.in/CandidatePages/Notifications.aspx",
       "title": "UPPSC Combined State / Upper Subordinate (PCS) 2026 Prelims Result",
       "category": "RESULT",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://uppsc.up.nic.in/CandidatePages/Notifications.aspx",
       "action_url": "https://otr.pariksha.nic.in/",
       "extracted_data": {
         "education": "Graduate",
         "last_date": "Active 2026",
-        "registration_url": "",
-        "login_url": ""
+        "registration_url": null,
+        "login_url": null
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-10-10 22:14:00",
       "qualification_level": "Graduate",
       "sector": "State",
-      "state": "Uttar Pradesh",
-      "created_at": "2026-10-10 22:14:00"
+      "state": "Uttar Pradesh"
     },
     {
-      "id": 346,
+      "id": 11482,
       "source_portal": "HSSC (Haryana Staff Selection)",
       "source_url": "https://hssc.gov.in/result",
       "title": "HSSC Haryana Police Constable GD 2026 Physical Screening Test (PST) Result",
       "category": "RESULT",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://hssc.gov.in/result",
       "action_url": "https://hssc.gov.in/applyOnline",
       "extracted_data": {
         "education": "12th",
         "last_date": "Active 2026",
-        "registration_url": "",
-        "login_url": ""
+        "registration_url": null,
+        "login_url": null
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-10-10 22:15:00",
       "qualification_level": "12th",
       "sector": "Police",
-      "state": "Haryana",
-      "created_at": "2026-10-10 22:15:00"
+      "state": "Haryana"
     },
     {
-      "id": 345,
+      "id": 11481,
       "source_portal": "DSSSB (Delhi Selection Board)",
       "source_url": "https://dsssbonline.nic.in/",
       "title": "DSSSB Nursing Officer, Pharmacist & LDC Result Notice 2026",
       "category": "RESULT",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://dsssbonline.nic.in/",
       "action_url": "https://dsssbonline.nic.in/",
       "extracted_data": {
         "education": "12th/Graduate",
         "last_date": "Active 2026",
-        "registration_url": "",
-        "login_url": ""
+        "registration_url": null,
+        "login_url": null
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-10-10 22:16:00",
       "qualification_level": "12th/Graduate",
       "sector": "State",
-      "state": "Delhi",
-      "created_at": "2026-10-10 22:16:00"
+      "state": "Delhi"
     },
     {
-      "id": 344,
+      "id": 11480,
       "source_portal": "SBI (State Bank of India Careers)",
       "source_url": "https://sbi.bank.in/web/careers/recruitment-results-archive",
       "title": "SBI Clerk (Junior Associates) Final Waitlist & Scorecard 2026",
       "category": "RESULT",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://sbi.bank.in/web/careers/recruitment-results-archive",
       "action_url": "https://ibpsonline.ibps.in/",
       "extracted_data": {
         "education": "Graduate",
         "last_date": "Active 2026",
-        "registration_url": "",
-        "login_url": ""
+        "registration_url": null,
+        "login_url": null
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-10-10 22:17:00",
       "qualification_level": "Graduate",
       "sector": "Bank",
-      "state": "All India",
-      "created_at": "2026-10-10 22:17:00"
+      "state": "All India"
     },
     {
-      "id": 343,
+      "id": 11479,
       "source_portal": "SSC (Staff Selection Commission)",
       "source_url": "https://ssc.gov.in/",
       "title": "SSC MTS & Havaldar (CBIC & CBN) 2026 Tier-I E-Admit Card & City Intimation",
       "category": "ADMIT_CARD",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://ssc.gov.in/",
       "action_url": "https://ssc.gov.in/",
       "extracted_data": {
         "education": "12th",
         "last_date": "Active 2026",
-        "registration_url": "",
-        "login_url": ""
+        "registration_url": null,
+        "login_url": null
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-10-10 22:18:00",
       "qualification_level": "12th",
       "sector": "Central",
-      "state": "All India",
-      "created_at": "2026-10-10 22:18:00"
+      "state": "All India"
     },
     {
-      "id": 342,
+      "id": 11478,
       "source_portal": "UPSC (Union Public Service Commission)",
       "source_url": "https://upsconline.gov.in/upsc/OTRP/",
       "title": "UPSC Engineering Services (ESE) Mains 2026 E-Admit Card Out",
       "category": "ADMIT_CARD",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://upsconline.gov.in/upsc/OTRP/",
       "action_url": "https://upsconline.gov.in/eadmitcard/",
       "extracted_data": {
         "education": "Graduate",
         "last_date": "Active 2026",
-        "registration_url": "",
-        "login_url": ""
+        "registration_url": null,
+        "login_url": null
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-10-10 22:19:00",
       "qualification_level": "Graduate",
       "sector": "Central",
-      "state": "All India",
-      "created_at": "2026-10-10 22:19:00"
+      "state": "All India"
     },
     {
-      "id": 341,
+      "id": 11477,
       "source_portal": "Railway RRB Central",
       "source_url": "https://www.rrcjaipur.in/",
       "title": "RRB RPF Sub-Inspector & Constable PET/PMT Hall Ticket 2026",
       "category": "ADMIT_CARD",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://www.rrcjaipur.in/",
       "action_url": "https://cdn.digialm.com/EForms/configuredHtml/33166/102294/login.html",
       "extracted_data": {
         "education": "10th/12th/Graduate",
         "last_date": "Active 2026",
-        "registration_url": "",
-        "login_url": ""
+        "registration_url": null,
+        "login_url": null
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-10-10 22:20:00",
       "qualification_level": "10th/12th/Graduate",
       "sector": "Railway",
-      "state": "All India",
-      "created_at": "2026-10-10 22:20:00"
+      "state": "All India"
     },
     {
-      "id": 340,
+      "id": 11476,
       "source_portal": "IBPS (Banking Personnel Selection)",
       "source_url": "https://www.ibps.in/index.php/clerical-cadre/",
       "title": "IBPS Clerk CRP-XVI Mains Call Letter 2026 Download",
       "category": "ADMIT_CARD",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://www.ibps.in/index.php/clerical-cadre/",
       "action_url": "https://ibpsonline.ibps.in/",
       "extracted_data": {
         "education": "Graduate",
         "last_date": "Active 2026",
-        "registration_url": "",
-        "login_url": ""
+        "registration_url": null,
+        "login_url": null
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-10-10 22:21:00",
       "qualification_level": "Graduate",
       "sector": "Bank",
-      "state": "All India",
-      "created_at": "2026-10-10 22:21:00"
+      "state": "All India"
     },
     {
-      "id": 339,
+      "id": 11475,
       "source_portal": "UP Police Recruitment Board (UPPRPB)",
       "source_url": "https://uppbpb.gov.in/",
       "title": "UP Police Sub-Inspector (Confidential) & ASI Typing Test Admit Card 2026",
       "category": "ADMIT_CARD",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://uppbpb.gov.in/",
       "action_url": "https://uppbpb.gov.in/Home/DirectRecruitment",
       "extracted_data": {
         "education": "12th",
         "last_date": "Active 2026",
-        "registration_url": "",
-        "login_url": ""
+        "registration_url": null,
+        "login_url": null
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-10-10 22:22:00",
       "qualification_level": "12th",
       "sector": "Police",
-      "state": "Uttar Pradesh",
-      "created_at": "2026-10-10 22:22:00"
+      "state": "Uttar Pradesh"
     },
     {
-      "id": 338,
+      "id": 11474,
       "source_portal": "RPSC (Rajasthan PSC)",
       "source_url": "https://sso.rajasthan.gov.in/signin",
       "title": "RPSC RAS / RTS Combined Competitive Prelims 2026 Exam City & Admit Card",
       "category": "ADMIT_CARD",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://sso.rajasthan.gov.in/signin",
       "action_url": "https://rpsc.rajasthan.gov.in/admitcardnew",
       "extracted_data": {
         "education": "Graduate",
         "last_date": "Active 2026",
-        "registration_url": "",
-        "login_url": ""
+        "registration_url": null,
+        "login_url": null
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-10-10 22:23:00",
       "qualification_level": "Graduate",
       "sector": "State",
-      "state": "Rajasthan",
-      "created_at": "2026-10-10 22:23:00"
+      "state": "Rajasthan"
     },
     {
-      "id": 337,
+      "id": 11473,
       "source_portal": "NTA (National Testing Agency)",
       "source_url": "https://nta.ac.in/NoticeBoardArchive",
       "title": "NTA CSIR UGC NET October 2026 Session City Intimation & Admit Card",
       "category": "ADMIT_CARD",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://nta.ac.in/NoticeBoardArchive",
       "action_url": "https://csirnet.nta.ac.in/",
       "extracted_data": {
         "education": "Post Graduate",
         "last_date": "Active 2026",
-        "registration_url": "",
-        "login_url": ""
+        "registration_url": null,
+        "login_url": null
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-10-10 22:24:00",
       "qualification_level": "Post Graduate",
       "sector": "Teaching",
-      "state": "All India",
-      "created_at": "2026-10-10 22:24:00"
+      "state": "All India"
     },
     {
-      "id": 336,
+      "id": 11472,
       "source_portal": "UPSC (Union Public Service Commission)",
       "source_url": "https://upsconline.gov.in/upsc/OTRP/",
       "title": "UPSC Combined Medical Services (CMS) & IES/ISS Examination 2026 Online Form",
       "category": "LATEST_JOB",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://upsconline.gov.in/upsc/OTRP/",
       "action_url": "https://upsconline.gov.in/upsc/OTRP/",
       "extracted_data": {
         "education": "Graduate",
         "last_date": "Active 2026",
-        "registration_url": "",
-        "login_url": ""
+        "registration_url": null,
+        "login_url": null
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-10-10 22:25:00",
       "qualification_level": "Graduate",
       "sector": "Central",
-      "state": "All India",
-      "created_at": "2026-10-10 22:25:00"
+      "state": "All India"
     },
     {
-      "id": 335,
+      "id": 11471,
       "source_portal": "SSC (Staff Selection Commission)",
       "source_url": "https://ssc.gov.in/",
       "title": "SSC Junior Engineer (Civil, Mechanical, Electrical) JE 2026 Online Form",
       "category": "LATEST_JOB",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://ssc.gov.in/",
       "action_url": "https://ssc.gov.in/",
       "extracted_data": {
         "education": "Diploma/Graduate",
         "last_date": "Active 2026",
-        "registration_url": "",
-        "login_url": ""
+        "registration_url": null,
+        "login_url": null
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-10-10 22:26:00",
       "qualification_level": "Diploma/Graduate",
       "sector": "Central",
-      "state": "All India",
-      "created_at": "2026-10-10 22:26:00"
+      "state": "All India"
     },
     {
-      "id": 334,
+      "id": 11470,
       "source_portal": "Railway RRB Central",
       "source_url": "https://www.rrcjaipur.in/",
       "title": "Railway RRB Group D (Level-1 Track Maintainer & Pointsman) CEN 09/2026 Online Form",
       "category": "LATEST_JOB",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://www.rrcjaipur.in/",
       "action_url": "https://cdn.digialm.com/EForms/configuredHtml/33166/102294/Index.html",
       "extracted_data": {
         "education": "10th/12th/Graduate",
         "last_date": "Active 2026",
-        "registration_url": "",
-        "login_url": ""
+        "registration_url": null,
+        "login_url": null
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-10-10 22:27:00",
       "qualification_level": "10th/12th/Graduate",
       "sector": "Railway",
-      "state": "All India",
-      "created_at": "2026-10-10 22:27:00"
+      "state": "All India"
     },
     {
-      "id": 333,
+      "id": 11469,
       "source_portal": "IBPS (Banking Personnel Selection)",
       "source_url": "https://www.ibps.in/index.php/recruitment/",
       "title": "IBPS Specialist Officer (CRP SPL-XVI) IT, Agriculture & Law Officer Online Form 2026",
       "category": "LATEST_JOB",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://www.ibps.in/index.php/recruitment/",
       "action_url": "https://ibpsonline.ibps.in/",
       "extracted_data": {
         "education": "Graduate",
         "last_date": "Active 2026",
-        "registration_url": "",
-        "login_url": ""
+        "registration_url": null,
+        "login_url": null
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-10-10 22:28:00",
       "qualification_level": "Graduate",
       "sector": "Bank",
-      "state": "All India",
-      "created_at": "2026-10-10 22:28:00"
+      "state": "All India"
     },
     {
-      "id": 332,
+      "id": 11468,
       "source_portal": "SBI (State Bank of India Careers)",
       "source_url": "https://sbi.bank.in/web/careers/current-openings",
       "title": "SBI Specialist Cadre Officers (SCO) & Assistant Manager System 2026 Online Form",
       "category": "LATEST_JOB",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://sbi.bank.in/web/careers/current-openings",
       "action_url": "https://sbi.bank.in/web/careers/current-openings",
       "extracted_data": {
         "education": "Graduate",
         "last_date": "Active 2026",
-        "registration_url": "",
-        "login_url": ""
+        "registration_url": null,
+        "login_url": null
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-10-10 22:29:00",
       "qualification_level": "Graduate",
       "sector": "Bank",
-      "state": "All India",
-      "created_at": "2026-10-10 22:29:00"
+      "state": "All India"
     },
     {
-      "id": 331,
+      "id": 11467,
       "source_portal": "UPPSC (Uttar Pradesh PSC)",
       "source_url": "https://uppsc.up.nic.in/CandidatePages/Notifications.aspx",
       "title": "UPPSC Review Officer (RO) / Assistant Review Officer (ARO) 2026 Online Form",
       "category": "LATEST_JOB",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://uppsc.up.nic.in/CandidatePages/Notifications.aspx",
       "action_url": "https://otr.pariksha.nic.in/",
       "extracted_data": {
         "education": "Graduate",
         "last_date": "Active 2026",
-        "registration_url": "",
-        "login_url": ""
+        "registration_url": null,
+        "login_url": null
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-10-10 22:30:00",
       "qualification_level": "Graduate",
       "sector": "State",
-      "state": "Uttar Pradesh",
-      "created_at": "2026-10-10 22:30:00"
+      "state": "Uttar Pradesh"
     },
     {
-      "id": 330,
+      "id": 11466,
       "source_portal": "DSSSB (Delhi Selection Board)",
       "source_url": "https://dsssbonline.nic.in/",
       "title": "DSSSB Delhi TGT, PRT, Assistant Teacher & Patwari Recruitment 2026 (5,118 Posts)",
       "category": "LATEST_JOB",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://dsssbonline.nic.in/",
       "action_url": "https://dsssbonline.nic.in/",
       "extracted_data": {
         "education": "12th/Graduate",
         "last_date": "Active 2026",
-        "registration_url": "",
-        "login_url": ""
+        "registration_url": null,
+        "login_url": null
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-10-10 22:31:00",
       "qualification_level": "12th/Graduate",
       "sector": "Teaching",
-      "state": "Delhi",
-      "created_at": "2026-10-10 22:31:00"
+      "state": "Delhi"
     },
     {
-      "id": 329,
+      "id": 11465,
       "source_portal": "SSC (Staff Selection Commission)",
       "source_url": "https://ssc.gov.in/",
       "title": "SSC CHSL 2026 Tier-I Final Answer Key & Question Paper Response Sheet",
       "category": "ANSWER_KEY",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://ssc.gov.in/",
       "action_url": "https://ssc.gov.in/",
       "extracted_data": {
         "education": "12th",
         "last_date": "Active 2026",
-        "registration_url": "",
-        "login_url": ""
+        "registration_url": null,
+        "login_url": null
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-10-10 22:32:00",
       "qualification_level": "12th",
       "sector": "Central",
-      "state": "All India",
-      "created_at": "2026-10-10 22:32:00"
+      "state": "All India"
     },
     {
-      "id": 328,
+      "id": 11464,
       "source_portal": "Railway RRB Central",
       "source_url": "https://www.rrcjaipur.in/",
       "title": "RRB Group D & NTPC 2026 Revised CBT Exam Pattern & Official Syllabus PDF",
       "category": "SYLLABUS",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://www.rrcjaipur.in/",
       "action_url": "https://rrcjaipur.in/storeWebFiles/1006_11602307.PDF",
       "extracted_data": {
         "education": "10th/12th/Graduate",
         "last_date": "Active 2026",
-        "registration_url": "",
-        "login_url": ""
+        "registration_url": null,
+        "login_url": null
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-10-10 22:33:00",
       "qualification_level": "10th/12th/Graduate",
       "sector": "Railway",
-      "state": "All India",
-      "created_at": "2026-10-10 22:33:00"
+      "state": "All India"
     },
     {
-      "id": 327,
+      "id": 11463,
       "source_portal": "NTA (National Testing Agency)",
       "source_url": "https://nta.ac.in/NoticeBoardArchive",
       "title": "NTA JEE Main 2027 Session-I Online Application Form & Information Bulletin",
       "category": "ADMISSION",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://nta.ac.in/NoticeBoardArchive",
       "action_url": "https://jeemain.nta.nic.in/",
       "extracted_data": {
         "education": "12th",
         "last_date": "Active 2026",
-        "registration_url": "",
-        "login_url": ""
+        "registration_url": null,
+        "login_url": null
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-10-10 22:34:00",
       "qualification_level": "12th",
       "sector": "Central",
-      "state": "All India",
-      "created_at": "2026-10-10 22:34:00"
+      "state": "All India"
     },
     {
-      "id": 326,
+      "id": 11462,
       "source_portal": "BPSC (Bihar Public Service Commission)",
       "source_url": "https://bpsc.bihar.gov.in/",
       "title": "BPSC 72nd Combined Competitive Examination (CCE) 2026 Notification (1,280 Posts)",
       "category": "LATEST_JOB",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://bpsc.bihar.gov.in/",
       "action_url": "https://onlinebpsc.bihar.gov.in/",
       "extracted_data": {
         "education": "Graduate",
         "last_date": "Active 2026",
-        "registration_url": "",
-        "login_url": ""
+        "registration_url": null,
+        "login_url": null
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-10-10 22:35:00",
       "qualification_level": "Graduate",
       "sector": "State",
-      "state": "Bihar",
-      "created_at": "2026-10-10 22:35:00"
+      "state": "Bihar"
     },
     {
-      "id": 325,
+      "id": 11461,
       "source_portal": "SSC (Staff Selection Commission)",
       "source_url": "https://ssc.gov.in/",
       "title": "SSC Constable GD in CAPFs, SSF, Rifleman (GD) in Assam Rifles 2027 Notification (39,481 Posts)",
       "category": "LATEST_JOB",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://ssc.gov.in/",
       "action_url": "https://ssc.gov.in/",
       "extracted_data": {
         "education": "10th",
         "last_date": "Active 2026",
-        "registration_url": "",
-        "login_url": ""
+        "registration_url": null,
+        "login_url": null
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-10-10 22:36:00",
       "qualification_level": "10th",
       "sector": "Defence",
-      "state": "All India",
-      "created_at": "2026-10-10 22:36:00"
+      "state": "All India"
     },
     {
-      "id": 324,
+      "id": 11460,
       "source_portal": "UPSC (Union Public Service Commission)",
       "source_url": "https://upsconline.gov.in/",
       "title": "UPSC NDA & NA (II) 2026 Written Examination Result with Name & Roll Number",
       "category": "RESULT",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://upsconline.gov.in/upsc/OTRP/",
       "action_url": "https://upsconline.nic.in/",
       "extracted_data": {
         "education": "Graduate",
         "last_date": "Active 2026",
-        "registration_url": "",
-        "login_url": ""
+        "registration_url": null,
+        "login_url": null
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-10-10 22:37:00",
       "qualification_level": "Graduate",
       "sector": "Central",
-      "state": "All India",
-      "created_at": "2026-10-10 22:37:00"
+      "state": "All India"
     },
     {
-      "id": 323,
+      "id": 11459,
       "source_portal": "Railway RRB Central",
       "source_url": "https://www.rrcjaipur.in/",
       "title": "Railway RRB Paramedical Categories CEN 04/2026 CBT Exam City & E-Call Letter",
       "category": "ADMIT_CARD",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://rrcjaipur.in/storeWebFiles/1006_11602307.PDF",
       "action_url": "https://cdn.digialm.com/EForms/configuredHtml/33166/102294/login.html",
       "extracted_data": {
         "education": "10th/12th/Graduate",
         "last_date": "Active 2026",
-        "registration_url": "",
-        "login_url": ""
+        "registration_url": null,
+        "login_url": null
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-10-10 22:38:00",
       "qualification_level": "10th/12th/Graduate",
       "sector": "Railway",
-      "state": "All India",
-      "created_at": "2026-10-10 22:38:00"
+      "state": "All India"
     },
     {
-      "id": 322,
+      "id": 11458,
       "source_portal": "UPSSSC (Uttar Pradesh Subordinate Services)",
       "source_url": "https://upsssc.gov.in/",
       "title": "UPSSSC Rajasva Lekhpal & Junior Assistant Mains 2026 Shortlisting Cutoff & Result",
       "category": "RESULT",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://upsssc.gov.in/View_Notices.aspx",
       "action_url": "https://upsssc.gov.in/ResultsDire.aspx",
       "extracted_data": {
         "education": "Graduate",
         "last_date": "Active 2026",
-        "registration_url": "",
-        "login_url": ""
+        "registration_url": null,
+        "login_url": null
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-10-10 22:39:00",
       "qualification_level": "Graduate",
       "sector": "State",
-      "state": "Uttar Pradesh",
-      "created_at": "2026-10-10 22:39:00"
+      "state": "Uttar Pradesh"
     },
     {
-      "id": 321,
+      "id": 11457,
       "source_portal": "IBPS (Banking Personnel Selection)",
       "source_url": "https://www.ibps.in/",
       "title": "IBPS RRB XV Office Assistant & Officer Scale-I, II, III Mains Admit Card 2026",
       "category": "ADMIT_CARD",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://www.ibps.in/wp-content/uploads/IMPORTANT-NOTICE_Edit_Window_RRBs.pdf",
       "action_url": "https://ibpsonline.ibps.in/",
       "extracted_data": {
         "education": "Graduate",
         "last_date": "Active 2026",
-        "registration_url": "",
-        "login_url": ""
+        "registration_url": null,
+        "login_url": null
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-10-10 22:40:00",
       "qualification_level": "Graduate",
       "sector": "Bank",
-      "state": "All India",
-      "created_at": "2026-10-10 22:40:00"
+      "state": "All India"
     },
     {
-      "id": 320,
+      "id": 11456,
       "source_portal": "MPESB (MP Employees Selection Board)",
       "source_url": "https://esb.mp.gov.in/e_default.html",
       "title": "MPESB Madhya Pradesh Primary School Teacher Eligibility Test (MP TET Varg-3) 2026 Online Form",
       "category": "LATEST_JOB",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://esb.mp.gov.in/Rulebooks/RB_2026/MSPSTET_2026_RuleBookforTeachers_17082026.pdf",
       "action_url": "https://esb.mp.gov.in/e_default.html",
       "extracted_data": {
         "education": "12th/Graduate",
         "last_date": "Active 2026",
-        "registration_url": "",
-        "login_url": ""
+        "registration_url": null,
+        "login_url": null
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-10-10 22:41:00",
       "qualification_level": "12th/Graduate",
       "sector": "State",
-      "state": "Madhya Pradesh",
-      "created_at": "2026-10-10 22:41:00"
+      "state": "Madhya Pradesh"
     },
     {
-      "id": 319,
+      "id": 11455,
       "source_portal": "RPSC (Rajasthan PSC)",
       "source_url": "https://rpsc.rajasthan.gov.in/",
       "title": "RPSC Senior Teacher (Grade-II) Secondary Education 2026 Answer Key & Objection Link",
       "category": "ANSWER_KEY",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://rpsc.rajasthan.gov.in/answerkeys",
       "action_url": "https://sso.rajasthan.gov.in/signin",
       "extracted_data": {
         "education": "Graduate",
         "last_date": "Active 2026",
-        "registration_url": "",
-        "login_url": ""
+        "registration_url": null,
+        "login_url": null
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-10-10 22:42:00",
       "qualification_level": "Graduate",
       "sector": "Teaching",
-      "state": "Rajasthan",
-      "created_at": "2026-10-10 22:42:00"
+      "state": "Rajasthan"
     },
     {
-      "id": 318,
+      "id": 11454,
       "source_portal": "RBI (Reserve Bank of India)",
       "source_url": "https://opportunities.rbi.org.in/Scripts/Vacancies.aspx",
       "title": "RBI Grade B Officers (DR) General, DEPR & DSIM Phase-II Admit Card & Phase-I Scorecard 2026",
       "category": "ADMIT_CARD",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://opportunities.rbi.org.in/Scripts/Results.aspx",
       "action_url": "https://ibpsonline.ibps.in/",
       "extracted_data": {
         "education": "Graduate",
         "last_date": "Active 2026",
-        "registration_url": "",
-        "login_url": ""
+        "registration_url": null,
+        "login_url": null
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-10-10 22:43:00",
       "qualification_level": "Graduate",
       "sector": "Banking",
-      "state": "All India",
-      "created_at": "2026-10-10 22:43:00"
+      "state": "All India"
     },
     {
-      "id": 317,
+      "id": 11453,
       "source_portal": "NTA (National Testing Agency)",
       "source_url": "https://nta.ac.in/",
       "title": "NTA UGC NET December 2026 Cycle Online Registration & Information Bulletin",
       "category": "ADMISSION",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://nta.ac.in/NoticeBoardArchive",
       "action_url": "https://ugcnet.nta.ac.in/",
       "extracted_data": {
         "education": "Post Graduate",
         "last_date": "Active 2026",
-        "registration_url": "",
-        "login_url": ""
+        "registration_url": null,
+        "login_url": null
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-10-10 22:44:00",
       "qualification_level": "Post Graduate",
       "sector": "Teaching",
-      "state": "All India",
-      "created_at": "2026-10-10 22:44:00"
+      "state": "All India"
     },
     {
-      "id": 316,
+      "id": 11452,
       "source_portal": "ISRO (Indian Space Research Organisation)",
       "source_url": "https://www.isro.gov.in/Careers.html",
       "title": "ISRO Scientist / Engineer 'SC' (Electronics, Mechanical, Computer Science) Recruitment 2026",
       "category": "LATEST_JOB",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://www.isro.gov.in/Careers.html",
       "action_url": "https://www.isro.gov.in/Careers.html",
       "extracted_data": {
         "education": "Graduate",
         "last_date": "Active 2026",
-        "registration_url": "",
-        "login_url": ""
+        "registration_url": null,
+        "login_url": null
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-10-10 22:45:00",
       "qualification_level": "Graduate",
       "sector": "PSU",
-      "state": "All India",
-      "created_at": "2026-10-10 22:45:00"
+      "state": "All India"
     },
     {
-      "id": 315,
+      "id": 11451,
       "source_portal": "DRDO CEPTAM (Defence R&D Organisation)",
       "source_url": "https://www.drdo.gov.in/drdo/",
       "title": "DRDO CEPTAM-11 Senior Technical Assistant-B (STA-B) & Technician-A Online Form 2026",
       "category": "LATEST_JOB",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://www.drdo.gov.in/drdo/sites/default/files/vacancy/CEPTAM-11_AdvtEnglish.pdf",
       "action_url": "https://cdn.digialm.com/EForms/configuredHtml/1258/96576/login.html",
       "extracted_data": {
         "education": "10th/12th/Graduate",
         "last_date": "Active 2026",
-        "registration_url": "",
-        "login_url": ""
+        "registration_url": null,
+        "login_url": null
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-10-10 22:46:00",
       "qualification_level": "10th/12th/Graduate",
       "sector": "Defence",
-      "state": "All India",
-      "created_at": "2026-10-10 22:46:00"
+      "state": "All India"
     },
     {
-      "id": 314,
+      "id": 11450,
       "source_portal": "AIIMS New Delhi (All India Institute of Medical Sciences)",
       "source_url": "https://www.aiimsexams.ac.in/",
       "title": "AIIMS NORCET-8 Nursing Officer Recruitment Common Eligibility Test 2026 Result",
       "category": "RESULT",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://www.aiimsexams.ac.in/",
       "action_url": "https://www.aiimsexams.ac.in/",
       "extracted_data": {
         "education": "Graduate",
         "last_date": "Active 2026",
-        "registration_url": "",
-        "login_url": ""
+        "registration_url": null,
+        "login_url": null
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-10-10 22:47:00",
       "qualification_level": "Graduate",
       "sector": "Central",
-      "state": "All India",
-      "created_at": "2026-10-10 22:47:00"
+      "state": "All India"
     },
     {
-      "id": 313,
+      "id": 11449,
       "source_portal": "EPFO (Employees' Provident Fund Organisation)",
       "source_url": "https://upsconline.gov.in/",
       "title": "UPSC EPFO Enforcement Officer (EO/AO) & APFC 2026 E-Admit Card & Exam Instructions",
       "category": "ADMIT_CARD",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://upsconline.gov.in/upsc/OTRP/",
       "action_url": "https://upsconline.gov.in/eadmitcard/",
       "extracted_data": {
         "education": "Graduate",
         "last_date": "Active 2026",
-        "registration_url": "",
-        "login_url": ""
+        "registration_url": null,
+        "login_url": null
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-10-10 22:48:00",
       "qualification_level": "Graduate",
       "sector": "Central",
-      "state": "All India",
-      "created_at": "2026-10-10 22:48:00"
+      "state": "All India"
     },
     {
-      "id": 312,
+      "id": 11448,
       "source_portal": "NABARD (National Bank for Agriculture & Rural Dev)",
       "source_url": "https://www.ibps.in/",
       "title": "NABARD Assistant Manager Grade 'A' (RDBS & Rajbhasha) Prelims Result 2026",
       "category": "RESULT",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://www.ibps.in/wp-content/uploads/Addendum-06.10.pdf",
       "action_url": "https://ibpsonline.ibps.in/",
       "extracted_data": {
         "education": "Graduate",
         "last_date": "Active 2026",
-        "registration_url": "",
-        "login_url": ""
+        "registration_url": null,
+        "login_url": null
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-10-10 22:49:00",
       "qualification_level": "Graduate",
       "sector": "Banking",
-      "state": "All India",
-      "created_at": "2026-10-10 22:49:00"
+      "state": "All India"
     },
     {
-      "id": 311,
+      "id": 11447,
       "source_portal": "LIC (Life Insurance Corporation of India)",
       "source_url": "https://www.ibps.in/",
       "title": "LIC Assistant Administrative Officer (AAO) & ADO 2026 Notification (1,250 Posts)",
       "category": "LATEST_JOB",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://www.ibps.in/wp-content/uploads/Addendum-06.10.pdf",
       "action_url": "https://ibpsonline.ibps.in/",
       "extracted_data": {
         "education": "Graduate",
         "last_date": "Active 2026",
-        "registration_url": "",
-        "login_url": ""
+        "registration_url": null,
+        "login_url": null
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-10-10 22:50:00",
       "qualification_level": "Graduate",
       "sector": "Banking",
-      "state": "All India",
-      "created_at": "2026-10-10 22:50:00"
+      "state": "All India"
     },
     {
-      "id": 310,
+      "id": 11446,
       "source_portal": "CSBC Bihar Police (Central Selection Board of Constables)",
       "source_url": "https://csbc.bihar.gov.in/",
       "title": "Bihar Police Constable (21,391 Posts) Physical Efficiency Test (PET) Admit Card 2026",
       "category": "ADMIT_CARD",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://csbc.bihar.gov.in/",
       "action_url": "https://csbc.bihar.gov.in/",
       "extracted_data": {
         "education": "Graduate",
         "last_date": "Active 2026",
-        "registration_url": "",
-        "login_url": ""
+        "registration_url": null,
+        "login_url": null
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-10-10 22:51:00",
       "qualification_level": "Graduate",
       "sector": "State",
-      "state": "Bihar",
-      "created_at": "2026-10-10 22:51:00"
+      "state": "Bihar"
     },
     {
-      "id": 309,
+      "id": 11445,
       "source_portal": "BPSSC Bihar Police Subordinate Services",
       "source_url": "https://bpssc.bihar.gov.in/",
       "title": "Bihar Police Sub-Inspector (Daroga) Prohibition & Vigilance Mains Result 2026",
       "category": "RESULT",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://bpssc.bihar.gov.in/",
       "action_url": "https://bpssc.bihar.gov.in/",
       "extracted_data": {
         "education": "Graduate",
         "last_date": "Active 2026",
-        "registration_url": "",
-        "login_url": ""
+        "registration_url": null,
+        "login_url": null
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-10-10 22:52:00",
       "qualification_level": "Graduate",
       "sector": "State",
-      "state": "Bihar",
-      "created_at": "2026-10-10 22:52:00"
+      "state": "Bihar"
     },
     {
-      "id": 308,
+      "id": 11444,
       "source_portal": "MPPSC (Madhya Pradesh Public Service Commission)",
       "source_url": "https://esb.mp.gov.in/e_default.html",
       "title": "MPPSC State Service Examination (SSE) 2026 Prelims Answer Key & Objection Link",
       "category": "ANSWER_KEY",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://esb.mp.gov.in/results/RESULT_26/PNST_RES26/PNST_2026_Key_Comm_reports.pdf",
       "action_url": "https://esb.mp.gov.in/results/RESULT_26/PNST_RES26/default_Results.htm",
       "extracted_data": {
         "education": "12th/Graduate",
         "last_date": "Active 2026",
-        "registration_url": "",
-        "login_url": ""
+        "registration_url": null,
+        "login_url": null
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-10-10 22:53:00",
       "qualification_level": "12th/Graduate",
       "sector": "State",
-      "state": "Madhya Pradesh",
-      "created_at": "2026-10-10 22:53:00"
+      "state": "Madhya Pradesh"
     },
     {
-      "id": 307,
+      "id": 11443,
       "source_portal": "UKPSC (Uttarakhand Public Service Commission)",
       "source_url": "https://ukutet.com/",
       "title": "UKPSC Lower PCS (Naib Tehsildar & Deputy Jailor) 2026 Official Notification & Syllabus",
       "category": "SYLLABUS",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://ukutet.com/",
       "action_url": "https://ukutet.com/",
       "extracted_data": {
         "education": "Graduate",
         "last_date": "Active 2026",
-        "registration_url": "",
-        "login_url": ""
+        "registration_url": null,
+        "login_url": null
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-10-10 22:54:00",
       "qualification_level": "Graduate",
       "sector": "State",
-      "state": "All India",
-      "created_at": "2026-10-10 22:54:00"
+      "state": "All India"
     },
     {
-      "id": 306,
+      "id": 11442,
       "source_portal": "Indian Navy (Join Indian Navy)",
       "source_url": "https://careerindianairforce.cdac.in/",
       "title": "Indian Navy Agniveer (SSR / MR) 01/2027 Batch Online Form & Stage-I Exam Date",
       "category": "LATEST_JOB",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://careerindianairforce.cdac.in/",
       "action_url": "https://careerindianairforce.cdac.in/",
       "extracted_data": {
         "education": "10th/12th",
         "last_date": "Active 2026",
-        "registration_url": "",
-        "login_url": ""
+        "registration_url": null,
+        "login_url": null
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-10-10 22:55:00",
       "qualification_level": "10th/12th",
       "sector": "Defence",
-      "state": "All India",
-      "created_at": "2026-10-10 22:55:00"
+      "state": "All India"
     },
     {
-      "id": 305,
+      "id": 11441,
       "source_portal": "Indian Army (Join Indian Army)",
       "source_url": "https://exams.nta.nic.in/rimcee/",
       "title": "Indian Army Technical Entry Scheme (TES-56) & TGC-143 Shortlisted Cutoff & SSB Dates 2026",
       "category": "ADMIT_CARD",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://nta.ac.in/NoticeBoardArchive",
       "action_url": "https://exams.nta.nic.in/sainik-school-society/",
       "extracted_data": {
         "education": "10th/12th",
         "last_date": "Active 2026",
-        "registration_url": "",
-        "login_url": ""
+        "registration_url": null,
+        "login_url": null
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-10-10 22:56:00",
       "qualification_level": "10th/12th",
       "sector": "Defence",
-      "state": "All India",
-      "created_at": "2026-10-10 22:56:00"
+      "state": "All India"
     },
     {
-      "id": 304,
+      "id": 11440,
       "source_portal": "RSMSSB (Rajasthan Staff Selection Board)",
       "source_url": "https://rpsc.rajasthan.gov.in/",
       "title": "Rajasthan RSMSSB Patwari, VDO & Junior Instructor Final Result & Cutoff Marks 2026",
       "category": "RESULT",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://rpsc.rajasthan.gov.in/examdashboard",
       "action_url": "https://sso.rajasthan.gov.in/signin",
       "extracted_data": {
         "education": "Graduate",
         "last_date": "Active 2026",
-        "registration_url": "",
-        "login_url": ""
+        "registration_url": null,
+        "login_url": null
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-10-10 22:57:00",
       "qualification_level": "Graduate",
       "sector": "State",
-      "state": "Rajasthan",
-      "created_at": "2026-10-10 22:57:00"
+      "state": "Rajasthan"
     },
     {
-      "id": 303,
+      "id": 11439,
       "source_portal": "CTET (Central Board of Secondary Education)",
       "source_url": "https://nta.ac.in/",
       "title": "CBSE Central Teacher Eligibility Test (CTET) December 2026 Paper-I & II Exam Syllabus",
       "category": "SYLLABUS",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://nta.ac.in/NoticeBoardArchive",
       "action_url": "https://exams.nta.ac.in/",
       "extracted_data": {
         "education": "12th/Graduate",
         "last_date": "Active 2026",
-        "registration_url": "",
-        "login_url": ""
+        "registration_url": null,
+        "login_url": null
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-10-10 22:58:00",
       "qualification_level": "12th/Graduate",
       "sector": "Teaching",
-      "state": "All India",
-      "created_at": "2026-10-10 22:58:00"
+      "state": "All India"
     },
     {
-      "id": 302,
+      "id": 11438,
       "source_portal": "Delhi High Court (New Delhi)",
       "source_url": "https://delhihighcourt.nic.in/web/recruitment",
       "title": "Delhi High Court Senior Personal Assistant (SPA) & PA Stage-II Skill Test Result 2026",
       "category": "RESULT",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://delhihighcourt.nic.in/files/2026-09/recuritment/stage-2_despatch_rider_result.pdf",
       "action_url": "https://delhihighcourt.nic.in/app/advocate-login",
       "extracted_data": {
         "education": "Graduate",
         "last_date": "Active 2026",
-        "registration_url": "",
-        "login_url": ""
+        "registration_url": null,
+        "login_url": null
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-10-10 22:59:00",
       "qualification_level": "Graduate",
       "sector": "Central",
-      "state": "Delhi",
-      "created_at": "2026-10-10 22:59:00"
+      "state": "Delhi"
     },
     {
-      "id": 301,
+      "id": 11437,
       "source_portal": "Union Public Service Commission (UPSC)",
       "source_url": "https://upsc.gov.in/",
       "title": "UPSC NDA I Exam 2026 Marks",
       "category": "RESULT",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://www.upsc.gov.in/sites/default/files/MksRcdCndts-NDANA-I-2026-Engl-181126.pdf",
       "action_url": "https://upsconline.nic.in/login",
       "extracted_data": {
@@ -214658,18 +215118,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-11-21 19:44:50",
       "qualification_level": "Graduate",
       "sector": "Central",
-      "state": "All India",
-      "created_at": "2026-11-21 19:44:50"
+      "state": "All India"
     },
     {
-      "id": 300,
+      "id": 11436,
       "source_portal": "Uttar Pradesh Public Service Commission UPPSC",
       "source_url": "https://uppsc.up.nic.in/",
       "title": "UPPSC LT Grade Assistant Teacher Music Subject Mains Exam Result",
       "category": "RESULT",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://www.india.gov.in/",
       "action_url": "https://www.india.gov.in/",
       "extracted_data": {
@@ -214680,18 +215140,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-11-21 19:44:50",
       "qualification_level": "Graduate",
       "sector": "State",
-      "state": "Uttar Pradesh",
-      "created_at": "2026-11-21 19:44:50"
+      "state": "Uttar Pradesh"
     },
     {
-      "id": 299,
+      "id": 11435,
       "source_portal": "State Bank of India SBI",
       "source_url": "https://sbi.bank.in/",
       "title": "SBI Junior Associates Clerk Result / Mains Admit Card 2026",
       "category": "RESULT",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://sbi.bank.in/webfiles/uploads/files_2627/08/JA_2026_Detailed_Advt_Eng.pdf",
       "action_url": "https://sbi.bank.in/web/careers/japre-results-2026",
       "extracted_data": {
@@ -214702,18 +215162,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-11-21 19:44:50",
       "qualification_level": "Graduate",
       "sector": "Bank",
-      "state": "All India",
-      "created_at": "2026-11-21 19:44:50"
+      "state": "All India"
     },
     {
-      "id": 298,
+      "id": 11434,
       "source_portal": "Bihar Public Service Commission (BPSC)",
       "source_url": "https://bpsc.bihar.gov.in/",
       "title": "Bihar BPSC Prosecution Officer APO Officer Result 2026",
       "category": "RESULT",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/Results-132026-Prosecution-Officer-Preliminary-Examination_BPSC-20261119-d637of.pdf",
       "action_url": "https://bpsconline.bihar.gov.in/candidate/login",
       "extracted_data": {
@@ -214724,18 +215184,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-12-07 00:13:08",
       "qualification_level": "Graduate",
       "sector": "State",
-      "state": "Bihar",
-      "created_at": "2026-12-07 00:13:08"
+      "state": "Bihar"
     },
     {
-      "id": 297,
+      "id": 11433,
       "source_portal": "Institute of Banking Personnel Selection (IBPS)",
       "source_url": "https://www.ibps.in/",
       "title": "IBPS PO 16th Mains Exam Result 2026",
       "category": "RESULT",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://www.ibps.in/wp-content/uploads/IMPORTANT-NOTICE_Edit_Window_28.07.26.pdf",
       "action_url": "https://ibpsreg.ibps.in/crppoxvijun26/fresta_nov26/login.php?appid=faa539a0e8fbd226743a6f2df8768c59",
       "extracted_data": {
@@ -214746,18 +215206,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-11-21 19:44:50",
       "qualification_level": "Graduate",
       "sector": "Bank",
-      "state": "All India",
-      "created_at": "2026-11-21 19:44:50"
+      "state": "All India"
     },
     {
-      "id": 296,
+      "id": 11432,
       "source_portal": "Uttarakhand Public Service Commission (UKPSC)",
       "source_url": "https://psc.uk.gov.in/",
       "title": "UKPSC Pre Admit Card 2026",
       "category": "ADMIT_CARD",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://www.india.gov.in/",
       "action_url": "https://pscuk.net.in/",
       "extracted_data": {
@@ -214768,18 +215228,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-11-20 18:34:05",
       "qualification_level": "Graduate",
       "sector": "Banking",
-      "state": "Uttarakhand",
-      "created_at": "2026-11-20 18:34:05"
+      "state": "Uttarakhand"
     },
     {
-      "id": 295,
+      "id": 11431,
       "source_portal": "Union Public Service Commission UPSC",
       "source_url": "https://upsc.gov.in/",
       "title": "UPSC Forest Services IFS Mains Admit Card 2026",
       "category": "ADMIT_CARD",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://www.upsc.gov.in/sites/default/files/TT-IFSM-26-Engl-170926.pdf",
       "action_url": "https://upsconline.nic.in/",
       "extracted_data": {
@@ -214790,18 +215250,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-11-20 18:34:05",
       "qualification_level": "Graduate",
       "sector": "Central",
-      "state": "All India",
-      "created_at": "2026-11-20 18:34:05"
+      "state": "All India"
     },
     {
-      "id": 294,
+      "id": 11430,
       "source_portal": "Rajasthan Staff Selection Board RSSB RSMSSB",
       "source_url": "https://www.india.gov.in/",
       "title": "RSSB Teaching Associate Admit Card 2026",
       "category": "ADMIT_CARD",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://www.india.gov.in/",
       "action_url": "https://www.india.gov.in/",
       "extracted_data": {
@@ -214812,18 +215272,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-11-21 18:12:48",
       "qualification_level": "Graduate",
       "sector": "Defence",
-      "state": "Rajasthan",
-      "created_at": "2026-11-21 18:12:48"
+      "state": "Rajasthan"
     },
     {
-      "id": 293,
+      "id": 11429,
       "source_portal": "Staff Selection Commission (SSC)",
       "source_url": "https://cgept.parikshasaarthi.in/candidate/login",
       "title": "Indian Coast Guard Navik / Yantrik CGEPT Admit Card 2026",
       "category": "ADMIT_CARD",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Exams_notice_02112026.pdf",
       "action_url": "https://cgept.parikshasaarthi.in/candidate/login",
       "extracted_data": {
@@ -214834,18 +215294,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-11-21 19:44:50",
       "qualification_level": "10th Pass",
       "sector": "Defence",
-      "state": "All India",
-      "created_at": "2026-11-21 19:44:50"
+      "state": "All India"
     },
     {
-      "id": 292,
+      "id": 11428,
       "source_portal": "Supreme Court of India SCI",
       "source_url": "https://www.sci.gov.in/",
       "title": "Supreme Court of India Junior Court Assistant Admit Card 2026",
       "category": "ADMIT_CARD",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://cdnbbsr.s3waas.gov.in/s3ec0490f1f4972d133619a60c30f3559e/uploads/2026/09/2026093036.pdf",
       "action_url": "https://cdn3.digialm.com/EForms/configuredHtml/32912/100521/login.html",
       "extracted_data": {
@@ -214856,18 +215316,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-11-21 19:44:50",
       "qualification_level": "Graduate",
       "sector": "Judiciary",
-      "state": "All India",
-      "created_at": "2026-11-21 19:44:50"
+      "state": "All India"
     },
     {
-      "id": 291,
+      "id": 11427,
       "source_portal": "Madhya Pradesh Employee Selection Board (MPESB)",
       "source_url": "https://esb.mp.gov.in/e_default.html",
       "title": "MPESB MP Police ASI, Subedar Steno Admit Card 2026",
       "category": "ADMIT_CARD",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://esb.mp.gov.in/Rulebooks/RB_2026/Steno_ASI_2026_Rulebook_17092026.pdf",
       "action_url": "https://esb.mp.gov.in/tacs/tac_2026/SUBEDAR_STENO_ASI_TAC26/default_tac.htm",
       "extracted_data": {
@@ -214878,18 +215338,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-11-21 19:44:50",
       "qualification_level": "12th/Graduate",
       "sector": "State",
-      "state": "Madhya Pradesh",
-      "created_at": "2026-11-21 19:44:50"
+      "state": "Madhya Pradesh"
     },
     {
-      "id": 290,
+      "id": 11426,
       "source_portal": "Uttar Pradesh Education Service Selection Commission (UPESSC)",
       "source_url": "https://upessc.up.gov.in/",
       "title": "UPESSC Assistant Professor Admit Card 2026",
       "category": "ADMIT_CARD",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://upessc.up.gov.in/Notice/ef52-47e9-4a0f-74df-d8d3.pdf",
       "action_url": "https://apply.upessc.org/login",
       "extracted_data": {
@@ -214900,18 +215360,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-11-21 19:44:50",
       "qualification_level": "Graduate",
       "sector": "Teaching",
-      "state": "Uttar Pradesh",
-      "created_at": "2026-11-21 19:44:50"
+      "state": "Uttar Pradesh"
     },
     {
-      "id": 289,
+      "id": 11425,
       "source_portal": "State Bank of India SBI",
       "source_url": "https://sbi.bank.in/",
       "title": "SBI Probationary Officers PO Interview Letter 2026",
       "category": "ADMIT_CARD",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://sbi.bank.in/webfiles/uploads/files_2627/10/SBIPO2026-Main-WTRESULT-15_columns.pdf",
       "action_url": "https://ibpsreg.ibps.in/sbipojun26/oecla_aug26/login.php?appid=9ffa4307ae3a0ea80932c577bade9718",
       "extracted_data": {
@@ -214922,18 +215382,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-11-21 19:44:50",
       "qualification_level": "Graduate",
       "sector": "Bank",
-      "state": "All India",
-      "created_at": "2026-11-21 19:44:50"
+      "state": "All India"
     },
     {
-      "id": 288,
+      "id": 11424,
       "source_portal": "High Court of Madhya Pradesh (MPHC)",
       "source_url": "https://portal.mphc.gov.in/",
       "title": "MP High Court MPHC Assistant Grade III Admit Card 2026",
       "category": "ADMIT_CARD",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "http://%20online%20pre%20exam%20dates%20of%20DC%20AG-III.pdf",
       "action_url": "https://cdn.digialm.com//EForms/configuredHtml/772/101789/login.html",
       "extracted_data": {
@@ -214944,18 +215404,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-11-21 19:44:50",
       "qualification_level": "Graduate",
       "sector": "Judiciary",
-      "state": "Madhya Pradesh",
-      "created_at": "2026-11-21 19:44:50"
+      "state": "Madhya Pradesh"
     },
     {
-      "id": 287,
+      "id": 11423,
       "source_portal": "State Bank of India SBI",
       "source_url": "https://sbi.bank.in/",
       "title": "SBI Junior Associates Clerk Mains Exam Date 2026",
       "category": "ADMIT_CARD",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://sbi.bank.in/webfiles/uploads/files_2627/08/JA_2026_Detailed_Advt_Eng.pdf",
       "action_url": "https://ibpsreg.ibps.in/sbijajul26/oecla_nov26/login.php?appid=2b36e1e3caeb9de9629bb324f39e78e5",
       "extracted_data": {
@@ -214966,18 +215426,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-11-21 19:44:50",
       "qualification_level": "Graduate",
       "sector": "Bank",
-      "state": "All India",
-      "created_at": "2026-11-21 19:44:50"
+      "state": "All India"
     },
     {
-      "id": 286,
+      "id": 11422,
       "source_portal": "Bihar School Examination Board (BSEB)",
       "source_url": "https://biharboardonline.com/",
       "title": "Bihar School Librarian Eligibility Test SLET Admit Card 2026",
       "category": "ADMIT_CARD",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://www.india.gov.in/",
       "action_url": "https://sletregistration.cbrt.co.in/login",
       "extracted_data": {
@@ -214988,18 +215448,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-11-21 19:44:50",
       "qualification_level": "Graduate",
       "sector": "State",
-      "state": "Bihar",
-      "created_at": "2026-11-21 19:44:50"
+      "state": "Bihar"
     },
     {
-      "id": 285,
+      "id": 11421,
       "source_portal": "Border Security Force (BSF)",
       "source_url": "https://rectt.bsf.gov.in/login",
       "title": "BSF Constable Tradesman 2025 CBT Exam Admit Card",
       "category": "ADMIT_CARD",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://d3t79nicn48uzj.cloudfront.net/bsf/custom/1794303046.pdf",
       "action_url": "https://cdn.digialm.com//EForms/configuredHtml/1258/103205/ZgEtN2KGsExrcV0Lqd/login.html",
       "extracted_data": {
@@ -215010,18 +215470,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-11-21 19:44:50",
       "qualification_level": "10th Pass",
       "sector": "Defence",
-      "state": "All India",
-      "created_at": "2026-11-21 19:44:50"
+      "state": "All India"
     },
     {
-      "id": 284,
+      "id": 11420,
       "source_portal": "Rajasthan Staff Selection Board (RSSB)",
       "source_url": "https://rssb.rajasthan.gov.in/",
       "title": "RSSB CET 10+2 Senior Secondary Level 2026 Exam Date",
       "category": "ADMIT_CARD",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://www.india.gov.in/",
       "action_url": "https://www.india.gov.in/",
       "extracted_data": {
@@ -215032,18 +215492,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-11-20 18:34:05",
       "qualification_level": "12th Pass",
       "sector": "Banking",
-      "state": "Rajasthan",
-      "created_at": "2026-11-20 18:34:05"
+      "state": "Rajasthan"
     },
     {
-      "id": 283,
+      "id": 11419,
       "source_portal": "Central Industrial Security Force (CISF)",
       "source_url": "https://cisfrectt.in/",
       "title": "CISF Constable Driver 2024 Exam City Details",
       "category": "ADMIT_CARD",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://cisfrectt.cisf.gov.in/file_open.php?fnm=XQiTcgmO0MzrbAkXDrrEsOd4P_EWiWKd0VxpMe4POVkIrKeUzKCxZIZMj3P6Ofz8XyFuMW3fSVsPwNMgcSVhxpDpbZwExeTfK74KsVJ617g",
       "action_url": "https://cdn.digialm.com//EForms/configuredHtml/1258/103242/y4tDwHLgKSH0m7qEmL/login.html",
       "extracted_data": {
@@ -215054,18 +215514,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-11-21 19:44:50",
       "qualification_level": "10th Pass",
       "sector": "Defence",
-      "state": "Madhya Pradesh",
-      "created_at": "2026-11-21 19:44:50"
+      "state": "Madhya Pradesh"
     },
     {
-      "id": 282,
+      "id": 11418,
       "source_portal": "Central Industrial Security Force (CISF)",
       "source_url": "https://cisfrectt.cisf.gov.in/",
       "title": "CISF Constable Tradesman 2024 Exam City Details",
       "category": "ADMIT_CARD",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://cisfrectt.cisf.gov.in/file_open.php?fnm=XQiTcgmO0MzrbAkXDrrEsOd4P_EWiWKd0VxpMe4POVkIrKeUzKCxZIZMj3P6Ofz8XyFuMW3fSVsPwNMgcSVhxpDpbZwExeTfK74KsVJ617g",
       "action_url": "https://cdn.digialm.com//EForms/configuredHtml/1258/103242/y4tDwHLgKSH0m7qEmL/login.html",
       "extracted_data": {
@@ -215076,18 +215536,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-11-21 19:44:50",
       "qualification_level": "10th Pass",
       "sector": "Defence",
-      "state": "All India",
-      "created_at": "2026-11-21 19:44:50"
+      "state": "All India"
     },
     {
-      "id": 281,
+      "id": 11417,
       "source_portal": "Central Industrial Security Force (CISF)",
       "source_url": "https://cisfrectt.in/",
       "title": "CISF Constable / Fire Exam City Details 2026",
       "category": "ADMIT_CARD",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://www.india.gov.in/",
       "action_url": "https://cdn.digialm.com//EForms/configuredHtml/1258/103242/y4tDwHLgKSH0m7qEmL/login.html",
       "extracted_data": {
@@ -215098,18 +215558,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-11-21 19:44:50",
       "qualification_level": "10th Pass",
       "sector": "Defence",
-      "state": "All India",
-      "created_at": "2026-11-21 19:44:50"
+      "state": "All India"
     },
     {
-      "id": 280,
+      "id": 11416,
       "source_portal": "Union Public Service Commission UPSC",
       "source_url": "https://upsc.gov.in/",
       "title": "UPSC Civil Services IAS 2026 Interview Schedule",
       "category": "ADMIT_CARD",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://www.upsc.gov.in/sites/default/files/TT-IFSM-26-Engl-170926.pdf",
       "action_url": "https://upsconline.nic.in/",
       "extracted_data": {
@@ -215120,18 +215580,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-11-21 19:44:50",
       "qualification_level": "Graduate",
       "sector": "Central",
-      "state": "All India",
-      "created_at": "2026-11-21 19:44:50"
+      "state": "All India"
     },
     {
-      "id": 279,
+      "id": 11415,
       "source_portal": "Railway Recruitment Boards (RRB)",
       "source_url": "https://indianrailways.gov.in/",
       "title": "Railway NTPC 10+2 UG CBTST Exam City Details CEN 07/2025",
       "category": "ADMIT_CARD",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://rrbahmedabad.gov.in/wp-content/uploads/2025/10/NOTICE-REGARDING-REVISED-TENTATIVE-SCHEDULE-OF-CBT-1-CEN-07-2025-NTPC-UG.pdf",
       "action_url": "https://rrb.digialm.com/EForms/configuredHtml/33128/100181/login.html",
       "extracted_data": {
@@ -215142,18 +215602,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-11-21 19:44:50",
       "qualification_level": "10th/12th/Graduate",
       "sector": "Railway",
-      "state": "All India",
-      "created_at": "2026-11-21 19:44:50"
+      "state": "All India"
     },
     {
-      "id": 278,
+      "id": 11414,
       "source_portal": "National Testing Agency (NTA)",
       "source_url": "https://exams.nta.nic.in/",
       "title": "NTA RIMCEE 2027 Class 8th Admissions Admit Card 2026",
       "category": "ADMIT_CARD",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://cdnbbsr.s3waas.gov.in/s388a839f2f6f1427879fc33ee4acf4f66/uploads/2026/11/202611301546907231.pdf",
       "action_url": "https://cnr.nic.in/ExamDocumentsPortal/login?moduleId=06&appFormId=YTYa771G1rmrpe2LjZ%2B9OQ%3D%3D&examAttempt=01",
       "extracted_data": {
@@ -215164,18 +215624,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-12-07 00:13:08",
       "qualification_level": "Graduate",
       "sector": "Banking",
-      "state": "All India",
-      "created_at": "2026-12-07 00:13:08"
+      "state": "All India"
     },
     {
-      "id": 277,
+      "id": 11413,
       "source_portal": "Railway Recruitment Boards (RRB)",
       "source_url": "https://indianrailways.gov.in/",
       "title": "Railway RRB Paramedical Admit Card 2026",
       "category": "ADMIT_CARD",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://www.india.gov.in/",
       "action_url": "https://rrb.digialm.com//EForms/configuredHtml/33244/103377/VCEkJmRHV2o6qDNSV4/login.html",
       "extracted_data": {
@@ -215186,18 +215646,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-11-21 19:44:50",
       "qualification_level": "10th/12th/Graduate",
       "sector": "Railway",
-      "state": "All India",
-      "created_at": "2026-11-21 19:44:50"
+      "state": "All India"
     },
     {
-      "id": 276,
+      "id": 11412,
       "source_portal": "All India Bar Examination AIBE 22nd",
       "source_url": "https://www.allindiabarexamination.com/",
       "title": "AIBE XXII All India Bar Exam Admit Card 2026",
       "category": "ADMIT_CARD",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://www.allindiabarexamination.com/img/PressReleasedated18.07.2026.pdf",
       "action_url": "https://aibe.digivarsity.online/WebApp/Forms/UserAuthentication.aspx",
       "extracted_data": {
@@ -215208,18 +215668,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-11-21 19:44:50",
       "qualification_level": "Graduate",
       "sector": "Banking",
-      "state": "All India",
-      "created_at": "2026-11-21 19:44:50"
+      "state": "All India"
     },
     {
-      "id": 275,
+      "id": 11411,
       "source_portal": "Uttar Pradesh Subordinate Service Selection Commission (UPSSSC)",
       "source_url": "https://upsssc.gov.in//default.aspx",
       "title": "UPSSSC Havildar Instructor Admit Card 2026",
       "category": "ADMIT_CARD",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://upsssc.gov.in//ViewPdf.aspx?8gFyyKfR64p0lgrNDsHm+P6OjDUwFDEXTeU+MOXaPoc=",
       "action_url": "https://upsssc.gov.in/upssscadmitcard/admitCard.aspx?ID=MAIN",
       "extracted_data": {
@@ -215230,18 +215690,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-11-21 19:44:50",
       "qualification_level": "Graduate",
       "sector": "State",
-      "state": "Uttar Pradesh",
-      "created_at": "2026-11-21 19:44:50"
+      "state": "Uttar Pradesh"
     },
     {
-      "id": 274,
+      "id": 11410,
       "source_portal": "UPSSSC Platoon Commander, Block Organizer",
       "source_url": "https://upessc.up.gov.in/",
       "title": "UPSSSC Platoon Commander, Block Organizer Admit Card 2026",
       "category": "ADMIT_CARD",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://upsssc.gov.in//ViewPdf.aspx?8gFyyKfR64qVwmHyHohSvVgIePwSxOV976bhdQNOdeQ=",
       "action_url": "https://upsssc.gov.in/upssscadmitcard/admitCard.aspx?ID=MAIN",
       "extracted_data": {
@@ -215252,18 +215712,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-11-21 19:44:50",
       "qualification_level": "Graduate",
       "sector": "State",
-      "state": "Uttar Pradesh",
-      "created_at": "2026-11-21 19:44:50"
+      "state": "Uttar Pradesh"
     },
     {
-      "id": 273,
+      "id": 11409,
       "source_portal": "Staff Selection Commission SSC",
       "source_url": "https://ssc.gov.in/",
       "title": "SSC CPO SI 2025 Paper II Exam City 2026",
       "category": "ADMIT_CARD",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/notice_18112026.pdf",
       "action_url": "https://ssc.gov.in/login",
       "extracted_data": {
@@ -215274,18 +215734,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-11-21 19:44:50",
       "qualification_level": "Graduate",
       "sector": "Banking",
-      "state": "Delhi",
-      "created_at": "2026-11-21 19:44:50"
+      "state": "Delhi"
     },
     {
-      "id": 272,
+      "id": 11408,
       "source_portal": "State Bank of India SBI",
       "source_url": "https://sbi.bank.in/",
       "title": "SBI Junior Associates Clerk Mains Admit Card 2026",
       "category": "ADMIT_CARD",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://sbi.bank.in/webfiles/uploads/files_2627/08/JA_2026_Detailed_Advt_Eng.pdf",
       "action_url": "https://ibpsreg.ibps.in/sbijajul26/oecla_nov26/login.php?appid=2b36e1e3caeb9de9629bb324f39e78e5",
       "extracted_data": {
@@ -215296,18 +215756,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-11-21 19:44:50",
       "qualification_level": "Graduate",
       "sector": "Bank",
-      "state": "All India",
-      "created_at": "2026-11-21 19:44:50"
+      "state": "All India"
     },
     {
-      "id": 271,
+      "id": 11407,
       "source_portal": "Bihar Public Service Commission (BPSC)",
       "source_url": "https://bpsc.bihar.gov.in/",
       "title": "Bihar BPSC 71th Exam 2025 DV Schedule 2026",
       "category": "ADMIT_CARD",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/71st-CCE-admit-card-Notice_BPSC-20260414-s9471r.pdf",
       "action_url": "https://bpsconline.bihar.gov.in/candidate/login",
       "extracted_data": {
@@ -215318,18 +215778,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-11-21 19:44:50",
       "qualification_level": "Graduate",
       "sector": "State",
-      "state": "Bihar",
-      "created_at": "2026-11-21 19:44:50"
+      "state": "Bihar"
     },
     {
-      "id": 270,
+      "id": 11406,
       "source_portal": "NTPC Green Energy Limited (NGEL)",
       "source_url": "https://www.ngel.in/ngel-home",
       "title": "NTPC NGEL Engineer and Executive Post Admit Card 2026",
       "category": "ADMIT_CARD",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://g03.tcsion.com//per/g03/pub/726/EForms/image/ImageDocUpload/71161/6/6701774263.pdf",
       "action_url": "https://cdn.digialm.com/EForms/configuredHtml/1258/101871/login.html",
       "extracted_data": {
@@ -215340,18 +215800,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-11-21 19:44:50",
       "qualification_level": "Graduate",
       "sector": "Railways",
-      "state": "All India",
-      "created_at": "2026-11-21 19:44:50"
+      "state": "All India"
     },
     {
-      "id": 269,
+      "id": 11405,
       "source_portal": "National Testing Agency (NTA)",
       "source_url": "https://ugcnet.nta.nic.in/",
       "title": "NTA UGC NET Exam Schedule Notice 2026",
       "category": "ADMIT_CARD",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://cdnbbsr.s3waas.gov.in/s301eee509ee2f68dc6014898c309e86bf/uploads/2026/11/202611191150926021.pdf",
       "action_url": "https://examinationservices.nic.in/ExamSys27/root/CandidateLogin.aspx?enc=Ei4cajBkK1gZSfgr53ImFV/yIzhTZHBze3wooSg9DjjOvzupXmjixBOc0vZyJQ9v",
       "extracted_data": {
@@ -215362,18 +215822,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-11-21 19:44:50",
       "qualification_level": "Post Graduate",
       "sector": "Banking",
-      "state": "All India",
-      "created_at": "2026-11-21 19:44:50"
+      "state": "All India"
     },
     {
-      "id": 268,
+      "id": 11404,
       "source_portal": "Government Recruitment Commission",
       "source_url": "https://sbi.bank.in/web/careers/current-openings",
       "title": "Bank of India BOI Specialist Officers SO Admit Card 2026",
       "category": "ADMIT_CARD",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://bankofindia.bank.in/documents/20121/28761619/FINAL_NOTICE_SPECIALIST_OFFICER-01082026.pdf",
       "action_url": "https://ibpsreg.ibps.in/boiaug26/oecla_nov26/login.php?appid=9c6c9135ed63fdd078b56a64307918b9",
       "extracted_data": {
@@ -215384,18 +215844,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-11-21 19:44:50",
       "qualification_level": "Graduate",
       "sector": "Bank",
-      "state": "All India",
-      "created_at": "2026-11-21 19:44:50"
+      "state": "All India"
     },
     {
-      "id": 267,
+      "id": 11403,
       "source_portal": "Uttar Pradesh Subordinate Service Selection Commission (UPSSSC)",
       "source_url": "https://upsssc.gov.in//default.aspx",
       "title": "UPSSSC UP Ganna Parvekshak Cane Supervisor Exam City 2026",
       "category": "ADMIT_CARD",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://upsssc.gov.in//ViewPdf.aspx?z0y10G08dRW6kj+Xf009yvezY8H6Gpyr1vELlNH/BIA=",
       "action_url": "https://upsssc.gov.in/upssscadvdistinti/AdmitCard_wc.aspx?ID=MAIN&L=ac",
       "extracted_data": {
@@ -215406,18 +215866,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-11-21 19:44:50",
       "qualification_level": "Graduate",
       "sector": "State",
-      "state": "Uttar Pradesh",
-      "created_at": "2026-11-21 19:44:50"
+      "state": "Uttar Pradesh"
     },
     {
-      "id": 266,
+      "id": 11402,
       "source_portal": "Uttar Pradesh Subordinate Service Selection Commission (UPSSSC)",
       "source_url": "http://upsssc.gov.in/Default.aspx",
       "title": "UPSSSC Uttar Pradesh Moharir Recruitment 2022 Exam City",
       "category": "ADMIT_CARD",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://upsssc.gov.in/ViewPdf.aspx?z0y10G08dRWvA1ri0zzAsBITvoWvzrktAtu9WRSrChU=",
       "action_url": "https://upsssc.gov.in/upssscadvdistinti/AdmitCard_wc.aspx?ID=MAIN&L=ac",
       "extracted_data": {
@@ -215428,18 +215888,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-11-21 19:44:50",
       "qualification_level": "Graduate",
       "sector": "State",
-      "state": "Uttar Pradesh",
-      "created_at": "2026-11-21 19:44:50"
+      "state": "Uttar Pradesh"
     },
     {
-      "id": 265,
+      "id": 11401,
       "source_portal": "Staff Selection Commission SSC",
       "source_url": "https://ssc.gov.in/",
       "title": "SSC CPO SI Paper I Admit Card 2026",
       "category": "ADMIT_CARD",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/City%20live%20CPO%20Exam%20notice_13112026.pdf",
       "action_url": "https://ssc.gov.in/login",
       "extracted_data": {
@@ -215450,18 +215910,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-11-21 19:44:50",
       "qualification_level": "Graduate",
       "sector": "Banking",
-      "state": "Delhi",
-      "created_at": "2026-11-21 19:44:50"
+      "state": "Delhi"
     },
     {
-      "id": 264,
+      "id": 11400,
       "source_portal": "Bihar Public Service Commission (BPSC)",
       "source_url": "https://bpsc.bihar.gov.in/",
       "title": "Bihar BPSC Exam Calendar 2026",
       "category": "ADMIT_CARD",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://www.india.gov.in/",
       "action_url": "https://bpsc.bihar.gov.in/",
       "extracted_data": {
@@ -215472,18 +215932,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-11-21 19:44:50",
       "qualification_level": "Graduate",
       "sector": "State",
-      "state": "Bihar",
-      "created_at": "2026-11-21 19:44:50"
+      "state": "Bihar"
     },
     {
-      "id": 263,
+      "id": 11399,
       "source_portal": "National Testing Agency (NTA)",
       "source_url": "https://csirnet.nta.nic.in/",
       "title": "NTA CSIR UGC NET December Exam Schedule 2026",
       "category": "ADMIT_CARD",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://cdnbbsr.s3waas.gov.in/s3efdf562ce2fb0ad460fd8e9d33e57f57/uploads/2026/11/20261120931917201.pdf",
       "action_url": "https://examinationservices.nic.in/ExamSys27/root/Home.aspx?enc=Ei4cajBkK1gZSfgr53ImFTqGsyg38PlGNCGSuvSzsiU0N2QIZeKq/cbFBgqeJZQh",
       "extracted_data": {
@@ -215494,18 +215954,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-11-21 19:44:50",
       "qualification_level": "Post Graduate",
       "sector": "Banking",
-      "state": "All India",
-      "created_at": "2026-11-21 19:44:50"
+      "state": "All India"
     },
     {
-      "id": 262,
+      "id": 11398,
       "source_portal": "Uttar Pradesh Subordinate Service Selection Commission (UPSSSC)",
       "source_url": "https://upsssc.gov.in/",
       "title": "UPSSSC Combined Junior Engineer (Mechanical) Online Form 2026",
       "category": "LATEST_JOB",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://upsssc.gov.in/ViewPdf.aspx?jAU6hktxazvbqqXOxn/+K5vdNynOGrWfuuQh2I05faY=",
       "action_url": "https://upsssc.gov.in/AllNotifications.aspx",
       "extracted_data": {
@@ -215516,18 +215976,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-11-21 19:44:50",
       "qualification_level": "Graduate",
       "sector": "State",
-      "state": "Uttar Pradesh",
-      "created_at": "2026-11-21 19:44:50"
+      "state": "Uttar Pradesh"
     },
     {
-      "id": 261,
+      "id": 11397,
       "source_portal": "Supreme Court of India SCI",
       "source_url": "https://www.sci.gov.in/",
       "title": "Supreme Court of India Junior Court Attendant Online Form 2026",
       "category": "LATEST_JOB",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://cdnbbsr.s3waas.gov.in/s3ec0490f1f4972d133619a60c30f3559e/uploads/2026/10/2026101560.pdf",
       "action_url": "https://cdn3.digialm.com/EForms/configuredHtml/32912/102788/kPUDLqWekklIXZZ061/Index.html",
       "extracted_data": {
@@ -215538,18 +215998,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-11-21 19:44:50",
       "qualification_level": "12th Pass",
       "sector": "Defence",
-      "state": "All India",
-      "created_at": "2026-11-21 19:44:50"
+      "state": "All India"
     },
     {
-      "id": 260,
+      "id": 11396,
       "source_portal": "Railway Recruitment Boards (RRB)",
       "source_url": "https://www.rrbapply.gov.in/#/auth/landing",
       "title": "Railway RRB Ministerial and Isolated Post Online Form 2026",
       "category": "LATEST_JOB",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://www.india.gov.in/",
       "action_url": "https://www.rrbapply.gov.in/#/auth/landing",
       "extracted_data": {
@@ -215560,18 +216020,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-11-21 19:44:50",
       "qualification_level": "10th/12th/Graduate",
       "sector": "Railway",
-      "state": "All India",
-      "created_at": "2026-11-21 19:44:50"
+      "state": "All India"
     },
     {
-      "id": 259,
+      "id": 11395,
       "source_portal": "National Insurance Company Limited (NICL)",
       "source_url": "https://nationalinsurance.nic.co.in/",
       "title": "National Insurance NICL Graduate Apprentice Online Form 2026",
       "category": "LATEST_JOB",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://nationalinsurance.nic.co.in/sites/default/files/2026-11/Advertisement%20for%20Engagement%20of%20Apprentices%20for%20the%20year%202026-27.pdf",
       "action_url": "https://nats.education.gov.in/student_type.php",
       "extracted_data": {
@@ -215582,18 +216042,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-11-21 18:12:48",
       "qualification_level": "ITI / Diploma",
       "sector": "Central Govt",
-      "state": "All India",
-      "created_at": "2026-11-21 18:12:48"
+      "state": "All India"
     },
     {
-      "id": 258,
+      "id": 11394,
       "source_portal": "Bihar Vidhan Sabha",
       "source_url": "https://vidhansabha.bihar.gov.in/Recruitment%20Notice.html",
       "title": "Bihar Vidhan Sabha JSA and Office Attendant Post Online Form 2026",
       "category": "LATEST_JOB",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://blasrecruit.in/assets/adv/26_01N.pdf",
       "action_url": "https://blasrecruit.in/welcome",
       "extracted_data": {
@@ -215604,18 +216064,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-11-21 19:44:50",
       "qualification_level": "Graduate",
       "sector": "State",
-      "state": "Bihar",
-      "created_at": "2026-11-21 19:44:50"
+      "state": "Bihar"
     },
     {
-      "id": 257,
+      "id": 11393,
       "source_portal": "Banaras Hindu University (BHU)",
       "source_url": "https://bhu.ac.in/Site/Home/1_2_7047_Main-Site",
       "title": "BHU Non Teaching Various Post Online Form 2026",
       "category": "LATEST_JOB",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://bhu.ac.in/Images/files/Advt_%20No_03_26-27%20for%20Computer%20Center.pdf",
       "action_url": "https://bhunt.samarth.edu.in/index.php/dashboard",
       "extracted_data": {
@@ -215626,18 +216086,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-11-21 19:44:50",
       "qualification_level": "Graduate",
       "sector": "Central Govt",
-      "state": "All India",
-      "created_at": "2026-11-21 19:44:50"
+      "state": "All India"
     },
     {
-      "id": 256,
+      "id": 11392,
       "source_portal": "Government Recruitment Commission",
       "source_url": "https://indianbank.bank.in/en/career",
       "title": "Indian Bank Apprentice Online Form 2026",
       "category": "LATEST_JOB",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://indianbank.bank.in/documents/20117/34414/FINAL%20UPDATED%20ADVERTISEMENT%20FOR%20ENGAGEMENT%20OF%20APPRENTICES%20FOR%20FY%202026-27%20-%2004.11.20262026_11_04_04_14_20.pdf/451450a2-0501-51ba-e37c-db63b9c27425",
       "action_url": "https://ibpsreg.ibps.in/inbraoct26/",
       "extracted_data": {
@@ -215648,18 +216108,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-11-21 19:44:50",
       "qualification_level": "Graduate",
       "sector": "Bank",
-      "state": "All India",
-      "created_at": "2026-11-21 19:44:50"
+      "state": "All India"
     },
     {
-      "id": 255,
+      "id": 11391,
       "source_portal": "Hindustan Copper Limited HCL",
       "source_url": "https://www.hindustancopper.com/Home",
       "title": "Hindustan Copper Limited HCL Apprentice Online Form 2026",
       "category": "LATEST_JOB",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://www.hindustancopper.com/Upload/Notice/0-639293279747275000-NoticeFILE.pdf",
       "action_url": "https://www.hindustancopper.com/ITIApplicationmcp/Login/145",
       "extracted_data": {
@@ -215670,18 +216130,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-11-21 19:44:50",
       "qualification_level": "ITI / Diploma",
       "sector": "Central Govt",
-      "state": "All India",
-      "created_at": "2026-11-21 19:44:50"
+      "state": "All India"
     },
     {
-      "id": 254,
+      "id": 11390,
       "source_portal": "Central Railway CR Railway Recruitment Cell RRC CR Mumbai Region",
       "source_url": "https://rrccr.com/home/home",
       "title": "RRC Mumbai CR Apprentices Online Form 2026",
       "category": "LATEST_JOB",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://rrccr.com/rrwc/Files/89178478-8bc4-43c2-b1a2-384d4c8fda73.pdf",
       "action_url": "https://rrccr.com/TradeApp/login/Index",
       "extracted_data": {
@@ -215692,18 +216152,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-11-21 19:44:50",
       "qualification_level": "ITI / Diploma",
       "sector": "Railways",
-      "state": "All India",
-      "created_at": "2026-11-21 19:44:50"
+      "state": "All India"
     },
     {
-      "id": 253,
+      "id": 11389,
       "source_portal": "Northern Railway NR Railway Recruitment Cell RRC NR Delhi Region",
       "source_url": "https://rrcnr.org/",
       "title": "Railway RRC NR Delhi Apprentices Online Form 2026",
       "category": "LATEST_JOB",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://rrcnr.org/downloads/Notification_Act_Appretice_2026.pdf",
       "action_url": "https://app.rrcnr.org/",
       "extracted_data": {
@@ -215714,18 +216174,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-11-21 19:44:50",
       "qualification_level": "10th/12th/Graduate",
       "sector": "Railway",
-      "state": "All India",
-      "created_at": "2026-11-21 19:44:50"
+      "state": "All India"
     },
     {
-      "id": 252,
+      "id": 11388,
       "source_portal": "Career Indian Air Force Join Indian Air Force",
       "source_url": "https://afcat.edcil.co.in/index.html",
       "title": "Indian Airforce AFCAT 01/2027 Online Form",
       "category": "LATEST_JOB",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://afcat.edcil.co.in/assets/images/news/Notification%20for%20AFCAT%2001%20of%202027.pdf",
       "action_url": "https://cdn.digialm.com/EForms/configuredHtml/33192/103253/NGfDzQxPB76GkSLNkx/login.html",
       "extracted_data": {
@@ -215736,18 +216196,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-11-21 19:44:50",
       "qualification_level": "10th/12th",
       "sector": "Defence",
-      "state": "All India",
-      "created_at": "2026-11-21 19:44:50"
+      "state": "All India"
     },
     {
-      "id": 251,
+      "id": 11387,
       "source_portal": "Delhi Subordinate Service Selection Board (DSSSB)",
       "source_url": "https://dsssb.delhi.gov.in/",
       "title": "Delhi DSSSB JE Electrical, MTS Online Form 2026",
       "category": "LATEST_JOB",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advt_06_2026_j_e_electrical_mts.pdf",
       "action_url": "https://dsssbonline.nic.in/",
       "extracted_data": {
@@ -215758,18 +216218,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-12-07 00:13:08",
       "qualification_level": "12th",
       "sector": "Central",
-      "state": "All India",
-      "created_at": "2026-12-07 00:13:08"
+      "state": "All India"
     },
     {
-      "id": 250,
+      "id": 11386,
       "source_portal": "Uttar Pradesh Public Service Commission (UPPSC)",
       "source_url": "https://uppsc.up.nic.in/",
       "title": "UPPSC Various Post Online Form 2026",
       "category": "LATEST_JOB",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://uppsc.up.nic.in/OuterPages/View_Enclosure.aspx?ID=751&flag=E&FID=950",
       "action_url": "https://uppsc.up.nic.in/CandidatePages/Notifications.aspx",
       "extracted_data": {
@@ -215780,18 +216240,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-11-21 19:44:50",
       "qualification_level": "Graduate",
       "sector": "State",
-      "state": "Uttar Pradesh",
-      "created_at": "2026-11-21 19:44:50"
+      "state": "Uttar Pradesh"
     },
     {
-      "id": 249,
+      "id": 11385,
       "source_portal": "Government Recruitment Commission",
       "source_url": "https://www.eximbankindia.in/careers",
       "title": "Exim Bank Management Trainee, Manager Online Form 2026",
       "category": "LATEST_JOB",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://www.eximbankindia.in/sites/default/files/2026-11/MT%20%20M%20Recruitment%20Advertisement%2012-11-2026%201.pdf",
       "action_url": "https://ibpsreg.ibps.in/iebmtmnov26/",
       "extracted_data": {
@@ -215802,18 +216262,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-12-07 00:13:08",
       "qualification_level": "Graduate",
       "sector": "Bank",
-      "state": "All India",
-      "created_at": "2026-12-07 00:13:08"
+      "state": "All India"
     },
     {
-      "id": 248,
+      "id": 11384,
       "source_portal": "Government Recruitment Commission",
       "source_url": "https://www.isro.gov.in/",
       "title": "ISRO URSC Technician and Driver Online Form 2026 | Date Extended",
       "category": "LATEST_JOB",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://g03.tcsion.com//per/g03/pub/726/EForms/image/ImageDocUpload/71161/7/8103298105.pdf",
       "action_url": "https://cdn.digialm.com/EForms/configuredHtml/1258/102567/istcBOtjGQvBFFaOvU/Index.html",
       "extracted_data": {
@@ -215824,18 +216284,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-11-21 18:12:48",
       "qualification_level": "ITI / Diploma",
       "sector": "Central Govt",
-      "state": "All India",
-      "created_at": "2026-11-21 18:12:48"
+      "state": "All India"
     },
     {
-      "id": 247,
+      "id": 11383,
       "source_portal": "Assam Rifles AR",
       "source_url": "https://www.assamrifles.gov.in/",
       "title": "Assam Rifles Rally Recruitment Online Form 2026",
       "category": "LATEST_JOB",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://www.india.gov.in/",
       "action_url": "https://www.assamrifles.gov.in/onlineapp/Default.aspx",
       "extracted_data": {
@@ -215846,18 +216306,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-11-21 19:44:50",
       "qualification_level": "ITI / Diploma",
       "sector": "Defence",
-      "state": "All India",
-      "created_at": "2026-11-21 19:44:50"
+      "state": "All India"
     },
     {
-      "id": 246,
+      "id": 11382,
       "source_portal": "Uttar Pradesh District Program Officer",
       "source_url": "https://upanganwadibharti.in/",
       "title": "UP Anganwadi Worker Bharti Lucknow Online Form 2026",
       "category": "LATEST_JOB",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://upanganwadibharti.in/",
       "action_url": "https://upanganwadibharti.in/workernew/users/registration.php",
       "extracted_data": {
@@ -215868,18 +216328,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-11-21 19:44:50",
       "qualification_level": "Graduate",
       "sector": "Central Govt",
-      "state": "Uttar Pradesh",
-      "created_at": "2026-11-21 19:44:50"
+      "state": "Uttar Pradesh"
     },
     {
-      "id": 245,
+      "id": 11381,
       "source_portal": "Uttar Pradesh District Program Officer",
       "source_url": "https://upanganwadibharti.in/",
       "title": "UP Anganwadi Helper Bharti Lucknow Online Form 2026",
       "category": "LATEST_JOB",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://upanganwadibharti.in/worker-v4/uploadOrder/ordercopy_1794462703_81c8fc5a.pdf",
       "action_url": "https://upanganwadibharti.in/helper-v2/users/registration.php",
       "extracted_data": {
@@ -215890,18 +216350,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-11-21 19:44:50",
       "qualification_level": "Graduate",
       "sector": "Central Govt",
-      "state": "Uttar Pradesh",
-      "created_at": "2026-11-21 19:44:50"
+      "state": "Uttar Pradesh"
     },
     {
-      "id": 244,
+      "id": 11380,
       "source_portal": "Government Recruitment Commission",
       "source_url": "https://cmpcollege.ac.in/",
       "title": "CMP Degree College Assistant Professor Online Form 2026",
       "category": "LATEST_JOB",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://cmpcollege.ac.in/storage/uploads/media//1794849857_kFz15Q.pdf",
       "action_url": "https://recruitment.cmpcollege.ac.in/",
       "extracted_data": {
@@ -215912,18 +216372,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-11-21 19:44:50",
       "qualification_level": "Graduate",
       "sector": "Teaching",
-      "state": "Madhya Pradesh",
-      "created_at": "2026-11-21 19:44:50"
+      "state": "Madhya Pradesh"
     },
     {
-      "id": 243,
+      "id": 11379,
       "source_portal": "Atomic Energy Education Society (AEES)",
       "source_url": "https://www.aees.gov.in/",
       "title": "AEES Teaching Various Post Online Form 2026",
       "category": "LATEST_JOB",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://www.aees.gov.in/DOCUMENTS/rv/1.%20AEES_Recruitment_Notice_01_2026_29.10.2026.pdf",
       "action_url": "https://aees.onlineregistrationforms.com/#/home",
       "extracted_data": {
@@ -215934,18 +216394,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-11-21 19:44:50",
       "qualification_level": "Graduate",
       "sector": "Central Govt",
-      "state": "All India",
-      "created_at": "2026-11-21 19:44:50"
+      "state": "All India"
     },
     {
-      "id": 242,
+      "id": 11378,
       "source_portal": "Uttar Pradesh Education Service Selection Commission (UPESSC)",
       "source_url": "https://upessc.up.gov.in/",
       "title": "UPESSC UP Principal Inter Level Online Form 2026",
       "category": "LATEST_JOB",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://upessc.up.gov.in/Notice/fef9-a140-410b-af7e-cd15.pdf",
       "action_url": "https://apply.upessc.org/",
       "extracted_data": {
@@ -215956,18 +216416,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-11-21 19:44:50",
       "qualification_level": "12th Pass",
       "sector": "Teaching",
-      "state": "Uttar Pradesh",
-      "created_at": "2026-11-21 19:44:50"
+      "state": "Uttar Pradesh"
     },
     {
-      "id": 241,
+      "id": 11377,
       "source_portal": "Uttar Pradesh Education Service Selection Commission (UPESSC)",
       "source_url": "https://upessc.up.gov.in/",
       "title": "UPESSC UP Headmaster Online Form 2026",
       "category": "LATEST_JOB",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://upessc.up.gov.in/Notice/fef9-a140-410b-af7e-cd15.pdf",
       "action_url": "https://apply.upessc.org/",
       "extracted_data": {
@@ -215978,18 +216438,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-11-21 19:44:50",
       "qualification_level": "B.Ed / Teaching",
       "sector": "Teaching",
-      "state": "Uttar Pradesh",
-      "created_at": "2026-11-21 19:44:50"
+      "state": "Uttar Pradesh"
     },
     {
-      "id": 240,
+      "id": 11376,
       "source_portal": "Railway Recruitment Boards (RRB)",
       "source_url": "https://rrb.indianrailways.gov.in/",
       "title": "Railway RRB Station Master Online Form 2026",
       "category": "LATEST_JOB",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://www.india.gov.in/",
       "action_url": "https://www.rrbapply.gov.in/#/auth/home",
       "extracted_data": {
@@ -216000,18 +216460,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-11-21 19:44:50",
       "qualification_level": "10th/12th/Graduate",
       "sector": "Railway",
-      "state": "All India",
-      "created_at": "2026-11-21 19:44:50"
+      "state": "All India"
     },
     {
-      "id": 239,
+      "id": 11375,
       "source_portal": "Uttar Pradesh Education Service Selection Commission (UPESSC)",
       "source_url": "https://upessc.up.gov.in/",
       "title": "UPESSC UP TGT Online Form 2026",
       "category": "LATEST_JOB",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://upessc.up.gov.in/Notice/1a99-45fb-4883-4b80-2663.pdf",
       "action_url": "https://apply.upessc.org/",
       "extracted_data": {
@@ -216022,18 +216482,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-11-21 18:12:48",
       "qualification_level": "Post Graduate",
       "sector": "Teaching",
-      "state": "Uttar Pradesh",
-      "created_at": "2026-11-21 18:12:48"
+      "state": "Uttar Pradesh"
     },
     {
-      "id": 238,
+      "id": 11374,
       "source_portal": "Uttar Pradesh Public Service Commission (UPPSC)",
       "source_url": "https://uppsc.up.nic.in/",
       "title": "UPPSC RO / ARO Online Form 2026",
       "category": "LATEST_JOB",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://www.india.gov.in/",
       "action_url": "https://uppsc.up.nic.in/CandidatePages/Notifications.aspx",
       "extracted_data": {
@@ -216044,18 +216504,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-11-21 19:44:50",
       "qualification_level": "Graduate",
       "sector": "State",
-      "state": "Uttar Pradesh",
-      "created_at": "2026-11-21 19:44:50"
+      "state": "Uttar Pradesh"
     },
     {
-      "id": 237,
+      "id": 11373,
       "source_portal": "Uttar Pradesh Subordinate Service Selection Commission (UPSSSC)",
       "source_url": "https://upsssc.gov.in/",
       "title": "UPSSSC 10+2 Inter Level Lower PCS Correction / Edit Form 2026",
       "category": "LATEST_JOB",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://ssc.gov.in/",
       "action_url": "https://upsssc.gov.in/Interface/Pet_Applicant_Login.aspx?XypFBQE4iV1c253zIzQf/1bfpwtafzhKkoX7oscb7lw=",
       "extracted_data": {
@@ -216066,18 +216526,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-12-11 11:02:39",
       "qualification_level": "12th Pass",
       "sector": "Central Govt",
-      "state": "Uttar Pradesh",
-      "created_at": "2026-12-10 12:00:22"
+      "state": "Uttar Pradesh"
     },
     {
-      "id": 236,
+      "id": 11372,
       "source_portal": "NLC India Limited",
       "source_url": "https://www.nlcindia.in/website/en/",
       "title": "NLC India Executive Various Post Online Form 2026",
       "category": "LATEST_JOB",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://www.nlcindia.in/nlcilapi/cmp/static/downloadfile/97260",
       "action_url": "https://web.nlcindia.in/rec112026/index.php",
       "extracted_data": {
@@ -216088,18 +216548,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-12-07 00:13:08",
       "qualification_level": "Graduate",
       "sector": "Central Govt",
-      "state": "All India",
-      "created_at": "2026-12-07 00:13:08"
+      "state": "All India"
     },
     {
-      "id": 235,
+      "id": 11371,
       "source_portal": "Staff Selection Commission (SSC)",
       "source_url": "https://sssc.uk.gov.in/",
       "title": "UKSSSC Constable and Other Post Online Form 2026",
       "category": "LATEST_JOB",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://cdnbbsr.s3waas.gov.in/s34ffd0e19d2069412274bd3025b0e176c/uploads/2026/12/20261204656404950.pdf",
       "action_url": "https://ukssscrecruitment.in/",
       "extracted_data": {
@@ -216110,18 +216570,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-12-11 11:02:39",
       "qualification_level": "10th Pass",
       "sector": "Police",
-      "state": "Uttarakhand",
-      "created_at": "2026-12-10 12:00:22"
+      "state": "Uttarakhand"
     },
     {
-      "id": 234,
+      "id": 11370,
       "source_portal": "Rajasthan Staff Selection Board (RSSB)",
       "source_url": "https://rssb.rajasthan.gov.in/",
       "title": "RSSB Junior Engineer JE Online Form 2026 (Re Open)",
       "category": "LATEST_JOB",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://www.india.gov.in/",
       "action_url": "https://sso.rajasthan.gov.in/",
       "extracted_data": {
@@ -216132,18 +216592,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-11-21 19:44:50",
       "qualification_level": "Diploma / Engineering",
       "sector": "Defence",
-      "state": "Rajasthan",
-      "created_at": "2026-11-21 19:44:50"
+      "state": "Rajasthan"
     },
     {
-      "id": 233,
+      "id": 11369,
       "source_portal": "Board of Secondary Education, BSEH Haryana",
       "source_url": "https://htet2026.org/",
       "title": "Haryana TET HTET Online Form 2026",
       "category": "LATEST_JOB",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://htet2026.org/htet2023/Information_Bulletin%20HTET-2026.pdf",
       "action_url": "https://htet2026.org/",
       "extracted_data": {
@@ -216154,18 +216614,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-11-21 19:44:50",
       "qualification_level": "12th Pass",
       "sector": "Defence",
-      "state": "Haryana",
-      "created_at": "2026-11-21 19:44:50"
+      "state": "Haryana"
     },
     {
-      "id": 232,
+      "id": 11368,
       "source_portal": "The Agricultural Scientists Recruitment Board (ASRB) (ICAR)",
       "source_url": "https://asrb.gov.in/",
       "title": "ASRB ICAR Technical Assistant Online Form 2026",
       "category": "LATEST_JOB",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://asrb.gov.in/asset/pdf/netSyllabus/T3T4%20Syllabus.pdf",
       "action_url": "https://apps.cbexams.com/AsrbT3T4jkljReg2026/Default.aspx",
       "extracted_data": {
@@ -216176,18 +216636,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-12-11 11:02:39",
       "qualification_level": "Graduate",
       "sector": "Education / Admission",
-      "state": "All India",
-      "created_at": "2026-12-10 12:00:22"
+      "state": "All India"
     },
     {
-      "id": 231,
+      "id": 11367,
       "source_portal": "PGCIL Power Grid Corporation of India Limited PGCIL",
       "source_url": "https://www.powergrid.in/en/home",
       "title": "PGCIL Engineer Trainee Online Form 2026 Extended",
       "category": "LATEST_JOB",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://www.powergrid.in/sites/default/files/job_opportunities_document/Notice-3%20Application%20Window%20Extn.pdf",
       "action_url": "https://careers.powergrid.in/recruitment-nextgen/h/login.aspx",
       "extracted_data": {
@@ -216198,18 +216658,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-11-21 19:44:50",
       "qualification_level": "Post Graduate",
       "sector": "Education / Admission",
-      "state": "All India",
-      "created_at": "2026-11-21 19:44:50"
+      "state": "All India"
     },
     {
-      "id": 230,
+      "id": 11366,
       "source_portal": "Uttar Pradesh Education Service Selection Commission (UPESSC)",
       "source_url": "https://upessc.up.gov.in/",
       "title": "UPTET February 2027 Exam Online Form 2026",
       "category": "LATEST_JOB",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://upessc.up.gov.in/Notice/3b60-2875-44ae-ea9b-0d5f.pdf",
       "action_url": "https://apply.upessc.org/register",
       "extracted_data": {
@@ -216220,18 +216680,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-12-11 11:02:39",
       "qualification_level": "B.Ed / Teaching",
       "sector": "Teaching",
-      "state": "Uttar Pradesh",
-      "created_at": "2026-12-10 12:00:22"
+      "state": "Uttar Pradesh"
     },
     {
-      "id": 229,
+      "id": 11365,
       "source_portal": "Uttar Pradesh Public Service Commission UPPSC",
       "source_url": "https://uppsc.up.nic.in/",
       "title": "UPPSC Civil Judge PCS J Online Form 2026",
       "category": "LATEST_JOB",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://www.india.gov.in/",
       "action_url": "https://uppsc.up.nic.in/",
       "extracted_data": {
@@ -216242,18 +216702,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-12-11 11:02:39",
       "qualification_level": "Law / LLB",
       "sector": "Banking",
-      "state": "Uttar Pradesh",
-      "created_at": "2026-12-10 12:00:22"
+      "state": "Uttar Pradesh"
     },
     {
-      "id": 228,
+      "id": 11364,
       "source_portal": "State Bank of India (SBI)",
       "source_url": "https://sbi.bank.in/web/careers/current-openings",
       "title": "State Bank of India SBI Specialist Officer SCO Online Form 2026",
       "category": "LATEST_JOB",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://sbi.bank.in/documents/77530/57941334/20112026_Final_ADV_CRPD_SCO_2026-27_31.pdf/30ed8874-9669-c1eb-17bd-e8e4dfe534bb?t=1795161793708",
       "action_url": "https://ibpsreg.ibps.in/sbifteoct26/",
       "extracted_data": {
@@ -216264,18 +216724,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-11-20 18:34:05",
       "qualification_level": "Graduate",
       "sector": "Bank",
-      "state": "All India",
-      "created_at": "2026-11-20 18:34:05"
+      "state": "All India"
     },
     {
-      "id": 227,
+      "id": 11363,
       "source_portal": "National Testing Agency (NTA)",
       "source_url": "https://exams.nta.nic.in/aiapget/",
       "title": "NTA AIAPGET Final Answer Key 2026",
       "category": "ANSWER_KEY",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://cdnbbsr.s3waas.gov.in/s388a839f2f6f1427879fc33ee4acf4f66/uploads/2026/09/2026091832386072.pdf",
       "action_url": "https://examinationservices.nic.in/examsys26part2/root/CandidateLogin.aspx?enc=Ei4cajBkK1gZSfgr53ImFZ+h0MepSUWC4caRGr23rIGxoddmkPhP33EPDwrEMlwi",
       "extracted_data": {
@@ -216286,18 +216746,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-11-21 19:44:50",
       "qualification_level": "Post Graduate",
       "sector": "Banking",
-      "state": "All India",
-      "created_at": "2026-11-21 19:44:50"
+      "state": "All India"
     },
     {
-      "id": 226,
+      "id": 11362,
       "source_portal": "Madhya Pradesh Employee Selection Board (MPESB)",
       "source_url": "https://esb.mp.gov.in/e_default.html",
       "title": "MPESB Group 2 Sub Group 1 Krishi Vistar Adhikari Answer Key 2026",
       "category": "ANSWER_KEY",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://esb.mp.gov.in/Rulebooks/RB_2026/Group2_SG1_2026_ExamDateExtended_Rulebookpage_1_28__31072026.pdf",
       "action_url": "https://g2sg12026.cbtexam.in/Home/ListofExam.aspx",
       "extracted_data": {
@@ -216308,18 +216768,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-11-21 19:44:50",
       "qualification_level": "12th/Graduate",
       "sector": "State",
-      "state": "Madhya Pradesh",
-      "created_at": "2026-11-21 19:44:50"
+      "state": "Madhya Pradesh"
     },
     {
-      "id": 225,
+      "id": 11361,
       "source_portal": "Border Security Force (BSF)",
       "source_url": "https://bsf.gov.in/",
       "title": "BSF HC Ministerial and ASI Steno Answer Key / Objection 2026",
       "category": "ANSWER_KEY",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://d3t79nicn48uzj.cloudfront.net/bsf/custom/1789982259.pdf",
       "action_url": "https://cdn.digialm.com/EForms/configuredHtml/1258/102021/login.html",
       "extracted_data": {
@@ -216330,18 +216790,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-11-21 19:44:50",
       "qualification_level": "10th Pass",
       "sector": "Defence",
-      "state": "All India",
-      "created_at": "2026-11-21 19:44:50"
+      "state": "All India"
     },
     {
-      "id": 224,
+      "id": 11360,
       "source_portal": "SSC Staff Selection Commission SSC",
       "source_url": "https://ssc.gov.in/",
       "title": "SSC Combined Hindi Translators JHT Answer Key 2026",
       "category": "ANSWER_KEY",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/writeup_21092026.pdf",
       "action_url": "https://ssc.gov.in/login",
       "extracted_data": {
@@ -216352,18 +216812,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-11-21 19:44:50",
       "qualification_level": "Graduate",
       "sector": "Central Govt",
-      "state": "All India",
-      "created_at": "2026-11-21 19:44:50"
+      "state": "All India"
     },
     {
-      "id": 223,
+      "id": 11359,
       "source_portal": "Uttar Pradesh Subordinate Service Selection Commission (UPSSSC)",
       "source_url": "https://upsssc.gov.in/",
       "title": "UPSSSC UP Excise Constable Answer Key 2026",
       "category": "ANSWER_KEY",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://drive.google.com/file/d/18E2myzE4c8wpAM31ZvAeuWxxqClG9gzz/view",
       "action_url": "https://upsssc.gov.in/upssscadmitcard/admitCard.aspx?ID=MAIN",
       "extracted_data": {
@@ -216374,18 +216834,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-11-21 19:44:50",
       "qualification_level": "Graduate",
       "sector": "State",
-      "state": "Uttar Pradesh",
-      "created_at": "2026-11-21 19:44:50"
+      "state": "Uttar Pradesh"
     },
     {
-      "id": 222,
+      "id": 11358,
       "source_portal": "Uttar Pradesh Subordinate Service Selection Commission (UPSSSC)",
       "source_url": "http://upsssc.gov.in/Default.aspx",
       "title": "UPSSSC Pharmacists Ayurvedic 2024 Revised Answer Key",
       "category": "ANSWER_KEY",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://drive.google.com/file/d/1m-NpfwvfkSTdh7B-wMbcN-ib5gku4Oyc/view",
       "action_url": "https://ssc.gov.in/",
       "extracted_data": {
@@ -216396,18 +216856,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-12-11 11:02:39",
       "qualification_level": "Medical / Nursing",
       "sector": "Central Govt",
-      "state": "Uttar Pradesh",
-      "created_at": "2026-12-10 12:00:22"
+      "state": "Uttar Pradesh"
     },
     {
-      "id": 221,
+      "id": 11357,
       "source_portal": "Staff Selection Commission SSC",
       "source_url": "https://ssc.gov.in/",
       "title": "SSC Stenographer 2026 Answer Key",
       "category": "ANSWER_KEY",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://ssc.gov.in/api/attachment/uploads/masterData/AnswerKeys/Approved_WriteUp_23092026.pdf",
       "action_url": "https://ssc.gov.in/login",
       "extracted_data": {
@@ -216418,18 +216878,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-11-21 19:44:50",
       "qualification_level": "12th Pass",
       "sector": "Central Govt",
-      "state": "All India",
-      "created_at": "2026-11-21 19:44:50"
+      "state": "All India"
     },
     {
-      "id": 220,
+      "id": 11356,
       "source_portal": "High Court of Judicature at Patna (PHC)",
       "source_url": "https://patnahighcourt.gov.in/",
       "title": "Patna High Court Assistant Group C Answer Key 2026",
       "category": "ANSWER_KEY",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://g03.tcsion.com//per/g03/pub/726/EForms/image/ImageDocUpload/71161/6/4003485314.pdf",
       "action_url": "https://cdn.digialm.com/EForms/configuredHtml/1149/101044/login.html",
       "extracted_data": {
@@ -216440,18 +216900,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-11-21 19:44:50",
       "qualification_level": "Graduate",
       "sector": "Judiciary",
-      "state": "Uttar Pradesh",
-      "created_at": "2026-11-21 19:44:50"
+      "state": "Uttar Pradesh"
     },
     {
-      "id": 219,
+      "id": 11355,
       "source_portal": "Railway Recruitment Boards (RRB)",
       "source_url": "https://indianrailways.gov.in/",
       "title": "Railway RRB NTPC 10+2 UG Level CBT II Answer Key 2026 | CEN 07/2025",
       "category": "ANSWER_KEY",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://www.rrbpatna.gov.in/pdf/Citi%20Intimation%20Slip%20Notice%20CEN%2007-2025%20English.pdf",
       "action_url": "https://rrb.digialm.com//EForms/configuredHtml/33128/100181/login.html",
       "extracted_data": {
@@ -216462,18 +216922,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-11-21 19:44:50",
       "qualification_level": "10th/12th/Graduate",
       "sector": "Railway",
-      "state": "All India",
-      "created_at": "2026-11-21 19:44:50"
+      "state": "All India"
     },
     {
-      "id": 218,
+      "id": 11354,
       "source_portal": "Indian Space Research Organization (ISRO) Centralized Recruitment Board ICRB",
       "source_url": "https://www.isro.gov.in/",
       "title": "ISRO ICRB Assistant and Other Post Answer Key 2026",
       "category": "ANSWER_KEY",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://www.isro.gov.in/media_isro/pdf/recruitmentNotice/2026/July/Bilingual%20Advertisement_Asst_JPA_UDC_Steno_ICRB_2026_27072026.pdf",
       "action_url": "https://cdn.digialm.com//EForms/configuredHtml/1258/101396//Index.html",
       "extracted_data": {
@@ -216484,18 +216944,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-11-21 19:44:50",
       "qualification_level": "12th Pass",
       "sector": "Education / Admission",
-      "state": "All India",
-      "created_at": "2026-11-21 19:44:50"
+      "state": "All India"
     },
     {
-      "id": 217,
+      "id": 11353,
       "source_portal": "Uttar Pradesh Education Service Selection Commission UPESSC",
       "source_url": "https://upessc.up.gov.in/",
       "title": "UPESSC UP Principal Answer Key 2026",
       "category": "ANSWER_KEY",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://upessc.up.gov.in/Notice/6d11-84f1-45db-c3a5-6f3c.pdf",
       "action_url": "https://www.upessc.net/UPESSCPrincipalQC/Login.aspx",
       "extracted_data": {
@@ -216506,18 +216966,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-11-21 19:44:50",
       "qualification_level": "Graduate",
       "sector": "Teaching",
-      "state": "Uttar Pradesh",
-      "created_at": "2026-11-21 19:44:50"
+      "state": "Uttar Pradesh"
     },
     {
-      "id": 216,
+      "id": 11352,
       "source_portal": "IAF Indian Air Force",
       "source_url": "https://iafrecruitment.edcil.co.in/airmen/",
       "title": "Indian Air Force Airmen Group Y Medical Assistant INET 02/2027 Answer Key",
       "category": "ANSWER_KEY",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://iafrecruitment.edcil.co.in/airmen/pdfforms/Advt%20Airmen%20Med%20Asst%2002%20of%202027.pdf",
       "action_url": "https://cdn.digialm.com/EForms/configuredHtml/1258/101431/login.html",
       "extracted_data": {
@@ -216528,18 +216988,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-11-21 19:44:50",
       "qualification_level": "Medical / Nursing",
       "sector": "Defence",
-      "state": "Uttar Pradesh",
-      "created_at": "2026-11-21 19:44:50"
+      "state": "Uttar Pradesh"
     },
     {
-      "id": 215,
+      "id": 11351,
       "source_portal": "Join Indian Airforce",
       "source_url": "https://iafrecruitment.edcil.co.in/agniveervayu/",
       "title": "Indian Airforce Agniveervayu Intake 02/2027 Answer Key 2026",
       "category": "ANSWER_KEY",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://iafrecruitment.edcil.co.in/agniveervayu/pdffiles/Advt%20Agniveervayu%2002%20of%2027.pdf",
       "action_url": "https://cdn.digialm.com/EForms/configuredHtml/1258/101256/login.html",
       "extracted_data": {
@@ -216550,18 +217010,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-11-21 19:44:50",
       "qualification_level": "10th/12th",
       "sector": "Defence",
-      "state": "All India",
-      "created_at": "2026-11-21 19:44:50"
+      "state": "All India"
     },
     {
-      "id": 214,
+      "id": 11350,
       "source_portal": "Uttar Pradesh Subordinate Service Selection Commission (UPSSSC)",
       "source_url": "https://upsssc.gov.in/",
       "title": "UPSSSC Scientific and Lab Assistant Mains Answer Key 2026",
       "category": "ANSWER_KEY",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://drive.google.com/file/d/1e7Wvl3LI3rnwaQ-FnnZYGhQke1-yLTfj/view",
       "action_url": "https://upsssc.gov.in/upssscadmitcard/admitCard.aspx?ID=MAIN",
       "extracted_data": {
@@ -216572,18 +217032,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-11-21 19:44:50",
       "qualification_level": "Graduate",
       "sector": "State",
-      "state": "Uttar Pradesh",
-      "created_at": "2026-11-21 19:44:50"
+      "state": "Uttar Pradesh"
     },
     {
-      "id": 213,
+      "id": 11349,
       "source_portal": "Uttar Pradesh Subordinate Service Selection Commission (UPSSSC)",
       "source_url": "https://upsssc.gov.in//default.aspx",
       "title": "UPSSSC Forest Guard / Wild Life Guard Mains Answer Key 2026",
       "category": "ANSWER_KEY",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://drive.google.com/file/d/1e6W2iZlR7t9tdaeD-6baWpGpEAorOZ1o/view?usp=sharing",
       "action_url": "https://upsssc.gov.in/upssscadmitcard/admitCard.aspx?ID=MAIN",
       "extracted_data": {
@@ -216594,18 +217054,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-11-21 19:44:50",
       "qualification_level": "Graduate",
       "sector": "State",
-      "state": "Uttar Pradesh",
-      "created_at": "2026-11-21 19:44:50"
+      "state": "Uttar Pradesh"
     },
     {
-      "id": 212,
+      "id": 11348,
       "source_portal": "National Board of Examination (NBE)",
       "source_url": "https://natboard.edu.in/",
       "title": "NBEMS NAT Board Group A B C Various Post Answer Key 2026",
       "category": "ANSWER_KEY",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://natboard.edu.in/viewNotice.php?NBE=SE44bEQ1NkExaGdCcDRvL3pRYk0zUT09",
       "action_url": "https://cdn3.digialm.com/EForms/configuredHtml/1815/101418/login.html",
       "extracted_data": {
@@ -216616,18 +217076,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-11-21 19:44:50",
       "qualification_level": "Graduate",
       "sector": "Education / Admission",
-      "state": "Uttar Pradesh",
-      "created_at": "2026-11-21 19:44:50"
+      "state": "Uttar Pradesh"
     },
     {
-      "id": 211,
+      "id": 11347,
       "source_portal": "Uttarakhand Board of School Education (UBSE)",
       "source_url": "https://ukutet.com/",
       "title": "Uttarakhand UK TET UTET Answer Key 2026",
       "category": "ANSWER_KEY",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://ukutet.com/",
       "action_url": "https://ukutet.com/",
       "extracted_data": {
@@ -216638,18 +217098,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-11-21 19:44:50",
       "qualification_level": "B.Ed / Teaching",
       "sector": "Teaching",
-      "state": "Uttarakhand",
-      "created_at": "2026-11-21 19:44:50"
+      "state": "Uttarakhand"
     },
     {
-      "id": 210,
+      "id": 11346,
       "source_portal": "Staff Selection Commission SSC",
       "source_url": "https://ssc.gov.in/",
       "title": "SSC Junior Engineer JE Paper \u2013 1 Answer Key 2026",
       "category": "ANSWER_KEY",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/JE_Telecommunication_tentative_answer%20key_09122026.pdf",
       "action_url": "https://ssc.gov.in/login",
       "extracted_data": {
@@ -216660,18 +217120,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-12-11 11:02:39",
       "qualification_level": "Diploma / Engineering",
       "sector": "Central Govt",
-      "state": "All India",
-      "created_at": "2026-12-10 12:00:22"
+      "state": "All India"
     },
     {
-      "id": 209,
+      "id": 11345,
       "source_portal": "High Court of Judicature at Allahabad",
       "source_url": "https://www.allahabadhighcourt.in/",
       "title": "Allahabad High Court AHC Private Secretary Answer Key 2026",
       "category": "ANSWER_KEY",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://www.allahabadhighcourt.in/event/event_27613_20-11-2026.pdf",
       "action_url": "https://cdn.digialm.com/EForms/configuredHtml/970/103300/0y8mziEd1Eo3Ftg5pK/login.html",
       "extracted_data": {
@@ -216682,18 +217142,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-12-11 11:02:39",
       "qualification_level": "Graduate",
       "sector": "Judiciary",
-      "state": "Uttar Pradesh",
-      "created_at": "2026-12-10 12:00:22"
+      "state": "Uttar Pradesh"
     },
     {
-      "id": 208,
+      "id": 11344,
       "source_portal": "Rajasthan Staff Selection Board (RSSB)",
       "source_url": "https://rssb.rajasthan.gov.in/",
       "title": "RSSB Graduate Level CET Syllabus 2026",
       "category": "SYLLABUS",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://www.india.gov.in/",
       "action_url": "https://sso.rajasthan.gov.in/",
       "extracted_data": {
@@ -216704,18 +217164,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-12-11 11:02:39",
       "qualification_level": "Graduate",
       "sector": "Banking",
-      "state": "Rajasthan",
-      "created_at": "2026-12-10 12:00:22"
+      "state": "Rajasthan"
     },
     {
-      "id": 207,
+      "id": 11343,
       "source_portal": "Uttar Pradesh Subordinate Service Selection Commission (UPSSSC)",
       "source_url": "http://upsssc.gov.in/Default.aspx",
       "title": "UPSSSC Moharir 2022 Exam Syllabus",
       "category": "SYLLABUS",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://upsssc.gov.in//ViewPdf.aspx?qs4jfxk1AT7h9/b/e9nM4SXA6Kysnc2R0gwiRtPemMU=",
       "action_url": "https://bit.ly/3sJgPmO",
       "extracted_data": {
@@ -216726,18 +217186,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-12-11 11:02:39",
       "qualification_level": "Graduate",
       "sector": "Central Govt",
-      "state": "Uttar Pradesh",
-      "created_at": "2026-12-10 12:00:22"
+      "state": "Uttar Pradesh"
     },
     {
-      "id": 206,
+      "id": 11342,
       "source_portal": "Uttar Pradesh Education Service Selection Commission UPESSC",
       "source_url": "https://upessc.up.gov.in/",
       "title": "UPESSC Principal Syllabus 2026",
       "category": "SYLLABUS",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://upessc.up.gov.in/Notice/6d11-84f1-45db-c3a5-6f3c.pdf",
       "action_url": "https://principalhe.upessc.org/otr/",
       "extracted_data": {
@@ -216748,18 +217208,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-12-11 11:02:39",
       "qualification_level": "Graduate",
       "sector": "Teaching",
-      "state": "Uttar Pradesh",
-      "created_at": "2026-12-10 12:00:22"
+      "state": "Uttar Pradesh"
     },
     {
-      "id": 205,
+      "id": 11341,
       "source_portal": "Consortium of National Law Universities",
       "source_url": "https://consortiumofnlus.ac.in/",
       "title": "CLAT 2027 UG PG Syllabus",
       "category": "SYLLABUS",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://s3.ap-south-1.amazonaws.com/files2027.consortiumofnlus.ac.in/sites/consortiumofnlus.ac.in/entity-uploads/notification/attachment/Attachment_e45ec3b79ed04b9889e77c41536e429c_84196.pdf",
       "action_url": "https://consortiumofnlus.ac.in/clat-2027/",
       "extracted_data": {
@@ -216770,18 +217230,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-12-11 11:02:39",
       "qualification_level": "ITI / Diploma",
       "sector": "Banking",
-      "state": "All India",
-      "created_at": "2026-12-10 12:00:22"
+      "state": "All India"
     },
     {
-      "id": 204,
+      "id": 11340,
       "source_portal": "Uttar Pradesh Subordinate Service Selection Commission (UPSSSC)",
       "source_url": "https://upsssc.gov.in/",
       "title": "UPSSSC PET 2026 Syllabus",
       "category": "SYLLABUS",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://upsssc.gov.in//ViewPdf.aspx?TkC8ZsZcTGug9kOyEK2hNa1dulW7i8MRKIUh0C2a+UY=",
       "action_url": "https://upsssc.gov.in/Online_App/SearchRefNo.aspx",
       "extracted_data": {
@@ -216792,18 +217252,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-12-11 11:02:39",
       "qualification_level": "Graduate",
       "sector": "Central Govt",
-      "state": "Uttar Pradesh",
-      "created_at": "2026-12-10 12:00:22"
+      "state": "Uttar Pradesh"
     },
     {
-      "id": 203,
+      "id": 11339,
       "source_portal": "Uttar Pradesh Education Service Selection Commission (UPESSC)",
       "source_url": "https://upessc.up.gov.in/",
       "title": "UPESSC UP TGT, UP PGT Syllabus 2026",
       "category": "SYLLABUS",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://upessc.up.gov.in/",
       "action_url": "https://upessc.up.gov.in/",
       "extracted_data": {
@@ -216814,18 +217274,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-12-11 11:02:39",
       "qualification_level": "Post Graduate",
       "sector": "Teaching",
-      "state": "Uttar Pradesh",
-      "created_at": "2026-12-10 12:00:22"
+      "state": "Uttar Pradesh"
     },
     {
-      "id": 202,
+      "id": 11338,
       "source_portal": "Uttar Pradesh Subordinate Service Selection Commission (UPSSSC)",
       "source_url": "https://upsssc.gov.in/",
       "title": "UPSSSC Scientific / Lab Assistant Exam Syllabus 2026",
       "category": "SYLLABUS",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://upsssc.gov.in/ViewPdf.aspx?sW91nE7NciLdHO1e8e0+/nDq8f/eUYUtQ+d+3wwM2mw=",
       "action_url": "https://upsssc.gov.in//AllNotifications.aspx",
       "extracted_data": {
@@ -216836,18 +217296,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-12-11 11:02:39",
       "qualification_level": "Graduate",
       "sector": "Central Govt",
-      "state": "Uttar Pradesh",
-      "created_at": "2026-12-10 12:00:22"
+      "state": "Uttar Pradesh"
     },
     {
-      "id": 201,
+      "id": 11337,
       "source_portal": "Uttar Pradesh Subordinate Service Selection Commission (UPSSSC)",
       "source_url": "https://upsssc.gov.in/",
       "title": "UPSSSC Livestock Extension Officer Syllabus 2026",
       "category": "SYLLABUS",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://upsssc.gov.in/ViewPdf.aspx?F8Dh6e4k/8VSvZjGtY8DefrgJvyMPq/fzvK8R1tQ/b8=",
       "action_url": "https://upsssc.gov.in/AllNotifications.aspx",
       "extracted_data": {
@@ -216858,18 +217318,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-12-11 11:02:39",
       "qualification_level": "Graduate",
       "sector": "Central Govt",
-      "state": "Uttar Pradesh",
-      "created_at": "2026-12-10 12:00:22"
+      "state": "Uttar Pradesh"
     },
     {
-      "id": 200,
+      "id": 11336,
       "source_portal": "Uttar Pradesh Subordinate Service Selection Commission (UPSSSC)",
       "source_url": "https://upsssc.gov.in/",
       "title": "UPSSSC Veterinary Pharmacist Syllabus 2026",
       "category": "SYLLABUS",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://upsssc.gov.in/ViewPdf.aspx?F8Dh6e4k/8WAfA+y6hhRGOBu1wa/ODBNqBcEvU5JpvI=",
       "action_url": "https://upsssc.gov.in/",
       "extracted_data": {
@@ -216880,18 +217340,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-12-11 11:02:39",
       "qualification_level": "Medical / Nursing",
       "sector": "Central Govt",
-      "state": "Uttar Pradesh",
-      "created_at": "2026-12-10 12:00:22"
+      "state": "Uttar Pradesh"
     },
     {
-      "id": 199,
+      "id": 11335,
       "source_portal": "Staff Selection Commission (SSC)",
       "source_url": "https://upessc.up.gov.in/",
       "title": "UPESSC UP Super TET (Assistant Teacher) Primary & Junior Level Syllabus 2026",
       "category": "SYLLABUS",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://ssc.gov.in/",
       "action_url": "https://upessc.up.gov.in/",
       "extracted_data": {
@@ -216902,18 +217362,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-12-11 11:02:39",
       "qualification_level": "B.Ed / Teaching",
       "sector": "Teaching",
-      "state": "Uttar Pradesh",
-      "created_at": "2026-12-10 12:00:22"
+      "state": "Uttar Pradesh"
     },
     {
-      "id": 198,
+      "id": 11334,
       "source_portal": "Staff Selection Commission SSC",
       "source_url": "https://ssc.gov.in/",
       "title": "SSC Junior Engineer JE 2026 Paper I & II Exam Syllabus",
       "category": "SYLLABUS",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/JE_Telecommunication_tentative_answer%20key_09122026.pdf",
       "action_url": "https://ssc.gov.in/login",
       "extracted_data": {
@@ -216924,18 +217384,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-12-11 11:02:39",
       "qualification_level": "Diploma / Engineering",
       "sector": "Central Govt",
-      "state": "All India",
-      "created_at": "2026-12-10 12:00:22"
+      "state": "All India"
     },
     {
-      "id": 197,
+      "id": 11333,
       "source_portal": "Staff Selection Commission SSC",
       "source_url": "https://ssc.gov.in/",
       "title": "SSC 10+2 CHSL Tier I, Tier II Exam Syllabus 2026",
       "category": "SYLLABUS",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/notice_23112026.pdf",
       "action_url": "https://ssc.gov.in/login",
       "extracted_data": {
@@ -216946,18 +217406,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-12-11 11:02:39",
       "qualification_level": "12th Pass",
       "sector": "Defence",
-      "state": "All India",
-      "created_at": "2026-12-10 12:00:22"
+      "state": "All India"
     },
     {
-      "id": 196,
+      "id": 11332,
       "source_portal": "Uttar Pradesh Education Service Selection Commission (UPESSC)",
       "source_url": "https://upessc.up.gov.in/",
       "title": "UP Assistant Teacher Primary Class 1 to 5 Exam Syllabus 2026",
       "category": "SYLLABUS",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://www.upessc.up.gov.in/Notice/7d40-9825-44f9-3ff9-66b7.pdf",
       "action_url": "https://apply.upessc.org/login",
       "extracted_data": {
@@ -216968,18 +217428,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-12-11 11:02:39",
       "qualification_level": "B.Ed / Teaching",
       "sector": "Teaching",
-      "state": "Uttar Pradesh",
-      "created_at": "2026-12-10 12:00:22"
+      "state": "Uttar Pradesh"
     },
     {
-      "id": 195,
+      "id": 11331,
       "source_portal": "Uttar Pradesh Subordinate Service Selection Commission (UPSSSC)",
       "source_url": "https://upsssc.gov.in/",
       "title": "UPSSSC 10+2 Inter Level Lower PCS Syllabus 2026",
       "category": "SYLLABUS",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://ssc.gov.in/",
       "action_url": "https://upsssc.gov.in/Interface/Pet_Applicant_Login.aspx?XypFBQE4iV1c253zIzQf/1bfpwtafzhKkoX7oscb7lw=",
       "extracted_data": {
@@ -216990,18 +217450,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-12-11 11:02:39",
       "qualification_level": "12th Pass",
       "sector": "Central Govt",
-      "state": "Uttar Pradesh",
-      "created_at": "2026-12-10 12:00:22"
+      "state": "Uttar Pradesh"
     },
     {
-      "id": 194,
+      "id": 11330,
       "source_portal": "Uttar Pradesh Public Service Commission UPPSC",
       "source_url": "https://uppsc.up.nic.in/",
       "title": "UPPSC Civil Judge PCS J Pre Mains Syllabus 2026",
       "category": "SYLLABUS",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://www.india.gov.in/",
       "action_url": "https://uppsc.up.nic.in/",
       "extracted_data": {
@@ -217012,18 +217472,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-12-11 11:02:39",
       "qualification_level": "Law / LLB",
       "sector": "Banking",
-      "state": "Uttar Pradesh",
-      "created_at": "2026-12-10 12:00:22"
+      "state": "Uttar Pradesh"
     },
     {
-      "id": 193,
+      "id": 11329,
       "source_portal": "Consortium of National Law Universities",
       "source_url": "https://consortiumofnlus.ac.in/",
       "title": "CLAT 2027 Admission Online Form",
       "category": "ADMISSION",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://s3.ap-south-1.amazonaws.com/files2027.consortiumofnlus.ac.in/sites/consortiumofnlus.ac.in/entity-uploads/notification/attachment/Attachment_e45ec3b79ed04b9889e77c41536e429c_84196.pdf",
       "action_url": "https://consortiumofnlus.ac.in/clat-2027/",
       "extracted_data": {
@@ -217034,18 +217494,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-12-11 11:02:39",
       "qualification_level": "ITI / Diploma",
       "sector": "Banking",
-      "state": "All India",
-      "created_at": "2026-12-10 12:00:22"
+      "state": "All India"
     },
     {
-      "id": 192,
+      "id": 11328,
       "source_portal": "State Council for Vocational Training, UP",
       "source_url": "https://scvtup.in/en",
       "title": "UP SCVTUP ITI Admissions Online Form 2026",
       "category": "ADMISSION",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://admissionscvtup.in/allotmentresult/General/FrmchkAllotedStudent.aspx",
       "action_url": "https://admissionscvtup.in/apps/frmTraineeRegistration.aspx",
       "extracted_data": {
@@ -217056,18 +217516,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-12-11 11:02:39",
       "qualification_level": "ITI / Diploma",
       "sector": "Banking",
-      "state": "Uttar Pradesh",
-      "created_at": "2026-12-10 12:00:22"
+      "state": "Uttar Pradesh"
     },
     {
-      "id": 191,
+      "id": 11327,
       "source_portal": "Simultala Awasiya Vidyalaya SAV",
       "source_url": "https://savbihar.ac.in/",
       "title": "SAV Jamui Bihar Class VI 6th Admission Online Form 2027",
       "category": "ADMISSION",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://d1jc693cg4vn2g.cloudfront.net/simultala-sixth/simultala-6-noti-18-08-26.pdf",
       "action_url": "https://www.biharsimultala.com/login",
       "extracted_data": {
@@ -217078,18 +217538,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-12-11 11:02:39",
       "qualification_level": "Graduate",
       "sector": "Banking",
-      "state": "Bihar",
-      "created_at": "2026-12-10 12:00:22"
+      "state": "Bihar"
     },
     {
-      "id": 190,
+      "id": 11326,
       "source_portal": "National Testing Agency NTA",
       "source_url": "https://mcc.nic.in/ug-medical-counselling/",
       "title": "NEET UG 2026 Online Counselling",
       "category": "ADMISSION",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://cdnbbsr.s3waas.gov.in/s3e0f7a4d0ef9b84b83b693bbf3feb8e6e/uploads/2026/08/20260801170630.pdf",
       "action_url": "https://examinationservices.nic.in/neetc2026/root/Home.aspx?enc=Ei4cajBkK1gZSfgr53ImFcFR+natXIEjJ1rCf6DMgOr0FO08ClwO9m4YYQvMGcVT",
       "extracted_data": {
@@ -217100,18 +217560,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-12-11 11:02:39",
       "qualification_level": "Graduate",
       "sector": "Education / Admission",
-      "state": "All India",
-      "created_at": "2026-12-10 12:00:22"
+      "state": "All India"
     },
     {
-      "id": 189,
+      "id": 11325,
       "source_portal": "Jawahar Navodaya Vidyalaya JNV",
       "source_url": "https://cbseitms.rcil.gov.in/nvs/",
       "title": "NVS Class 6th Admissions Online Form 2027 Date Extended",
       "category": "ADMISSION",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://cbseitms.rcil.gov.in/nvs/assets/pdf/Final_Prospectus_2027.pdf",
       "action_url": "https://cbseitms.rcil.gov.in/nvs/Index/Registration",
       "extracted_data": {
@@ -217122,18 +217582,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-12-11 11:02:39",
       "qualification_level": "Graduate",
       "sector": "Banking",
-      "state": "All India",
-      "created_at": "2026-12-10 12:00:22"
+      "state": "All India"
     },
     {
-      "id": 188,
+      "id": 11324,
       "source_portal": "Government Recruitment Commission",
       "source_url": "https://updeled.gov.in/",
       "title": "UP DELED Online Counselling 2026",
       "category": "ADMISSION",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://updeled.gov.in/PDFFile/Press_Release_07082026.pdf",
       "action_url": "https://updeled.gov.in/Registration/DReghomeD.aspx",
       "extracted_data": {
@@ -217144,18 +217604,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-12-11 11:02:39",
       "qualification_level": "Graduate",
       "sector": "Education / Admission",
-      "state": "Uttar Pradesh",
-      "created_at": "2026-12-10 12:00:22"
+      "state": "Uttar Pradesh"
     },
     {
-      "id": 187,
+      "id": 11323,
       "source_portal": "Government Recruitment Commission",
       "source_url": "https://allduniv.ac.in/",
       "title": "Allahabad University PHd Admissions Online Form 2026",
       "category": "ADMISSION",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://allduniv.ac.in/upload/file_collection/PhD%20Admission%20Brochure-2026.pdf",
       "action_url": "https://aupravesh2026.cbtexam.in/Home/Applicationform.aspx",
       "extracted_data": {
@@ -217166,18 +217626,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-12-11 11:02:39",
       "qualification_level": "Post Graduate",
       "sector": "Education / Admission",
-      "state": "Uttar Pradesh",
-      "created_at": "2026-12-10 12:00:22"
+      "state": "Uttar Pradesh"
     },
     {
-      "id": 186,
+      "id": 11322,
       "source_portal": "National Testing Agency (NTA)",
       "source_url": "https://exams.nta.nic.in/",
       "title": "NTA RIMCEE Class 8th Admissions Online Form 2027",
       "category": "ADMISSION",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://cdnbbsr.s3waas.gov.in/s388a839f2f6f1427879fc33ee4acf4f66/uploads/2026/11/202611301546907231.pdf",
       "action_url": "https://examinationservices.nic.in/ExamSys26Part2/Root/Home.aspx?enc=Ei4cajBkK1gZSfgr53ImFQBut9oTMxhETt9bNm6zcP2ghS+a59eor30/A5h2io4z",
       "extracted_data": {
@@ -217188,18 +217648,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-12-11 11:02:39",
       "qualification_level": "Graduate",
       "sector": "Banking",
-      "state": "All India",
-      "created_at": "2026-12-10 12:00:22"
+      "state": "All India"
     },
     {
-      "id": 185,
+      "id": 11321,
       "source_portal": "Bihar School Examination Board (BSEB)",
       "source_url": "https://biharboardonline.com/",
       "title": "Bihar Library Eligibility Test BLET Online Form 2026",
       "category": "ADMISSION",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://www.india.gov.in/",
       "action_url": "https://sletregistration.cbrt.co.in/",
       "extracted_data": {
@@ -217210,18 +217670,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-12-11 11:02:39",
       "qualification_level": "Graduate",
       "sector": "Education / Admission",
-      "state": "Bihar",
-      "created_at": "2026-12-10 12:00:22"
+      "state": "Bihar"
     },
     {
-      "id": 184,
+      "id": 11320,
       "source_portal": "IIM Indian Institute of Management IIM",
       "source_url": "https://iimcat.ac.in/",
       "title": "IIM CAT Admission Online Form 2026 Date Extended",
       "category": "ADMISSION",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://g03.tcsion.com//per/g03/pub/726/EForms/image/ImageDocUpload/71161/7/2002639871.pdf",
       "action_url": "https://iimcat.ac.in/",
       "extracted_data": {
@@ -217232,18 +217692,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-12-11 11:02:39",
       "qualification_level": "Graduate",
       "sector": "Education / Admission",
-      "state": "All India",
-      "created_at": "2026-12-10 12:00:22"
+      "state": "All India"
     },
     {
-      "id": 183,
+      "id": 11319,
       "source_portal": "Government Recruitment Commission",
       "source_url": "https://uprtou.ac.in/",
       "title": "UPRTOU Ph.D Entrance Exam Admission Online Form 2026",
       "category": "ADMISSION",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://uprtouphd.co.in/api/phdentrance/phd_Info_brochure_2026-27.pdf",
       "action_url": "https://uprtouphd.co.in/api/phdentrance/",
       "extracted_data": {
@@ -217254,18 +217714,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-12-11 11:02:39",
       "qualification_level": "B.Ed / Teaching",
       "sector": "Teaching",
-      "state": "All India",
-      "created_at": "2026-12-10 12:00:22"
+      "state": "All India"
     },
     {
-      "id": 182,
+      "id": 11318,
       "source_portal": "Indian Institute of Technology IIT Kharagpur",
       "source_url": "https://jam.iitkgp.ac.in/",
       "title": "IIT JAM 2027 Online Form",
       "category": "ADMISSION",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://jam.iitkgp.ac.in/docs/Info_Brochure.pdf",
       "action_url": "https://jam.iitkgp.ac.in/index.html",
       "extracted_data": {
@@ -217276,18 +217736,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-12-11 11:02:39",
       "qualification_level": "Post Graduate",
       "sector": "Banking",
-      "state": "All India",
-      "created_at": "2026-12-10 12:00:22"
+      "state": "All India"
     },
     {
-      "id": 181,
+      "id": 11317,
       "source_portal": "Indian Institute of Technology IIT Madras",
       "source_url": "https://gate2027.iitm.ac.in/",
       "title": "IIT GATE 2027 Online Form | Re-Open",
       "category": "ADMISSION",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://gate2027.iitm.ac.in/static/doc/IB/GATE2027-IB_v1.pdf",
       "action_url": "https://goaps.iitm.ac.in/login",
       "extracted_data": {
@@ -217298,18 +217758,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-12-11 11:02:39",
       "qualification_level": "Post Graduate",
       "sector": "Education / Admission",
-      "state": "All India",
-      "created_at": "2026-12-10 12:00:22"
+      "state": "All India"
     },
     {
-      "id": 180,
+      "id": 11316,
       "source_portal": "UP SWD Social Welfare Department, Uttar Pradesh",
       "source_url": "https://scholarship.up.gov.in/",
       "title": "UP Scholarship Online Form 2026 (All Course)",
       "category": "ADMISSION",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://scholarship.up.gov.in/pdfs/92-2026-1940-26-3-2026-1513982%20Mail.pdf",
       "action_url": "https://scholarship.up.gov.in/Popup.aspx",
       "extracted_data": {
@@ -217320,18 +217780,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-12-11 11:02:39",
       "qualification_level": "10th Pass",
       "sector": "Banking",
-      "state": "Uttar Pradesh",
-      "created_at": "2026-12-10 12:00:22"
+      "state": "Uttar Pradesh"
     },
     {
-      "id": 179,
+      "id": 11315,
       "source_portal": "National Testing Agency NTA",
       "source_url": "https://jeemain.nta.nic.in/",
       "title": "NTA JEEMAIN 2027 Online Form",
       "category": "ADMISSION",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://nta.ac.in/Download/Notice/Notice_20261030202143.pdf",
       "action_url": "https://examinationservices.nic.in/JeeMaink2027/root/Home.aspx?enc=Ei4cajBkK1gZSfgr53ImFVj34FesvYg1WX45sPjGXBr/RK0fiT9U+NCx0+00pns5",
       "extracted_data": {
@@ -217342,18 +217802,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-11-21 19:44:50",
       "qualification_level": "Graduate",
       "sector": "Education / Admission",
-      "state": "All India",
-      "created_at": "2026-11-21 19:44:50"
+      "state": "All India"
     },
     {
-      "id": 178,
+      "id": 11314,
       "source_portal": "All India Bar Examination AIBE 22nd",
       "source_url": "https://www.allindiabarexamination.com/",
       "title": "All India Bar Exam AIBE 22nd XXII Online Correction Edit Form 2026",
       "category": "ADMISSION",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://aibe.digivarsity.online/NoticeFiles/Objection/AIBE-XXII/Provisonal_AnswerKeys.pdf",
       "action_url": "https://aibe.digivarsity.online/WebApp/Forms/UserAuthentication.aspx",
       "extracted_data": {
@@ -217364,18 +217824,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-12-11 11:02:39",
       "qualification_level": "Graduate",
       "sector": "Banking",
-      "state": "All India",
-      "created_at": "2026-12-10 12:00:22"
+      "state": "All India"
     },
     {
-      "id": 177,
+      "id": 11313,
       "source_portal": "National Testing Agency (NTA)",
       "source_url": "https://exams.nta.nic.in/sainik-school-society/",
       "title": "NTA All India Sainik School AISSEE 2027 Correction Date",
       "category": "ADMISSION",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://nta.ac.in/Download/Notice/Notice_20261210140310.pdf",
       "action_url": "https://examinationservices.nic.in/ExamSys27/root/CandidateLogin.aspx?enc=Ei4cajBkK1gZSfgr53ImFW8P1Xap7O/lqTK2sIa/rRALVvvLMEYCALOMg/Z5nuRz",
       "extracted_data": {
@@ -217386,18 +217846,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-12-11 11:02:39",
       "qualification_level": "Graduate",
       "sector": "Banking",
-      "state": "All India",
-      "created_at": "2026-12-10 12:00:22"
+      "state": "All India"
     },
     {
-      "id": 176,
+      "id": 11312,
       "source_portal": "National Testing Agency (NTA)",
       "source_url": "https://exams.nta.nic.in/acccee/",
       "title": "NTA Army Cadet College ACCCEE Admission Online Form 2027 | Date Extended",
       "category": "ADMISSION",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://cdnbbsr.s3waas.gov.in/s388a839f2f6f1427879fc33ee4acf4f66/uploads/2026/12/202612022037761754.pdf",
       "action_url": "https://examinationservices.nic.in/ExamSys27/root/Home.aspx?enc=Ei4cajBkK1gZSfgr53ImFfIReqOof7MN8tkaESfXyg/s7G78rXRxW2Yu2swQwi3h",
       "extracted_data": {
@@ -217408,18 +217868,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-12-11 11:02:39",
       "qualification_level": "12th Pass",
       "sector": "Banking",
-      "state": "All India",
-      "created_at": "2026-12-10 12:00:22"
+      "state": "All India"
     },
     {
-      "id": 175,
+      "id": 11311,
       "source_portal": "National Testing Agency NTA",
       "source_url": "https://exams.nta.nic.in/niftee/",
       "title": "NTA NIFTEE Admission Correction / Edit Form 2027",
       "category": "ADMISSION",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://cdnbbsr.s3waas.gov.in/s388a839f2f6f1427879fc33ee4acf4f66/uploads/2026/11/20261114479976305.pdf",
       "action_url": "https://examinationservices.nic.in/ExamSys27/root/CandidateLogin.aspx?enc=Ei4cajBkK1gZSfgr53ImFeJo/GYzQNCJSjiL7nIGKIwiAxh45fzHSO4Rk3U/r1Gx",
       "extracted_data": {
@@ -217430,18 +217890,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-12-11 11:02:39",
       "qualification_level": "Graduate",
       "sector": "Education / Admission",
-      "state": "All India",
-      "created_at": "2026-12-10 12:00:22"
+      "state": "All India"
     },
     {
-      "id": 174,
+      "id": 11310,
       "source_portal": "National Testing Agency (NTA)",
       "source_url": "https://exams.nta.nic.in/shreshta/",
       "title": "NTA SHRESTHA (NETS) Admission Online Form 2027",
       "category": "ADMISSION",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://cdnbbsr.s3waas.gov.in/s388a839f2f6f1427879fc33ee4acf4f66/uploads/2026/11/202611142125034006.pdf",
       "action_url": "https://examinationservices.nic.in/ExamSys27/root/Home.aspx?enc=Ei4cajBkK1gZSfgr53ImFbmsWIFp8cP+EcNin38f52oS3UsiWAPZA/Er8UiK3Jum",
       "extracted_data": {
@@ -217452,18 +217912,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-12-11 11:02:39",
       "qualification_level": "10th Pass",
       "sector": "Banking",
-      "state": "All India",
-      "created_at": "2026-12-10 12:00:22"
+      "state": "All India"
     },
     {
-      "id": 173,
+      "id": 11309,
       "source_portal": "Chhattisgarh Board of Secondary Education Raipur CGBSE",
       "source_url": "https://cgbse.nic.in/",
       "title": "Chhattisgarh Board CGBSE 10th, 12th Time Table 2027",
       "category": "RESULT",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://cgbse.nic.in/Documents/2026/TIME_TABLE_2027.PDF",
       "action_url": "https://cgbse.nic.in/",
       "extracted_data": {
@@ -217474,18 +217934,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-12-07 00:13:08",
       "qualification_level": "10th Pass",
       "sector": "Defence",
-      "state": "Chhattisgarh",
-      "created_at": "2026-12-07 00:13:08"
+      "state": "Chhattisgarh"
     },
     {
-      "id": 172,
+      "id": 11308,
       "source_portal": "Madhya Pradesh Public Service Commission (MPPSC)",
       "source_url": "https://www.india.gov.in/",
       "title": "MPPSC Exam Calendar 2027",
       "category": "RESULT",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://www.india.gov.in/",
       "action_url": "https://www.india.gov.in/",
       "extracted_data": {
@@ -217496,18 +217956,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-12-07 00:13:08",
       "qualification_level": "12th/Graduate",
       "sector": "State",
-      "state": "Madhya Pradesh",
-      "created_at": "2026-12-07 00:13:08"
+      "state": "Madhya Pradesh"
     },
     {
-      "id": 171,
+      "id": 11307,
       "source_portal": "Uttar Pradesh Education Service Selection Commission UPESSC",
       "source_url": "https://upessc.up.gov.in/",
       "title": "UPESSC UP Principal Result 2026",
       "category": "RESULT",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://upessc.up.gov.in/Notice/1847-3021-473e-f4b1-4a3e.pdf",
       "action_url": "https://admitcards.upessc.org/login",
       "extracted_data": {
@@ -217518,18 +217978,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-12-07 00:13:08",
       "qualification_level": "Graduate",
       "sector": "Teaching",
-      "state": "Uttar Pradesh",
-      "created_at": "2026-12-07 00:13:08"
+      "state": "Uttar Pradesh"
     },
     {
-      "id": 170,
+      "id": 11306,
       "source_portal": "Uttar Pradesh Education Service Selection Commission (UPESSC)",
       "source_url": "https://upessc.up.gov.in/",
       "title": "UPESSC UP Special TET E Certificate Download 2026",
       "category": "RESULT",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://upessc.up.gov.in/Notice/fb6e-2112-4a1d-b1d7-22f8.pdf",
       "action_url": "https://www.upessc.net/specialTETresultsnov2026/Login.aspx",
       "extracted_data": {
@@ -217540,18 +218000,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-12-11 11:02:39",
       "qualification_level": "B.Ed / Teaching",
       "sector": "Teaching",
-      "state": "Uttar Pradesh",
-      "created_at": "2026-12-10 12:00:22"
+      "state": "Uttar Pradesh"
     },
     {
-      "id": 169,
+      "id": 11305,
       "source_portal": "High Court of Madhya Pradesh (MPHC)",
       "source_url": "https://portal.mphc.gov.in/",
       "title": "MP High Court MPHC Stenographer and AG III Exam Date 2026",
       "category": "ADMIT_CARD",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://mphc.gov.in/storage/PDF/web_pdf/RE/Notification%20No%20738%20of%20Stenographer%20Grade%20III%20District%20Court%20Exam%20Year%202026.pdf",
       "action_url": "https://cdn.digialm.com//EForms/configuredHtml/772/102013/XBWXcJ6Tz6lMMGMcqK/login.html",
       "extracted_data": {
@@ -217562,18 +218022,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-11-21 19:44:50",
       "qualification_level": "12th Pass",
       "sector": "Judiciary",
-      "state": "Madhya Pradesh",
-      "created_at": "2026-11-21 19:44:50"
+      "state": "Madhya Pradesh"
     },
     {
-      "id": 168,
+      "id": 11304,
       "source_portal": "DAV College Managing Committee",
       "source_url": "https://davrecruit.davcmc.in/index.html",
       "title": "DAV Staff Recruitment for Admit Card Available 2026",
       "category": "ADMIT_CARD",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://davrecruit.davcmc.in/gallery.html",
       "action_url": "https://davrecruit.davcmc.in/",
       "extracted_data": {
@@ -217584,18 +218044,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-11-21 19:21:18",
       "qualification_level": "Graduate",
       "sector": "Central Govt",
-      "state": "All India",
-      "created_at": "2026-11-21 19:21:18"
+      "state": "All India"
     },
     {
-      "id": 167,
+      "id": 11303,
       "source_portal": "Rajasthan Staff Selection Board (RSSB)",
       "source_url": "https://rssb.rajasthan.gov.in/",
       "title": "RSSB CET 10+2 Senior Secondary Level 2026 Exam City Details",
       "category": "ADMIT_CARD",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://www.india.gov.in/",
       "action_url": "https://recruitment.rajasthan.gov.in/",
       "extracted_data": {
@@ -217606,18 +218066,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-11-21 19:44:50",
       "qualification_level": "12th Pass",
       "sector": "Banking",
-      "state": "Rajasthan",
-      "created_at": "2026-11-21 19:44:50"
+      "state": "Rajasthan"
     },
     {
-      "id": 166,
+      "id": 11302,
       "source_portal": "Consortium of National Law Universities",
       "source_url": "https://consortiumofnlus.ac.in/",
       "title": "CLAT Common Law Admission Test Admit Card Available 2027",
       "category": "ADMIT_CARD",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://s3.ap-south-1.amazonaws.com/files2027.consortiumofnlus.ac.in/sites/clat2027.consortiumofnlus.ac.in/entity-uploads/notification/attachment/Attachment_720cecc826d8402ab20d3772002b5c77_36562.pdf",
       "action_url": "https://consortiumofnlus.ac.in/clat-2027",
       "extracted_data": {
@@ -217628,18 +218088,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-11-21 19:36:36",
       "qualification_level": "ITI / Diploma",
       "sector": "Banking",
-      "state": "All India",
-      "created_at": "2026-11-21 19:36:36"
+      "state": "All India"
     },
     {
-      "id": 165,
+      "id": 11301,
       "source_portal": "State Bank of India (SBI)",
       "source_url": "https://sbi.bank.in/web/careers/current-openings",
       "title": "SBI SCO Various Manager Post Online Form 2026",
       "category": "LATEST_JOB",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://sbi.bank.in/documents/77530/57941334/20112026_Final_ADV_CRPD_SCO_2026-27_31.pdf/30ed8874-9669-c1eb-17bd-e8e4dfe534bb?t=1795161793708",
       "action_url": "https://ibpsreg.ibps.in/sbifteoct26/",
       "extracted_data": {
@@ -217650,18 +218110,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-11-21 19:44:50",
       "qualification_level": "Graduate",
       "sector": "Bank",
-      "state": "All India",
-      "created_at": "2026-11-21 19:44:50"
+      "state": "All India"
     },
     {
-      "id": 164,
+      "id": 11300,
       "source_portal": "Damodar Valley Corporation DVC",
       "source_url": "https://www.dvc.gov.in/",
       "title": "Damodar Valley Corporation Apply Online Form 2026",
       "category": "LATEST_JOB",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://www.dvc.gov.in/storage/app/notice_qr/notice_5819639c38e595d23131b6afea0d29f2295.pdf",
       "action_url": "https://www.dvc.gov.in/cms-web/recruitment_dvc",
       "extracted_data": {
@@ -217672,18 +218132,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-11-21 18:12:48",
       "qualification_level": "Graduate",
       "sector": "Central Govt",
-      "state": "All India",
-      "created_at": "2026-11-21 18:12:48"
+      "state": "All India"
     },
     {
-      "id": 163,
+      "id": 11299,
       "source_portal": "Government Recruitment Commission",
       "source_url": "https://prayagraj.nic.in/",
       "title": "Atal Awasiya School Prayagraj Class 6th, 9th Admissions 2026",
       "category": "ADMISSION",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://www.india.gov.in/",
       "action_url": "https://avs.upbocw.in/",
       "extracted_data": {
@@ -217694,18 +218154,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-12-11 11:02:39",
       "qualification_level": "Graduate",
       "sector": "Education / Admission",
-      "state": "All India",
-      "created_at": "2026-12-10 12:00:22"
+      "state": "All India"
     },
     {
-      "id": 162,
+      "id": 11298,
       "source_portal": "Uttar Pradesh Subordinate Service Selection Commission (UPSSSC)",
       "source_url": "https://upsssc.gov.in/",
       "title": "UPSSSC Computer Operator Eligibility Result 2026",
       "category": "RESULT",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://upsssc.gov.in//ViewPdf.aspx?APVifkSIbpI6o/UAY3tE7d4ax5BrDpM9ucbEi7fpKSQ=",
       "action_url": "https://upsssc.gov.in/ResultsDire.aspx",
       "extracted_data": {
@@ -217716,40 +218176,40 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-12-07 00:13:08",
       "qualification_level": "Graduate",
       "sector": "State",
-      "state": "Uttar Pradesh",
-      "created_at": "2026-12-07 00:13:08"
+      "state": "Uttar Pradesh"
     },
     {
-      "id": 161,
+      "id": 11297,
       "source_portal": "Uttar Pradesh Subordinate Service Selection Commission (UPSSSC)",
       "source_url": "https://upsssc.gov.in/",
       "title": "UPSSSC Veterinary Pharmacist Eligibility Result 2026",
       "category": "RESULT",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://upsssc.gov.in//ViewPdf.aspx?APVifkSIbpLnTocGqeeI4kEOXU/XE3awkeAfWdv5x2Q=",
       "action_url": "https://upsssc.gov.in/ResultsDire.aspx",
       "extracted_data": {
-        "education": "Medical / Nursing",
+        "education": "Graduate",
         "last_date": "Active 2026",
         "registration_url": "https://upsssc.gov.in/",
         "login_url": "https://upsssc.gov.in/ResultsDire.aspx"
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
-      "qualification_level": "Medical / Nursing",
-      "sector": "Central Govt",
-      "state": "Uttar Pradesh",
-      "created_at": "2026-12-10 13:55:15"
+      "created_at": "2026-12-10 13:55:15",
+      "qualification_level": "Graduate",
+      "sector": "State",
+      "state": "Uttar Pradesh"
     },
     {
-      "id": 160,
+      "id": 11296,
       "source_portal": "United India Insurance Company Limited (UIIC)",
       "source_url": "https://uiic.co.in/",
       "title": "United India Insurance UIIC AO Mains Admit Card 2026",
       "category": "ADMIT_CARD",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://uiic.co.in/web/sites/default/files/Recruitment_UiiC/UIIC-AO-notification-2026%20final.pdf",
       "action_url": "https://ibpsreg.ibps.in/uiicljul26/oecla_nov26/login.php?appid=f7318e812cd7ed08ba74ad0b466431f9",
       "extracted_data": {
@@ -217760,18 +218220,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-11-21 19:44:50",
       "qualification_level": "Graduate",
       "sector": "Central Govt",
-      "state": "All India",
-      "created_at": "2026-11-21 19:44:50"
+      "state": "All India"
     },
     {
-      "id": 159,
+      "id": 11295,
       "source_portal": "Supreme Court of India SCI",
       "source_url": "https://www.sci.gov.in/",
       "title": "Supreme Court of India Court Assistant Technical Online Form 2026",
       "category": "LATEST_JOB",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://g03.tcsion.com//per/g03/pub/726/EForms/image/ImageDocUpload/71161/7/9501583908.pdf",
       "action_url": "https://cdn3.digialm.com/EForms/configuredHtml/32912/103177/qFQ6pc28SKg3N2aijS/Index.html",
       "extracted_data": {
@@ -217782,18 +218242,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-11-21 19:44:50",
       "qualification_level": "Graduate",
       "sector": "Judiciary",
-      "state": "All India",
-      "created_at": "2026-11-21 19:44:50"
+      "state": "All India"
     },
     {
-      "id": 158,
+      "id": 11294,
       "source_portal": "Damodar Valley Corporation DVC",
       "source_url": "https://www.dvc.gov.in/",
       "title": "Damodar Valley Corporation Executive Trainee Online Form 2026",
       "category": "LATEST_JOB",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://www.dvc.gov.in/storage/app/notice_qr/notice_5819639c38e595d23131b6afea0d29f2295.pdf",
       "action_url": "https://www.dvc.gov.in/cms-web/recruitment_dvc",
       "extracted_data": {
@@ -217804,18 +218264,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-11-21 19:44:50",
       "qualification_level": "Graduate",
       "sector": "Central Govt",
-      "state": "All India",
-      "created_at": "2026-11-21 19:44:50"
+      "state": "All India"
     },
     {
-      "id": 157,
+      "id": 11293,
       "source_portal": "Uttar Pradesh Education Service Selection Commission (UPESSC)",
       "source_url": "https://upessc.up.gov.in/",
       "title": "UPESSC UP TGT Online Form 2026 | Extended",
       "category": "LATEST_JOB",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://upessc.up.gov.in/Notice/47ad-baf9-4893-45ef-1f16.pdf",
       "action_url": "https://apply.upessc.org/",
       "extracted_data": {
@@ -217826,18 +218286,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-11-21 19:44:50",
       "qualification_level": "Post Graduate",
       "sector": "Teaching",
-      "state": "Uttar Pradesh",
-      "created_at": "2026-11-21 19:44:50"
+      "state": "Uttar Pradesh"
     },
     {
-      "id": 156,
+      "id": 11292,
       "source_portal": "Uttar Pradesh Subordinate Service Selection Commission (UPSSSC)",
       "source_url": "https://upsssc.gov.in/",
       "title": "UPSSSC Livestock Extension Officer Eligibility Result 2026",
       "category": "RESULT",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://upsssc.gov.in/ViewPdf.aspx?odSdC9yivdTZ7KPFboEmQU/4B64bR1hafjFNjRKraZ4=",
       "action_url": "https://upsssc.gov.in/ResultsDire.aspx",
       "extracted_data": {
@@ -217848,18 +218308,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-12-11 11:02:39",
       "qualification_level": "Graduate",
       "sector": "Central Govt",
-      "state": "Uttar Pradesh",
-      "created_at": "2026-12-10 12:00:22"
+      "state": "Uttar Pradesh"
     },
     {
-      "id": 155,
+      "id": 11291,
       "source_portal": "DAV College Managing Committee",
       "source_url": "https://davrecruit.davcmc.in/index.html",
       "title": "DAV Public School Various Post Admit Card 2026",
       "category": "ADMIT_CARD",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://davrecruit.davcmc.in/gallery.html",
       "action_url": "https://davrecruit.davcmc.in/",
       "extracted_data": {
@@ -217870,18 +218330,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-11-21 19:44:50",
       "qualification_level": "Graduate",
       "sector": "Banking",
-      "state": "All India",
-      "created_at": "2026-11-21 19:44:50"
+      "state": "All India"
     },
     {
-      "id": 154,
+      "id": 11290,
       "source_portal": "Consortium of National Law Universities",
       "source_url": "https://consortiumofnlus.ac.in/",
       "title": "CLAT Common Law Admission Test Admit Card 2027",
       "category": "ADMIT_CARD",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://s3.ap-south-1.amazonaws.com/files2027.consortiumofnlus.ac.in/sites/clat2027.consortiumofnlus.ac.in/entity-uploads/notification/attachment/Attachment_720cecc826d8402ab20d3772002b5c77_36562.pdf",
       "action_url": "https://consortiumofnlus.ac.in/clat-2027",
       "extracted_data": {
@@ -217892,18 +218352,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-11-21 19:44:50",
       "qualification_level": "ITI / Diploma",
       "sector": "Banking",
-      "state": "All India",
-      "created_at": "2026-11-21 19:44:50"
+      "state": "All India"
     },
     {
-      "id": 153,
+      "id": 11289,
       "source_portal": "National Insurance Company Limited (NICL)",
       "source_url": "https://nationalinsurance.nic.co.in/",
       "title": "National Insurance NICL Assistant Score Card 2026",
       "category": "RESULT",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://nationalinsurance.nic.co.in/sites/default/files/2026-10/List%20of%20Roll%20Numbers%20of%20Provisionally%20Shortlisted%20Candidates.pdf",
       "action_url": "http://ibpsreg.ibps.in/nicljul26/scddb_nov26/login.php?appid=89dab2b8f5b52942ff792b773cb40eaf",
       "extracted_data": {
@@ -217914,18 +218374,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-12-11 11:02:39",
       "qualification_level": "Graduate",
       "sector": "Central Govt",
-      "state": "All India",
-      "created_at": "2026-12-10 12:00:22"
+      "state": "All India"
     },
     {
-      "id": 152,
+      "id": 11288,
       "source_portal": "Bihar Public Service Commission (BPSC)",
       "source_url": "https://bpsc.bihar.gov.in/",
       "title": "Bihar BPSC District Statistical Officer DSO Final Result 2026",
       "category": "RESULT",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/Results-Written-382025-Dist.-Statistical-Officer_BPSC-20260810-bfsp83.pdf",
       "action_url": "https://bpsc.bihar.gov.in/",
       "extracted_data": {
@@ -217936,18 +218396,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-12-11 11:02:39",
       "qualification_level": "Graduate",
       "sector": "Banking",
-      "state": "Bihar",
-      "created_at": "2026-12-10 12:00:22"
+      "state": "Bihar"
     },
     {
-      "id": 151,
+      "id": 11287,
       "source_portal": "Uttar Pradesh Subordinate Service Selection Commission (UPSSSC)",
       "source_url": "https://upsssc.gov.in/",
       "title": "UPSSSC UP Excise Constable Result 2026",
       "category": "RESULT",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://upsssc.gov.in/ViewPdf.aspx?QFHwbPyQvtrT3ahL7W5OPZiHo3iNYA1tTbj4St3Oim8=",
       "action_url": "https://upsssc.gov.in/Online_App/Results.aspx?ID=175&Result_Type=M&Exam_Code=5&Advt_Code=572&Dept_Code=603&Post_Code=1&OnlyIntview=No",
       "extracted_data": {
@@ -217958,18 +218418,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-12-11 11:02:39",
       "qualification_level": "10th Pass",
       "sector": "Police",
-      "state": "Uttar Pradesh",
-      "created_at": "2026-12-10 12:00:22"
+      "state": "Uttar Pradesh"
     },
     {
-      "id": 150,
+      "id": 11286,
       "source_portal": "University of Kota Rajasthan",
       "source_url": "https://uok.ac.in/category.php?catid=89&pageid=721&page=SET%20Examination%202026",
       "title": "Rajasthan State Eligibility Test SET Score Card",
       "category": "RESULT",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://uok.ac.in/pdf/set2026/UOK_SET_RESULT_2026.pdf",
       "action_url": "https://recruitment.rajasthan.gov.in/postdetailgetresultservlet",
       "extracted_data": {
@@ -217980,18 +218440,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-12-11 11:02:39",
       "qualification_level": "Graduate",
       "sector": "Central Govt",
-      "state": "Rajasthan",
-      "created_at": "2026-12-10 12:00:22"
+      "state": "Rajasthan"
     },
     {
-      "id": 149,
+      "id": 11285,
       "source_portal": "Rajasthan Public Service Commission (RPSC)",
       "source_url": "https://rpsc.rajasthan.gov.in/news",
       "title": "RPSC School Lecturer PGT Teacher Result 2026",
       "category": "RESULT",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://rpsc.rajasthan.gov.in/Static/Result/6411D187FEEC42308AFD4ED5B272E0CD.pdf",
       "action_url": "https://recruitment.rajasthan.gov.in/rectlogingetadmitcard",
       "extracted_data": {
@@ -218002,18 +218462,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-12-11 11:02:39",
       "qualification_level": "Post Graduate",
       "sector": "Banking",
-      "state": "Rajasthan",
-      "created_at": "2026-12-10 12:00:22"
+      "state": "Rajasthan"
     },
     {
-      "id": 148,
+      "id": 11284,
       "source_portal": "State Bank of India (SBI)",
       "source_url": "https://www.india.gov.in/",
       "title": "SBI Clerk 2025 Second Waiting List",
       "category": "RESULT",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://www.india.gov.in/",
       "action_url": "https://www.india.gov.in/",
       "extracted_data": {
@@ -218024,18 +218484,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-12-11 11:02:39",
       "qualification_level": "ITI / Diploma",
       "sector": "Banking",
-      "state": "All India",
-      "created_at": "2026-12-10 12:00:22"
+      "state": "All India"
     },
     {
-      "id": 147,
+      "id": 11283,
       "source_portal": "State Bank of India SBI",
       "source_url": "https://sbi.bank.in/",
       "title": "SBI Junior Associates Clerk Backlog Mains Result 2026",
       "category": "RESULT",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://sbi.bank.in/webfiles/uploads/files_2627/11/Junior_Associates-SPLDRIVE-2025-26-RESULT-15_FORMAT.pdf",
       "action_url": "https://sbi.bank.in/web/careers/ja-spldrive-pre-2026",
       "extracted_data": {
@@ -218046,18 +218506,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-12-11 11:02:39",
       "qualification_level": "Graduate",
       "sector": "Banking",
-      "state": "All India",
-      "created_at": "2026-12-10 12:00:22"
+      "state": "All India"
     },
     {
-      "id": 146,
+      "id": 11282,
       "source_portal": "Uttar Pradesh Subordinate Service Selection Commission (UPSSSC)",
       "source_url": "http://upsssc.gov.in/Default.aspx",
       "title": "UPSSSC Junior Analyst Food 2024 Final Result",
       "category": "RESULT",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://upsssc.gov.in//ViewPdf.aspx?fLOxCwysx4IsP0rZdPoEsYfd1JDQJayXi2fuxP4aZRY=",
       "action_url": "https://upsssc.gov.in/ResultsDire.aspx",
       "extracted_data": {
@@ -218068,18 +218528,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-12-11 11:02:39",
       "qualification_level": "Graduate",
       "sector": "Central Govt",
-      "state": "Uttar Pradesh",
-      "created_at": "2026-12-10 12:00:22"
+      "state": "Uttar Pradesh"
     },
     {
-      "id": 145,
+      "id": 11281,
       "source_portal": "Institute of Banking Personnel Selection (IBPS)",
       "source_url": "https://www.ibps.in/",
       "title": "IBPS Probationary Officer PO 16th Mains Result 2026",
       "category": "RESULT",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://www.ibps.in/wp-content/uploads/IMPORTANT-NOTICE_Edit_Window_28.07.26.pdf",
       "action_url": "https://ibpsreg.ibps.in/crpspxvimy26/rstfa_dece26/login.php?appid=1bd91b91e0149ce2829532bed6e2e499",
       "extracted_data": {
@@ -218090,18 +218550,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-12-11 11:02:39",
       "qualification_level": "Graduate",
       "sector": "Banking",
-      "state": "All India",
-      "created_at": "2026-12-10 12:00:22"
+      "state": "All India"
     },
     {
-      "id": 144,
+      "id": 11280,
       "source_portal": "Delhi Subordinate Services Selection Board (DSSSB)",
       "source_url": "http://dsssb.delhi.gov.in",
       "title": "DSSSB December 2026 Exam Date",
       "category": "ADMIT_CARD",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/examination_schedule_41_22.pdf",
       "action_url": "https://www.digialm.com/EForms/configuredHtml/1258/102404/login.html",
       "extracted_data": {
@@ -218112,18 +218572,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-11-28 05:29:07",
       "qualification_level": "Graduate",
       "sector": "Defence",
-      "state": "Delhi",
-      "created_at": "2026-11-28 05:29:07"
+      "state": "Delhi"
     },
     {
-      "id": 143,
+      "id": 11279,
       "source_portal": "Uttar Pradesh Education Service Selection Commission (UPESSC)",
       "source_url": "https://upessc.up.gov.in/",
       "title": "UPESSC UP Assistant Teacher Primary (Super TET) Admit Card 2026",
       "category": "ADMIT_CARD",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://www.upessc.up.gov.in/Notice/7d40-9825-44f9-3ff9-66b7.pdf",
       "action_url": "https://apply.upessc.org/login",
       "extracted_data": {
@@ -218134,18 +218594,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-12-11 11:02:39",
       "qualification_level": "B.Ed / Teaching",
       "sector": "Teaching",
-      "state": "Uttar Pradesh",
-      "created_at": "2026-12-10 12:00:22"
+      "state": "Uttar Pradesh"
     },
     {
-      "id": 142,
+      "id": 11278,
       "source_portal": "High Court of Delhi (DHC)",
       "source_url": "https://delhihighcourt.nic.in/web/",
       "title": "Delhi High Court PA Typing Test Admit Card 2026",
       "category": "ADMIT_CARD",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://delhihighcourt.nic.in/files/2026-10/recuritment/93-exams-nj.pdf",
       "action_url": "https://cdn.digialm.com/EForms/configuredHtml/33131/102306/login.html",
       "extracted_data": {
@@ -218156,18 +218616,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-11-28 05:29:07",
       "qualification_level": "Graduate",
       "sector": "Judiciary",
-      "state": "Delhi",
-      "created_at": "2026-11-28 05:29:07"
+      "state": "Delhi"
     },
     {
-      "id": 141,
+      "id": 11277,
       "source_portal": "Madhya Pradesh Employee Selection Board (MPESB)",
       "source_url": "https://esb.mp.gov.in/e_default.html",
       "title": "MPESB MP Police Constable GD Admit Card 2026",
       "category": "ADMIT_CARD",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://esb.mp.gov.in/Rulebooks/RB_2026/PCRT_2026_NOTICE_ExamDATEChange_23112026.pdf",
       "action_url": "https://esb.mp.gov.in/tacs/tac_2026/PCRT_TAC26/default_tac.htm",
       "extracted_data": {
@@ -218178,18 +218638,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-12-11 11:02:39",
       "qualification_level": "10th Pass",
       "sector": "Banking",
-      "state": "Madhya Pradesh",
-      "created_at": "2026-12-10 12:00:22"
+      "state": "Madhya Pradesh"
     },
     {
-      "id": 140,
+      "id": 11276,
       "source_portal": "Staff Selection Commission SSC",
       "source_url": "https://ssc.gov.in/",
       "title": "SSC 10+2 CHSL Tier 1 Admit Card 2026",
       "category": "ADMIT_CARD",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/notice_23112026.pdf",
       "action_url": "https://ssc.gov.in/login",
       "extracted_data": {
@@ -218200,18 +218660,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-12-11 11:02:39",
       "qualification_level": "12th Pass",
       "sector": "Defence",
-      "state": "All India",
-      "created_at": "2026-12-10 12:00:22"
+      "state": "All India"
     },
     {
-      "id": 139,
+      "id": 11275,
       "source_portal": "Railway Recruitment Boards (RRB)",
       "source_url": "https://indianrailways.gov.in/",
       "title": "Railway RRB NTPC 10+2 UG Level CBTST Admit Card 2026 | CEN 07/2025",
       "category": "ADMIT_CARD",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://rrbahmedabad.gov.in/wp-content/uploads/2025/10/NOTICE-REGARDING-REVISED-TENTATIVE-SCHEDULE-OF-CBT-1-CEN-07-2025-NTPC-UG.pdf",
       "action_url": "https://rrb.digialm.com/EForms/configuredHtml/33128/100181/login.html",
       "extracted_data": {
@@ -218222,18 +218682,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-11-28 05:29:07",
       "qualification_level": "10th/12th/Graduate",
       "sector": "Railway",
-      "state": "All India",
-      "created_at": "2026-11-28 05:29:07"
+      "state": "All India"
     },
     {
-      "id": 138,
+      "id": 11274,
       "source_portal": "Government Institute of Medical Sciences (GIMS)",
       "source_url": "https://www.gims.ac.in/recruitment.html",
       "title": "GIMS Staff Nurse Admit Card 2026",
       "category": "ADMIT_CARD",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://www.india.gov.in/",
       "action_url": "https://cdn3.digialm.com/EForms/configuredHtml/31586/101679/login.html",
       "extracted_data": {
@@ -218244,18 +218704,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-11-28 05:29:07",
       "qualification_level": "Medical / Nursing",
       "sector": "Medical / Health",
-      "state": "All India",
-      "created_at": "2026-11-28 05:29:07"
+      "state": "All India"
     },
     {
-      "id": 137,
+      "id": 11273,
       "source_portal": "Uttar Pradesh Subordinate Service Selection Commission (UPSSSC)",
       "source_url": "https://upsssc.gov.in//default.aspx",
       "title": "UPSSSC UP Ganna Parvekshak Cane Supervisor Admit Card 2026",
       "category": "ADMIT_CARD",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://upsssc.gov.in//ViewPdf.aspx?FJIIRGu0LGFDbl1Oo9R9i6OOcgbtnaFDTqfsQMSG/tk=",
       "action_url": "https://upsssc.gov.in/upssscadmitcard/admitCard.aspx?ID=MAIN",
       "extracted_data": {
@@ -218266,18 +218726,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-11-28 05:29:07",
       "qualification_level": "Graduate",
       "sector": "State",
-      "state": "Uttar Pradesh",
-      "created_at": "2026-11-28 05:29:07"
+      "state": "Uttar Pradesh"
     },
     {
-      "id": 136,
+      "id": 11272,
       "source_portal": "Uttar Pradesh Subordinate Service Selection Commission (UPSSSC)",
       "source_url": "http://upsssc.gov.in/Default.aspx",
       "title": "UPSSSC Uttar Pradesh Moharir 2022 Admit Card",
       "category": "ADMIT_CARD",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://upsssc.gov.in//ViewPdf.aspx?FJIIRGu0LGH4CotdO+ptSZGCqeQVx4bagSZWvwkNwjw=",
       "action_url": "https://upsssc.gov.in/upssscadmitcard/admitCard.aspx?ID=MAIN",
       "extracted_data": {
@@ -218288,18 +218748,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-11-28 05:29:07",
       "qualification_level": "Graduate",
       "sector": "State",
-      "state": "Uttar Pradesh",
-      "created_at": "2026-11-28 05:29:07"
+      "state": "Uttar Pradesh"
     },
     {
-      "id": 135,
+      "id": 11271,
       "source_portal": "Government Recruitment Commission",
       "source_url": "https://energy.rajasthan.gov.in/",
       "title": "Rajasthan RVUNL Various Post Admit Card 2026",
       "category": "ADMIT_CARD",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://jankalyanfile.rajasthan.gov.in/WebMyWayFiles/DepartmentMaster/183/2026/Oct/30409/183c9350bd1-0990-44ea-b75f-f5ab6dc473c0.pdf",
       "action_url": "https://ibpsreg.ibps.in/rrvunljun26/joecla_nov26/downloadstart.php",
       "extracted_data": {
@@ -218310,18 +218770,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-12-11 11:02:39",
       "qualification_level": "Graduate",
       "sector": "Central Govt",
-      "state": "Rajasthan",
-      "created_at": "2026-12-10 12:00:22"
+      "state": "Rajasthan"
     },
     {
-      "id": 134,
+      "id": 11270,
       "source_portal": "Staff Selection Commission SSC",
       "source_url": "https://ssc.gov.in/",
       "title": "SSC Sub Inspector CAPF CPO SI 2025 Admit Card 2026",
       "category": "ADMIT_CARD",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/notice_18112026.pdf",
       "action_url": "https://ssc.gov.in/login",
       "extracted_data": {
@@ -218332,18 +218792,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-11-28 05:29:07",
       "qualification_level": "Graduate",
       "sector": "Banking",
-      "state": "Delhi",
-      "created_at": "2026-11-28 05:29:07"
+      "state": "Delhi"
     },
     {
-      "id": 133,
+      "id": 11269,
       "source_portal": "National Testing Agency (NTA)",
       "source_url": "https://ugcnet.nta.nic.in/",
       "title": "NTA UGC NET Admit Card 2026",
       "category": "ADMIT_CARD",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://cdnbbsr.s3waas.gov.in/s301eee509ee2f68dc6014898c309e86bf/uploads/2026/12/20261208672015002.pdf",
       "action_url": "https://examinationservices.nic.in/AdmitCardServicex27/Admitcardview/Login?enc=LH/Iqy2lIvm6yfwjd7BOsFwajUDamFOqMZTiUcfMqmg=",
       "extracted_data": {
@@ -218354,18 +218814,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-12-11 11:02:39",
       "qualification_level": "Post Graduate",
       "sector": "Banking",
-      "state": "All India",
-      "created_at": "2026-12-10 12:00:22"
+      "state": "All India"
     },
     {
-      "id": 132,
+      "id": 11268,
       "source_portal": "Railway Recruitment Boards (RRB)",
       "source_url": "https://www.rrbapply.gov.in/#/auth/landing",
       "title": "Railway RRB NTPC Graduate Level Exam Date 2026",
       "category": "ADMIT_CARD",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://www.india.gov.in/",
       "action_url": "https://www.india.gov.in/",
       "extracted_data": {
@@ -218376,18 +218836,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-12-11 11:02:39",
       "qualification_level": "Graduate",
       "sector": "Railways",
-      "state": "All India",
-      "created_at": "2026-12-10 12:00:22"
+      "state": "All India"
     },
     {
-      "id": 131,
+      "id": 11267,
       "source_portal": "National Capital Region Transport Corporation (NCRTC)",
       "source_url": "https://ncrtc.in/elementor-39298/",
       "title": "NCRTC Operations & Maintenance Staff Various Post Admit Card 2026",
       "category": "ADMIT_CARD",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://ncrtc.in/wp-content/uploads/2026/11/NOTICE-for-OM-Exam_9957.pdf",
       "action_url": "https://cdn.digialm.com/EForms/configuredHtml/1258/102029/login.html",
       "extracted_data": {
@@ -218398,18 +218858,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-11-28 05:29:07",
       "qualification_level": "Graduate",
       "sector": "Central Govt",
-      "state": "All India",
-      "created_at": "2026-11-28 05:29:07"
+      "state": "All India"
     },
     {
-      "id": 130,
+      "id": 11266,
       "source_portal": "Rajasthan Public Service Commission",
       "source_url": "https://rpsc.rajasthan.gov.in/advertisements",
       "title": "Rajasthan RPSC RAS Pre Admit Card 2026",
       "category": "ADMIT_CARD",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://rpsc.rajasthan.gov.in/Static/PressNotes/9A68E694-81CD-47AB-8458-766D4D829EBB.pdf",
       "action_url": "https://rpsc.rajasthan.gov.in/admitcardnew?Pie=RAS_PRE_2026",
       "extracted_data": {
@@ -218420,18 +218880,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-12-11 11:02:39",
       "qualification_level": "Graduate",
       "sector": "Banking",
-      "state": "Madhya Pradesh",
-      "created_at": "2026-12-10 12:00:22"
+      "state": "Madhya Pradesh"
     },
     {
-      "id": 129,
+      "id": 11265,
       "source_portal": "Rajasthan Staff Selection Board (RSSB)",
       "source_url": "https://rssb.rajasthan.gov.in/",
       "title": "RSSB CET 10+2 Senior Secondary Level 2026 Admit Card",
       "category": "ADMIT_CARD",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://www.india.gov.in/",
       "action_url": "https://recruitment.rajasthan.gov.in/",
       "extracted_data": {
@@ -218442,18 +218902,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-11-28 05:29:07",
       "qualification_level": "12th Pass",
       "sector": "Banking",
-      "state": "Rajasthan",
-      "created_at": "2026-11-28 05:29:07"
+      "state": "Rajasthan"
     },
     {
-      "id": 128,
+      "id": 11264,
       "source_portal": "National Testing Agency NTA Rashtriya Military School Common Entrance Test (RMS CET)",
       "source_url": "https://exams.nta.nic.in/rmscet/",
       "title": "NTA RMS CET Admit Card 2026",
       "category": "ADMIT_CARD",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://cdnbbsr.s3waas.gov.in/s388a839f2f6f1427879fc33ee4acf4f66/uploads/2026/12/20261208967057101.pdf",
       "action_url": "https://cnr.nic.in/ExamDocumentsPortal/login?moduleId=06&appFormId=rdUmL6PNexWcC3CaEX87Ig%3D%3D&examAttempt=01",
       "extracted_data": {
@@ -218464,18 +218924,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-12-11 11:02:39",
       "qualification_level": "Graduate",
       "sector": "Banking",
-      "state": "All India",
-      "created_at": "2026-12-10 12:00:22"
+      "state": "All India"
     },
     {
-      "id": 127,
+      "id": 11263,
       "source_portal": "Central Industrial Security Force (CISF)",
       "source_url": "https://cisfrectt.in/",
       "title": "CISF Constable / Fire Recruitment 2024 Admit Card 2026",
       "category": "ADMIT_CARD",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://www.india.gov.in/",
       "action_url": "https://cdn.digialm.com//EForms/configuredHtml/1258/103242/y4tDwHLgKSH0m7qEmL/login.html",
       "extracted_data": {
@@ -218486,18 +218946,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-11-28 05:29:07",
       "qualification_level": "10th Pass",
       "sector": "Defence",
-      "state": "All India",
-      "created_at": "2026-11-28 05:29:07"
+      "state": "All India"
     },
     {
-      "id": 126,
+      "id": 11262,
       "source_portal": "Central Industrial Security Force (CISF)",
       "source_url": "https://cisfrectt.in/",
       "title": "CISF Constable / Driver 2024 Admit Card 2026",
       "category": "ADMIT_CARD",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://cisfrectt.cisf.gov.in/file_open.php?fnm=XQiTcgmO0MzrbAkXDrrEsOd4P_EWiWKd0VxpMe4POVkIrKeUzKCxZIZMj3P6Ofz8XyFuMW3fSVsPwNMgcSVhxpDpbZwExeTfK74KsVJ617g",
       "action_url": "https://cdn.digialm.com//EForms/configuredHtml/1258/103242/y4tDwHLgKSH0m7qEmL/login.html",
       "extracted_data": {
@@ -218508,18 +218968,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-11-28 05:29:07",
       "qualification_level": "10th Pass",
       "sector": "Defence",
-      "state": "Madhya Pradesh",
-      "created_at": "2026-11-28 05:29:07"
+      "state": "Madhya Pradesh"
     },
     {
-      "id": 125,
+      "id": 11261,
       "source_portal": "Central Industrial Security Force (CISF)",
       "source_url": "https://cisfrectt.cisf.gov.in/",
       "title": "CISF Constable Tradesman 2024 Admit Card 2026",
       "category": "ADMIT_CARD",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://cisfrectt.cisf.gov.in/file_open.php?fnm=XQiTcgmO0MzrbAkXDrrEsOd4P_EWiWKd0VxpMe4POVkIrKeUzKCxZIZMj3P6Ofz8XyFuMW3fSVsPwNMgcSVhxpDpbZwExeTfK74KsVJ617g",
       "action_url": "https://cdn.digialm.com//EForms/configuredHtml/1258/103242/y4tDwHLgKSH0m7qEmL/login.html",
       "extracted_data": {
@@ -218530,18 +218990,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-11-28 05:29:07",
       "qualification_level": "10th Pass",
       "sector": "Defence",
-      "state": "All India",
-      "created_at": "2026-11-28 05:29:07"
+      "state": "All India"
     },
     {
-      "id": 124,
+      "id": 11260,
       "source_portal": "Allahabad High Court",
       "source_url": "https://www.allahabadhighcourt.in/",
       "title": "Allahabad High Court RO / ARO, Computer Assistant Admit Card 2026",
       "category": "ADMIT_CARD",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://allahabadhighcourt.in/event/event_27753_04-12-2026.pdf",
       "action_url": "https://cdn.digialm.com/EForms/configuredHtml/970/103540/IKuiiRXVDxSIXpGK42/login.html",
       "extracted_data": {
@@ -218552,18 +219012,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-12-11 11:02:39",
       "qualification_level": "Graduate",
       "sector": "Judiciary",
-      "state": "Uttar Pradesh",
-      "created_at": "2026-12-10 12:00:22"
+      "state": "Uttar Pradesh"
     },
     {
-      "id": 123,
+      "id": 11259,
       "source_portal": "Uttar Pradesh Public Service Commission UPPSC",
       "source_url": "https://uppsc.up.nic.in/",
       "title": "UPPSC Pre 2026 Admit Card",
       "category": "ADMIT_CARD",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://uppsc.up.nic.in/Open_PDF_DB.aspx?I4PnQ0tBagldjThZjoT+RsnWHAqahrS4",
       "action_url": "https://uppsc.up.nic.in/CandidatePages/Advertismentwise_DownloadDocument.aspx?inptprmtr=ac",
       "extracted_data": {
@@ -218574,18 +219034,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-12-11 11:02:39",
       "qualification_level": "Graduate",
       "sector": "Banking",
-      "state": "Uttar Pradesh",
-      "created_at": "2026-12-10 12:00:22"
+      "state": "Uttar Pradesh"
     },
     {
-      "id": 122,
+      "id": 11258,
       "source_portal": "Central Board of Secondary Education (CBSE)",
       "source_url": "https://ctet.nic.in/",
       "title": "CTET 2026 Admit Card",
       "category": "ADMIT_CARD",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://cdnbbsr.s3waas.gov.in/s3443dec3062d0286986e21dc0631734c9/uploads/2026/09/20260914325514446.pdf",
       "action_url": "https://examinationservices.nic.in/examsysctet/downloadadmitcard/LoginCTET.aspx?enc=Ei4cajBkK1gZSfgr53ImFfEytN2I3LFrLvNrMJcZJNmO/XE3+xNuu3rFt9agQvt0",
       "extracted_data": {
@@ -218596,18 +219056,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-12-11 11:02:39",
       "qualification_level": "12th Pass",
       "sector": "Defence",
-      "state": "All India",
-      "created_at": "2026-12-10 12:00:22"
+      "state": "All India"
     },
     {
-      "id": 121,
+      "id": 11257,
       "source_portal": "Bihar Staff Selection Commission BSSC",
       "source_url": "https://jkb.bank.in/",
       "title": "Bihar BSSC Stenographer Admit Card 2026",
       "category": "ADMIT_CARD",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://bssc.bihar.gov.in/Advertisement/4900_09_11_2026.pdf",
       "action_url": "https://bsscsteno.cbrt.co.in/login",
       "extracted_data": {
@@ -218618,18 +219078,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-11-28 05:29:07",
       "qualification_level": "Graduate",
       "sector": "State",
-      "state": "Bihar",
-      "created_at": "2026-11-28 05:29:07"
+      "state": "Bihar"
     },
     {
-      "id": 120,
+      "id": 11256,
       "source_portal": "National Testing Agency (NTA)",
       "source_url": "https://csirnet.nta.nic.in/",
       "title": "NTA CSIR UGC NET December 2026 Exam City Details",
       "category": "ADMIT_CARD",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://cdnbbsr.s3waas.gov.in/s3efdf562ce2fb0ad460fd8e9d33e57f57/uploads/2026/11/20261120931917201.pdf",
       "action_url": "https://cnr.nic.in/ExamDocumentsPortal/login?moduleId=60&appFormId=XaGK8MGVpU1xzsgqfNiewg%3D%3D&examAttempt=01",
       "extracted_data": {
@@ -218640,18 +219100,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-12-11 11:02:39",
       "qualification_level": "Post Graduate",
       "sector": "Banking",
-      "state": "All India",
-      "created_at": "2026-12-10 12:00:22"
+      "state": "All India"
     },
     {
-      "id": 119,
+      "id": 11255,
       "source_portal": "Small Industries Development Bank of India SIDBI",
       "source_url": "https://www.sidbi.in/en/careers",
       "title": "SIDBI Assistant Manager Online Form 2026",
       "category": "LATEST_JOB",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://www.sidbi.in/head/uploads/career_document/SIDBI_DETAILED_WEB_ADVT_ENGLISH_211126_21_11_2026.pdf",
       "action_url": "https://ibpsreg.ibps.in/sidbimay26/",
       "extracted_data": {
@@ -218662,18 +219122,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-12-07 00:13:08",
       "qualification_level": "Graduate",
       "sector": "Banking",
-      "state": "All India",
-      "created_at": "2026-12-07 00:13:08"
+      "state": "All India"
     },
     {
-      "id": 118,
+      "id": 11254,
       "source_portal": "Bihar Vidhan Sabha Sachivalaya",
       "source_url": "https://vidhansabha.bihar.gov.in/",
       "title": "Bihar Vidhan Sabha ASO Assistant CareTaker Online Form 2024 Re Open 2026",
       "category": "LATEST_JOB",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://vidhansabha.bihar.gov.in/pdf/recruitment/2026/Advertisment/Advertisemnt%20No.-01-2024%20(ASO%20and%20ACT).pdf",
       "action_url": "https://blasrecruit.in/",
       "extracted_data": {
@@ -218684,18 +219144,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-11-28 05:29:07",
       "qualification_level": "Graduate",
       "sector": "State",
-      "state": "Bihar",
-      "created_at": "2026-11-28 05:29:07"
+      "state": "Bihar"
     },
     {
-      "id": 117,
+      "id": 11253,
       "source_portal": "Atomic Energy Education Society (AEES)",
       "source_url": "https://www.aees.gov.in/",
       "title": "AEES Teaching Various Post Online Form 2026 | Extended",
       "category": "LATEST_JOB",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://www.aees.gov.in/DOCUMENTS/rv/1.%20AEES_Recruitment_Notice_01_2026_29.10.2026.pdf",
       "action_url": "https://aees.onlineregistrationforms.com/#/home",
       "extracted_data": {
@@ -218706,18 +219166,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-11-28 05:29:07",
       "qualification_level": "Graduate",
       "sector": "Central Govt",
-      "state": "All India",
-      "created_at": "2026-11-28 05:29:07"
+      "state": "All India"
     },
     {
-      "id": 116,
+      "id": 11252,
       "source_portal": "NLC Graduate Executive",
       "source_url": "https://www.nlcindia.in/website/en/",
       "title": "NLC Graduate Executive Online Form 2026",
       "category": "LATEST_JOB",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://www.nlcindia.in/nlcilapi/cmp/static/downloadfile/96733",
       "action_url": "https://web.nlcindia.in/rec102026/index.php",
       "extracted_data": {
@@ -218728,18 +219188,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-12-07 00:13:08",
       "qualification_level": "Graduate",
       "sector": "Central Govt",
-      "state": "All India",
-      "created_at": "2026-12-07 00:13:08"
+      "state": "All India"
     },
     {
-      "id": 115,
+      "id": 11251,
       "source_portal": "Uttar Pradesh District Program Officer",
       "source_url": "https://upanganwadibharti.in/",
       "title": "UP Anganwadi Worker Bharti Ghazipur Online Form 2026",
       "category": "LATEST_JOB",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://upanganwadibharti.in/",
       "action_url": "https://upanganwadibharti.in/workernew/users/registration.php",
       "extracted_data": {
@@ -218750,18 +219210,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-12-07 00:13:08",
       "qualification_level": "Graduate",
       "sector": "Central Govt",
-      "state": "Uttar Pradesh",
-      "created_at": "2026-12-07 00:13:08"
+      "state": "Uttar Pradesh"
     },
     {
-      "id": 114,
+      "id": 11250,
       "source_portal": "Uttar Pradesh District Program Officer",
       "source_url": "https://upanganwadibharti.in/",
       "title": "UP Anganwadi Helper Bharti Online Form 2026",
       "category": "LATEST_JOB",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://upanganwadibharti.in/helper-v2/uploadOrder/ordercopy1795275111.pdf",
       "action_url": "https://upanganwadibharti.in/helper-v2/users/registration.php",
       "extracted_data": {
@@ -218772,18 +219232,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-12-07 00:13:08",
       "qualification_level": "Graduate",
       "sector": "Central Govt",
-      "state": "Uttar Pradesh",
-      "created_at": "2026-12-07 00:13:08"
+      "state": "Uttar Pradesh"
     },
     {
-      "id": 113,
+      "id": 11249,
       "source_portal": "Government Recruitment Commission",
       "source_url": "https://jkb.bank.in/",
       "title": "JK Bank Ltd Banking Associate Online Form 2026",
       "category": "LATEST_JOB",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://jkb.bank.in/sites/default/files/2026-11/J%26K%20Detailed%20Notification%20Banking%20Associate.pdf",
       "action_url": "https://ibpsreg.ibps.in/jkbvpocto26/",
       "extracted_data": {
@@ -218794,18 +219254,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-11-28 05:29:07",
       "qualification_level": "Graduate",
       "sector": "Bank",
-      "state": "All India",
-      "created_at": "2026-11-28 05:29:07"
+      "state": "All India"
     },
     {
-      "id": 112,
+      "id": 11248,
       "source_portal": "Government Recruitment Commission",
       "source_url": "https://coconutboard.gov.in/index.aspx",
       "title": "Coconut Development Board Various Post Online Form 2026",
       "category": "LATEST_JOB",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://coconutboard.gov.in/docs/cdbrecruitment.pdf",
       "action_url": "https://coconutboard.in/CDBREC2026/Login.aspx",
       "extracted_data": {
@@ -218816,18 +219276,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-12-07 00:13:08",
       "qualification_level": "Graduate",
       "sector": "Banking",
-      "state": "All India",
-      "created_at": "2026-12-07 00:13:08"
+      "state": "All India"
     },
     {
-      "id": 111,
+      "id": 11247,
       "source_portal": "Electronic Corporation of India Limited (ECIL)",
       "source_url": "https://www.ecil.co.in/",
       "title": "ECIL Graduates / Diploma Apprentices Online Form 2026",
       "category": "LATEST_JOB",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://www.ecil.co.in/jobs/Advt_12_2026.pdf",
       "action_url": "https://ecerecprd01.ecil.gov.in/ecilerec/ereciti",
       "extracted_data": {
@@ -218838,18 +219298,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-12-07 00:13:08",
       "qualification_level": "ITI / Diploma",
       "sector": "Central Govt",
-      "state": "All India",
-      "created_at": "2026-12-07 00:13:08"
+      "state": "All India"
     },
     {
-      "id": 110,
+      "id": 11246,
       "source_portal": "Bihar Public Service Commission (BPSC)",
       "source_url": "https://bpsc.bihar.gov.in/",
       "title": "Bihar BPSC AEDO Online Form 2026",
       "category": "LATEST_JOB",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/AEDO-Advt-No.-16-2026_BPSC-20261126-d39c5b.pdf",
       "action_url": "https://bpsconline.bihar.gov.in/candidate/login",
       "extracted_data": {
@@ -218860,18 +219320,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-12-11 11:02:39",
       "qualification_level": "Graduate",
       "sector": "Banking",
-      "state": "Bihar",
-      "created_at": "2026-12-10 12:00:22"
+      "state": "Bihar"
     },
     {
-      "id": 109,
+      "id": 11245,
       "source_portal": "Board of Secondary Education, BSEH Haryana",
       "source_url": "https://htet2026.org/",
       "title": "Haryana TET HTET Correction / Edit Form 2026",
       "category": "LATEST_JOB",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://htet2026.org/htet2023/Information_Bulletin%20HTET-2026.pdf",
       "action_url": "https://htet2026.org/",
       "extracted_data": {
@@ -218882,18 +219342,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-11-28 05:29:07",
       "qualification_level": "12th Pass",
       "sector": "Defence",
-      "state": "Haryana",
-      "created_at": "2026-11-28 05:29:07"
+      "state": "Haryana"
     },
     {
-      "id": 108,
+      "id": 11244,
       "source_portal": "Railway Recruitment Boards (RRB)",
       "source_url": "https://rrb.indianrailways.gov.in/",
       "title": "Railway RRB Station Master Correction / Edit Form 2026 | CEN 08/2026",
       "category": "LATEST_JOB",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://www.india.gov.in/",
       "action_url": "https://www.rrbapply.gov.in/#/auth/home",
       "extracted_data": {
@@ -218904,18 +219364,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-12-07 00:13:08",
       "qualification_level": "10th/12th/Graduate",
       "sector": "Railway",
-      "state": "All India",
-      "created_at": "2026-12-07 00:13:08"
+      "state": "All India"
     },
     {
-      "id": 107,
+      "id": 11243,
       "source_portal": "Uttar Pradesh Education Service Selection Commission (UPESSC)",
       "source_url": "https://upessc.up.gov.in/",
       "title": "UPESSC UP Assistant Professor Answer Key 2026",
       "category": "ANSWER_KEY",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://upessc.up.gov.in/Notice/9009-0130-431e-566b-572c.pdf",
       "action_url": "https://www.upessc.net/ap042026qc/Login.aspx",
       "extracted_data": {
@@ -218926,18 +219386,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-12-11 11:02:39",
       "qualification_level": "Graduate",
       "sector": "Teaching",
-      "state": "Uttar Pradesh",
-      "created_at": "2026-12-10 12:00:22"
+      "state": "Uttar Pradesh"
     },
     {
-      "id": 106,
+      "id": 11242,
       "source_portal": "Madhya Pradesh Employee Selection Board (MPESB)",
       "source_url": "https://esb.mp.gov.in/e_default.html",
       "title": "MPESB MP Police ASI, Subedar Steno Answer Key 2026",
       "category": "ANSWER_KEY",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://esb.mp.gov.in/Rulebooks/RB_2026/Steno_ASI_2026_Rulebook_17092026.pdf",
       "action_url": "https://subestenoasi2026.cbtexam.in/Candidate04F/ObjectionExistingUser.aspx",
       "extracted_data": {
@@ -218948,18 +219408,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-12-11 11:02:39",
       "qualification_level": "Graduate",
       "sector": "Banking",
-      "state": "Madhya Pradesh",
-      "created_at": "2026-12-10 12:00:22"
+      "state": "Madhya Pradesh"
     },
     {
-      "id": 105,
+      "id": 11241,
       "source_portal": "UPSSSC Platoon Commander, Block Organizer",
       "source_url": "https://upessc.up.gov.in/",
       "title": "UPSSSC Platoon Commander, Block Organizer Answer Key 2026",
       "category": "ANSWER_KEY",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://drive.google.com/file/d/1xfLR6cal2Qm5fY-dpc3sNTTxlpsuz4rK/view",
       "action_url": "https://upsssc.gov.in/upssscadmitcard/admitCard.aspx?ID=MAIN",
       "extracted_data": {
@@ -218970,18 +219430,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-12-11 11:02:39",
       "qualification_level": "Graduate",
       "sector": "Central Govt",
-      "state": "Uttar Pradesh",
-      "created_at": "2026-12-10 12:00:22"
+      "state": "Uttar Pradesh"
     },
     {
-      "id": 104,
+      "id": 11240,
       "source_portal": "Uttar Pradesh Subordinate Service Selection Commission (UPSSSC)",
       "source_url": "https://upsssc.gov.in//default.aspx",
       "title": "UPSSSC Havildar Instructor Answer Key 2026",
       "category": "ANSWER_KEY",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://drive.google.com/file/d/1vMp_jSfDltooG5h6SWrqo5uI-of9ocgt/view",
       "action_url": "https://upsssc.gov.in/upssscadmitcard/admitCard.aspx?ID=MAIN",
       "extracted_data": {
@@ -218992,18 +219452,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-12-11 11:02:39",
       "qualification_level": "Graduate",
       "sector": "Central Govt",
-      "state": "Uttar Pradesh",
-      "created_at": "2026-12-10 12:00:22"
+      "state": "Uttar Pradesh"
     },
     {
-      "id": 103,
+      "id": 11239,
       "source_portal": "Delhi Subordinate Services Selection Board (DSSSB)",
       "source_url": "http://dsssb.delhi.gov.in",
       "title": "DSSSB Delhi Answer Key November 2026",
       "category": "ANSWER_KEY",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/img_0001_10.pdf",
       "action_url": "https://cdn.digialm.com/EForms/configuredHtml/1258/102944/9dlmYL0z4WFsfsU6zM/login.html",
       "extracted_data": {
@@ -219014,18 +219474,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-12-11 11:02:39",
       "qualification_level": "Graduate",
       "sector": "Defence",
-      "state": "Delhi",
-      "created_at": "2026-12-10 12:00:22"
+      "state": "Delhi"
     },
     {
-      "id": 102,
+      "id": 11238,
       "source_portal": "High Court of Madhya Pradesh (MPHC)",
       "source_url": "https://portal.mphc.gov.in/",
       "title": "MP High Court MPHC Assistant Grade III Answer Key 2026",
       "category": "ANSWER_KEY",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://portal.mphc.gov.in/PDF/web_pdf/RE/Notification%20alongwith%20Proposed%20Model%20Answer%20AG-III%20-2026.pdf",
       "action_url": "https://cdn.digialm.com//EForms/configuredHtml/772/101789/login.html",
       "extracted_data": {
@@ -219036,18 +219496,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-12-11 11:02:39",
       "qualification_level": "Graduate",
       "sector": "Judiciary",
-      "state": "Madhya Pradesh",
-      "created_at": "2026-12-10 12:00:22"
+      "state": "Madhya Pradesh"
     },
     {
-      "id": 101,
+      "id": 11237,
       "source_portal": "Container Corporation of India Limited (CONCOR)",
       "source_url": "https://www.concorindia.co.in/?lang=en",
       "title": "CONCOR Management Trainee and Assistant Officer Answer Key 2026",
       "category": "ANSWER_KEY",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://cms.concorindia.co.in:8000/uploads/cms/pdf/Asf6Xc3Mnw5BWdp_FinalAdvertisement-18thAug2026(Published).pdf",
       "action_url": "https://rrb.digialm.com//EForms/configuredHtml/1181/101565/login.html",
       "extracted_data": {
@@ -219058,18 +219518,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-12-11 11:02:39",
       "qualification_level": "Graduate",
       "sector": "Central Govt",
-      "state": "All India",
-      "created_at": "2026-12-10 12:00:22"
+      "state": "All India"
     },
     {
-      "id": 100,
+      "id": 11236,
       "source_portal": "National Testing Agency NTA",
       "source_url": "https://cmat.nta.nic.in/",
       "title": "NTA CMAT 2027 Online Form",
       "category": "ADMISSION",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://cdnbbsr.s3waas.gov.in/s3a381c2c35c9157f6b67fd07d5a200ae1/uploads/2026/11/202611231540740915.pdf",
       "action_url": "https://examinationservices.nic.in/ExamSys27/root/Home.aspx?enc=Ei4cajBkK1gZSfgr53ImFU3Rihn/LCw46teQC5bcj4oiu/CnFSdpnIlae3eSeer3",
       "extracted_data": {
@@ -219080,18 +219540,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-12-11 11:02:39",
       "qualification_level": "Graduate",
       "sector": "Education / Admission",
-      "state": "All India",
-      "created_at": "2026-12-10 12:00:22"
+      "state": "All India"
     },
     {
-      "id": 99,
+      "id": 11235,
       "source_portal": "National Testing Agency NTA",
       "source_url": "https://jeemain.nta.nic.in/",
       "title": "NTA JEEMAIN Session I Correction / Edit Form 2027",
       "category": "ADMISSION",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/11/20261127653356155.pdf",
       "action_url": "https://examinationservices.nic.in/JeeMaink2027/root/CandidateLogin.aspx?enc=Ei4cajBkK1gZSfgr53ImFVj34FesvYg1WX45sPjGXBr/RK0fiT9U+NCx0+00pns5",
       "extracted_data": {
@@ -219102,18 +219562,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-12-11 11:02:39",
       "qualification_level": "Graduate",
       "sector": "Education / Admission",
-      "state": "All India",
-      "created_at": "2026-12-10 12:00:22"
+      "state": "All India"
     },
     {
-      "id": 98,
+      "id": 11234,
       "source_portal": "Join Indian Army",
       "source_url": "https://joinindianarmy.nic.in/",
       "title": "Indian Army Agniveer Final Result 2026",
       "category": "RESULT",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://www.joinindianarmy.nic.in/final-result.htm",
       "action_url": "https://www.joinindianarmy.nic.in/final-result.htm",
       "extracted_data": {
@@ -219124,18 +219584,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-12-11 11:02:39",
       "qualification_level": "Graduate",
       "sector": "Defence",
-      "state": "All India",
-      "created_at": "2026-12-10 12:00:22"
+      "state": "All India"
     },
     {
-      "id": 97,
+      "id": 11233,
       "source_portal": "Simultala Awasiya Vidyalaya SAV",
       "source_url": "https://savbihar.ac.in/",
       "title": "Bihar SAV Jamui Class VI 6th Admission 2027 Result",
       "category": "RESULT",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://api.biharsimultala.com/files/others/boy-selected.pdf",
       "action_url": "https://www.biharsimultala.com/login",
       "extracted_data": {
@@ -219146,18 +219606,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-12-11 11:02:39",
       "qualification_level": "Graduate",
       "sector": "Banking",
-      "state": "Bihar",
-      "created_at": "2026-12-10 12:00:22"
+      "state": "Bihar"
     },
     {
-      "id": 96,
+      "id": 11232,
       "source_portal": "Delhi Subordinate Service Selection Board",
       "source_url": "http://dsssb.delhi.gov.in",
       "title": "Delhi DSSSB PGT English 2025 Result",
       "category": "RESULT",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/universal-tab/1677_0001.pdf",
       "action_url": "https://dsssb.delhi.gov.in/",
       "extracted_data": {
@@ -219168,18 +219628,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-12-07 00:13:08",
       "qualification_level": "Post Graduate",
       "sector": "Defence",
-      "state": "Delhi",
-      "created_at": "2026-12-07 00:13:08"
+      "state": "Delhi"
     },
     {
-      "id": 95,
+      "id": 11231,
       "source_portal": "Delhi Subordinate Service Selection Board",
       "source_url": "http://dsssb.delhi.gov.in",
       "title": "DSSSB Latest Result 2026",
       "category": "RESULT",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/universal-tab/notice_no_394.pdf",
       "action_url": "https://dsssb.delhi.gov.in/",
       "extracted_data": {
@@ -219190,18 +219650,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-12-11 11:02:39",
       "qualification_level": "Post Graduate",
       "sector": "Defence",
-      "state": "Delhi",
-      "created_at": "2026-12-10 12:00:22"
+      "state": "Delhi"
     },
     {
-      "id": 94,
+      "id": 11230,
       "source_portal": "Staff Selection Commission (SSC)",
       "source_url": "https://upsssc.gov.in/",
       "title": "UPSSSC Exam Calendar 2027 (Exam 01/01/2027 to 31/03/2027)",
       "category": "RESULT",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://upsssc.gov.in/",
       "action_url": "https://upsssc.gov.in/",
       "extracted_data": {
@@ -219212,18 +219672,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-12-11 11:02:39",
       "qualification_level": "12th Pass",
       "sector": "Defence",
-      "state": "Uttar Pradesh",
-      "created_at": "2026-12-10 12:00:22"
+      "state": "Uttar Pradesh"
     },
     {
-      "id": 93,
+      "id": 11229,
       "source_portal": "Government Recruitment Commission",
       "source_url": "http://www.ssbrectt.gov.in/default.aspx",
       "title": "SSB Head Constable Ministerial 2020 Typing / Skill Test Result 2026",
       "category": "RESULT",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://www.india.gov.in/",
       "action_url": "https://www.india.gov.in/",
       "extracted_data": {
@@ -219234,18 +219694,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-12-11 11:02:39",
       "qualification_level": "10th Pass",
       "sector": "Defence",
-      "state": "All India",
-      "created_at": "2026-12-10 12:00:22"
+      "state": "All India"
     },
     {
-      "id": 92,
+      "id": 11228,
       "source_portal": "Staff Selection Commission (SSC)",
       "source_url": "https://upsssc.gov.in/",
       "title": "UPSSSC Female Health Worker ANM 2024 Final Result",
       "category": "RESULT",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://upsssc.gov.in/ViewPdf.aspx?3Fpv4yEMpLXa+3rBWLEtNMOj+x7Hm3NKmCdRxVL4Qyo=",
       "action_url": "https://ssc.gov.in/",
       "extracted_data": {
@@ -219256,18 +219716,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-12-11 11:02:39",
       "qualification_level": "Medical / Nursing",
       "sector": "Medical / Health",
-      "state": "Uttar Pradesh",
-      "created_at": "2026-12-10 12:00:22"
+      "state": "Uttar Pradesh"
     },
     {
-      "id": 91,
+      "id": 11227,
       "source_portal": "Government Recruitment Commission",
       "source_url": "https://www.india.gov.in/",
       "title": "UCO Bank Apprentices Result 2026",
       "category": "RESULT",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://www.india.gov.in/",
       "action_url": "https://www.india.gov.in/",
       "extracted_data": {
@@ -219278,18 +219738,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-12-11 11:02:39",
       "qualification_level": "ITI / Diploma",
       "sector": "Banking",
-      "state": "All India",
-      "created_at": "2026-12-10 12:00:22"
+      "state": "All India"
     },
     {
-      "id": 90,
+      "id": 11226,
       "source_portal": "Institute of Banking Personnel Selection (IBPS)",
       "source_url": "https://www.ibps.in/",
       "title": "IBPS Clerk 16th Pre Result 2026",
       "category": "RESULT",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://www.ibps.in/wp-content/uploads/Corrigendum-for-extension_CRP_CSA_XVI.pdf",
       "action_url": "https://www.ibps.in/index.php/clerical-cadre-xvi/",
       "extracted_data": {
@@ -219300,18 +219760,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-12-11 11:02:39",
       "qualification_level": "Graduate",
       "sector": "Banking",
-      "state": "All India",
-      "created_at": "2026-12-10 12:00:22"
+      "state": "All India"
     },
     {
-      "id": 89,
+      "id": 11225,
       "source_portal": "Government Recruitment Commission",
       "source_url": "https://cotcorp.org.in/",
       "title": "Cotton Corporation of India CCI Various Post Result with Score Card 2026",
       "category": "RESULT",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://cotcorp.org.in/storage/recruitments-documents/recruitment_1792765489_Merit_list_dated_23102026_English.pdf",
       "action_url": "https://www.digialm.com/EForms/configuredHtml/1258/100936/login.html",
       "extracted_data": {
@@ -219322,18 +219782,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-12-11 11:02:39",
       "qualification_level": "Graduate",
       "sector": "Central Govt",
-      "state": "All India",
-      "created_at": "2026-12-10 12:00:22"
+      "state": "All India"
     },
     {
-      "id": 88,
+      "id": 11224,
       "source_portal": "Bihar School Examination Board (BSEB)",
       "source_url": "https://biharboardonline.com/",
       "title": "Bihar Board BSEB 10th, 12th Exam Time Table 2027",
       "category": "RESULT",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://bseh.org.in/uploads/files/31f4e20d09c588f2fd4356c6ecaf28ee.pdf",
       "action_url": "https://www.india.gov.in/",
       "extracted_data": {
@@ -219344,18 +219804,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-12-11 11:02:39",
       "qualification_level": "10th Pass",
       "sector": "Education / Admission",
-      "state": "Bihar",
-      "created_at": "2026-12-10 12:00:22"
+      "state": "Bihar"
     },
     {
-      "id": 87,
+      "id": 11223,
       "source_portal": "National Board of Examination (NBE)",
       "source_url": "https://natboard.edu.in/",
       "title": "NBEMS NAT Board Group A B C Various Post Result 2026",
       "category": "RESULT",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://natboard.edu.in/viewNotice.php?NBE=SE44bEQ1NkExaGdCcDRvL3pRYk0zUT09",
       "action_url": "https://www.india.gov.in/",
       "extracted_data": {
@@ -219366,18 +219826,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-12-11 11:02:39",
       "qualification_level": "Graduate",
       "sector": "Education / Admission",
-      "state": "Uttar Pradesh",
-      "created_at": "2026-12-10 12:00:22"
+      "state": "Uttar Pradesh"
     },
     {
-      "id": 86,
+      "id": 11222,
       "source_portal": "Border Security Force (BSF)",
       "source_url": "https://bsf.gov.in/",
       "title": "BSF Water Wing Various Post 2024 Result 2026",
       "category": "RESULT",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://d3t79nicn48uzj.cloudfront.net/bsf/custom/1796360673.pdf",
       "action_url": "https://bsf.gov.in/",
       "extracted_data": {
@@ -219388,18 +219848,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-12-11 11:02:39",
       "qualification_level": "10th Pass",
       "sector": "Defence",
-      "state": "Uttar Pradesh",
-      "created_at": "2026-12-10 12:00:22"
+      "state": "Uttar Pradesh"
     },
     {
-      "id": 85,
+      "id": 11221,
       "source_portal": "Government Recruitment Commission",
       "source_url": "https://www.unionbankofindia.bank.in/en/home",
       "title": "Union Bank of India UBI Specialist Officers SO Result 2026",
       "category": "RESULT",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://www.unionbankofindia.bank.in/pdf/qualified-candidates-in-online-written-examination-for-scale-ii-and-iii.pdf",
       "action_url": "https://ibpsreg.ibps.in/ubijul26/oecla_aug26/login.php?appid=e86e69203d8c7f71a2897baeeb2fcd5c",
       "extracted_data": {
@@ -219410,18 +219870,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-12-11 11:02:39",
       "qualification_level": "Graduate",
       "sector": "Banking",
-      "state": "All India",
-      "created_at": "2026-12-10 12:00:22"
+      "state": "All India"
     },
     {
-      "id": 84,
+      "id": 11220,
       "source_portal": "Central Board of Secondary Education (CBSE)",
       "source_url": "https://www.cbse.gov.in/cbsenew/cbse.html",
       "title": "CBSE KVS / NVS Teaching, Non Teaching Post Final Result 2026",
       "category": "RESULT",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://www.cbse.gov.in/cbsenew/documents/KVS_NVS_Recruitment_2025_Press_Note_17082026.pdf",
       "action_url": "https://www.india.gov.in/",
       "extracted_data": {
@@ -219432,18 +219892,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-12-11 11:02:39",
       "qualification_level": "12th Pass",
       "sector": "Defence",
-      "state": "All India",
-      "created_at": "2026-12-10 12:00:22"
+      "state": "All India"
     },
     {
-      "id": 83,
+      "id": 11219,
       "source_portal": "Staff Selection Commission (SSC)",
       "source_url": "https://upsssc.gov.in/",
       "title": "UPSSSC Revised Exam Calendar 2026",
       "category": "ADMIT_CARD",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://upsssc.gov.in/",
       "action_url": "https://upsssc.gov.in/",
       "extracted_data": {
@@ -219454,18 +219914,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-12-07 00:13:08",
       "qualification_level": "Graduate",
       "sector": "State",
-      "state": "Uttar Pradesh",
-      "created_at": "2026-12-07 00:13:08"
+      "state": "Uttar Pradesh"
     },
     {
-      "id": 82,
+      "id": 11218,
       "source_portal": "Railway Recruitment Boards (RRB)",
       "source_url": "https://www.rrbapply.gov.in/#/auth/landing",
       "title": "Railway RRB NTPC 10+2 Under Graduate Exam Date 2026",
       "category": "ADMIT_CARD",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://rrb.indianrailways.gov.in/-/image/1796730227276Tentative_schedule_notice_for_CBT_-1_under_CEN__07-2026__Hindi_(1).pdf/examsDocuments",
       "action_url": "https://rrb.indianrailways.gov.in/-/image/1796730227276Tentative_schedule_notice_for_CBT_-1_under_CEN__07-2026__Hindi_(1).pdf/examsDocuments",
       "extracted_data": {
@@ -219476,18 +219936,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-12-11 11:02:39",
       "qualification_level": "12th Pass",
       "sector": "Railways",
-      "state": "All India",
-      "created_at": "2026-12-10 12:00:22"
+      "state": "All India"
     },
     {
-      "id": 81,
+      "id": 11217,
       "source_portal": "Rajasthan Public Service Commission",
       "source_url": "https://rpsc.rajasthan.gov.in/news",
       "title": "Rajasthan RPSC School Lecturer Special Exam City 2026",
       "category": "ADMIT_CARD",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://rpsc.rajasthan.gov.in/Static/PressNotes/F25749E6-A665-47B9-932E-E2FBDCE4764A.pdf",
       "action_url": "https://recruitment.rajasthan.gov.in/knowlocationservlet",
       "extracted_data": {
@@ -219498,18 +219958,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-12-07 00:13:08",
       "qualification_level": "Post Graduate",
       "sector": "Banking",
-      "state": "Rajasthan",
-      "created_at": "2026-12-07 00:13:08"
+      "state": "Rajasthan"
     },
     {
-      "id": 80,
+      "id": 11216,
       "source_portal": "Rashtriya Chemicals and Fertilizers Limited (RCFL )",
       "source_url": "https://www.rcfltd.com/",
       "title": "RCFL Management Trainee Admit Card 2026",
       "category": "ADMIT_CARD",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://www.rcfltd.com/files/MT%202026.pdf",
       "action_url": "https://ibpsreg.ibps.in/rcfmtfeb26/oecla_nov26/login.php?appid=ca1c10784e408a773f8d19ea7b4d2725",
       "extracted_data": {
@@ -219520,18 +219980,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-12-07 00:13:08",
       "qualification_level": "Graduate",
       "sector": "Central Govt",
-      "state": "All India",
-      "created_at": "2026-12-07 00:13:08"
+      "state": "All India"
     },
     {
-      "id": 79,
+      "id": 11215,
       "source_portal": "Uttar Pradesh Subordinate Service Selection Commission (UPSSSC)",
       "source_url": "https://upsssc.gov.in/",
       "title": "UPSSSC Livestock Extension Officer Pay Mains Exam Fee 2026",
       "category": "ADMIT_CARD",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://upsssc.gov.in/ViewPdf.aspx?F8Dh6e4k/8VSvZjGtY8DefrgJvyMPq/fzvK8R1tQ/b8=",
       "action_url": "https://upsssc.gov.in/AllNotifications.aspx",
       "extracted_data": {
@@ -219542,18 +220002,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-12-07 00:13:08",
       "qualification_level": "Graduate",
       "sector": "State",
-      "state": "Uttar Pradesh",
-      "created_at": "2026-12-07 00:13:08"
+      "state": "Uttar Pradesh"
     },
     {
-      "id": 78,
+      "id": 11214,
       "source_portal": "Uttar Pradesh Subordinate Service Selection Commission (UPSSSC)",
       "source_url": "https://upsssc.gov.in/",
       "title": "UPSSSC Veterinary Pharmacist Pay Mains Exam fee 2026 | Advt. No. 18-Exam/2026",
       "category": "ADMIT_CARD",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://upsssc.gov.in/ViewPdf.aspx?F8Dh6e4k/8WAfA+y6hhRGOBu1wa/ODBNqBcEvU5JpvI=",
       "action_url": "https://upsssc.gov.in/",
       "extracted_data": {
@@ -219564,18 +220024,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-12-07 00:13:08",
       "qualification_level": "Graduate",
       "sector": "State",
-      "state": "Uttar Pradesh",
-      "created_at": "2026-12-07 00:13:08"
+      "state": "Uttar Pradesh"
     },
     {
-      "id": 77,
+      "id": 11213,
       "source_portal": "Uttar Pradesh Subordinate Service Selection Commission (UPSSSC)",
       "source_url": "https://upsssc.gov.in/",
       "title": "UPSSSC Computer Operator Pay Mains Exam Fee 2026 | Advt. No. 20-Exam/2026",
       "category": "ADMIT_CARD",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://upsssc.gov.in/ViewPdf.aspx?F8Dh6e4k/8WjeLlXSUKU5KxRxA3jrPbhYDkZJhG0lZA=",
       "action_url": "https://upsssc.gov.in/",
       "extracted_data": {
@@ -219586,18 +220046,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-12-07 00:13:08",
       "qualification_level": "Graduate",
       "sector": "State",
-      "state": "Uttar Pradesh",
-      "created_at": "2026-12-07 00:13:08"
+      "state": "Uttar Pradesh"
     },
     {
-      "id": 76,
+      "id": 11212,
       "source_portal": "Uttar Pradesh Subordinate Service Selection Commission (UPSSSC)",
       "source_url": "https://upsssc.gov.in/",
       "title": "UPSSSC Auditor and Assistant Accountant Pay Mains Exam Fees 2026 | Advt. No. 14-Exam/2026",
       "category": "ADMIT_CARD",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://upsssc.gov.in/ViewPdf.aspx?Y4xbAdM1Qk3LVYO8KZLbg0TRB/mCKrGKQNGqrHViKeU=",
       "action_url": "https://upsssc.gov.in//AllNotifications.aspx",
       "extracted_data": {
@@ -219608,18 +220068,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-12-11 11:02:39",
       "qualification_level": "Graduate",
       "sector": "Central Govt",
-      "state": "Uttar Pradesh",
-      "created_at": "2026-12-10 12:00:22"
+      "state": "Uttar Pradesh"
     },
     {
-      "id": 75,
+      "id": 11211,
       "source_portal": "Uttar Pradesh Subordinate Service Selection Commission (UPSSSC)",
       "source_url": "https://upsssc.gov.in/",
       "title": "UPSSSC UP Vidhan Bhawan Guard / Fireman Pay Mains Exam Fees 2026 | Advt. No. 09-Exam/2026",
       "category": "ADMIT_CARD",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://upsssc.gov.in/ViewPdf.aspx?Y4xbAdM1Qk3NFZsKvFUIS5GrgH7FqWWLlUWSnON7Kjw=",
       "action_url": "https://upsssc.gov.in//AllNotifications.aspx",
       "extracted_data": {
@@ -219630,18 +220090,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-12-11 11:02:39",
       "qualification_level": "Graduate",
       "sector": "Central Govt",
-      "state": "Uttar Pradesh",
-      "created_at": "2026-12-10 12:00:22"
+      "state": "Uttar Pradesh"
     },
     {
-      "id": 74,
+      "id": 11210,
       "source_portal": "Himachal Pradesh Public Service Commission (HPPSC)",
       "source_url": "https://hppsc.hp.gov.in/",
       "title": "HPPSC HPAS Various Post Admit Card 2026",
       "category": "ADMIT_CARD",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://hppsc.hp.gov.in/CommonControls/ViewCMSFile?qs=KI3gZ53zz1wSGo29lXLTBfw1DHezN8KfEg%2BrikZhi%2FLLqiZME0%2BQRfdkGlH8WWht0iKPkwyOq4mYhqswYrg1T3w0krHv2UpXnG2aLF9rk6c%3D",
       "action_url": "https://hppsconline.hp.gov.in/HPPSC/ApplicantRegistration/Home/Login",
       "extracted_data": {
@@ -219652,18 +220112,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-12-11 11:02:39",
       "qualification_level": "ITI / Diploma",
       "sector": "Banking",
-      "state": "Punjab",
-      "created_at": "2026-12-10 12:00:22"
+      "state": "Punjab"
     },
     {
-      "id": 73,
+      "id": 11209,
       "source_portal": "Haryana Staff Selection Commission HSSC",
       "source_url": "https://hssc.gov.in/",
       "title": "HSSC Common Eligibility Test CET Group D Exam Date 2026",
       "category": "ADMIT_CARD",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://hssc.gov.in/file/ac1f23cd-a1e2-1e66-81a2-331c4689001f/publicNotice",
       "action_url": "https://hssc.gov.in/file/ac1f23cd-a1e2-1e66-81a2-331c4689001f/publicNotice",
       "extracted_data": {
@@ -219674,18 +220134,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-12-11 11:02:39",
       "qualification_level": "Graduate",
       "sector": "Central Govt",
-      "state": "Uttar Pradesh",
-      "created_at": "2026-12-10 12:00:22"
+      "state": "Uttar Pradesh"
     },
     {
-      "id": 72,
+      "id": 11208,
       "source_portal": "Staff Selection Commission (SSC)",
       "source_url": "https://hssc.gov.in/",
       "title": "Haryana HSSC Stenographer Group C Skill Test Exam Notice 2026",
       "category": "ADMIT_CARD",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://hssc.gov.in/file/ac1f23cd-a1e2-1e66-81a2-331c4689001f/publicNotice",
       "action_url": "https://hssc.gov.in/file/ac1f23cd-a1e2-1e66-81a2-331c4689001f/publicNotice",
       "extracted_data": {
@@ -219696,18 +220156,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-12-11 11:02:39",
       "qualification_level": "12th Pass",
       "sector": "Central Govt",
-      "state": "Uttar Pradesh",
-      "created_at": "2026-12-10 12:00:22"
+      "state": "Uttar Pradesh"
     },
     {
-      "id": 71,
+      "id": 11207,
       "source_portal": "Supreme Court of India SCI",
       "source_url": "https://www.sci.gov.in/",
       "title": "Supreme Court of India Court Master Admit Card 2026",
       "category": "ADMIT_CARD",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://cdnbbsr.s3waas.gov.in/s3ec0490f1f4972d133619a60c30f3559e/uploads/2026/10/2026101664.pdf",
       "action_url": "https://cdn3.digialm.com/EForms/configuredHtml/32912/103070/3vdM5J33Gl951V40kH/login.html",
       "extracted_data": {
@@ -219718,18 +220178,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-12-11 11:02:39",
       "qualification_level": "Graduate",
       "sector": "Judiciary",
-      "state": "All India",
-      "created_at": "2026-12-10 12:00:22"
+      "state": "All India"
     },
     {
-      "id": 70,
+      "id": 11206,
       "source_portal": "Supreme Court of India SCI",
       "source_url": "https://www.sci.gov.in/",
       "title": "Supreme Court of India Senior Personal Assistant Admit Card 2026",
       "category": "ADMIT_CARD",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://cdnbbsr.s3waas.gov.in/s3ec0490f1f4972d133619a60c30f3559e/uploads/2026/10/2026101325.pdf",
       "action_url": "https://cdn3.digialm.com/EForms/configuredHtml/32912/102864/14v7jBxcoPI08LH2vw/login.html",
       "extracted_data": {
@@ -219740,18 +220200,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-12-11 11:02:39",
       "qualification_level": "Graduate",
       "sector": "Judiciary",
-      "state": "All India",
-      "created_at": "2026-12-10 12:00:22"
+      "state": "All India"
     },
     {
-      "id": 69,
+      "id": 11205,
       "source_portal": "Staff Selection Commission (SSC)",
       "source_url": "https://sssc.uk.gov.in/",
       "title": "UKSSSC Group C Scaler Admit Card 2026",
       "category": "ADMIT_CARD",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://cdnbbsr.s3waas.gov.in/s34ffd0e19d2069412274bd3025b0e176c/uploads/2026/12/202612011682249489.pdf",
       "action_url": "https://ukssscrecruitment.in/UKSSSC_PAGES/Instructions.aspx",
       "extracted_data": {
@@ -219762,18 +220222,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-12-11 11:02:39",
       "qualification_level": "Graduate",
       "sector": "Central Govt",
-      "state": "Uttar Pradesh",
-      "created_at": "2026-12-10 12:00:22"
+      "state": "Uttar Pradesh"
     },
     {
-      "id": 68,
+      "id": 11204,
       "source_portal": "Uttar Pradesh Subordinate Service Selection Commission (UPSSSC)",
       "source_url": "https://upsssc.gov.in/",
       "title": "UPSSSC UP Excise Constable PET Admit Card 2026",
       "category": "ADMIT_CARD",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://upsssc.gov.in/ViewPdf.aspx?gNpENB7hIBMtmvANaxaQr8XCVFm5D3chJ09yEnvfB30=",
       "action_url": "https://upsssc.gov.in/upssscadmitcard/admitCard.aspx?ID=INTRIM",
       "extracted_data": {
@@ -219784,18 +220244,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-12-11 11:02:39",
       "qualification_level": "10th Pass",
       "sector": "Police",
-      "state": "Uttar Pradesh",
-      "created_at": "2026-12-10 12:00:22"
+      "state": "Uttar Pradesh"
     },
     {
-      "id": 67,
+      "id": 11203,
       "source_portal": "Institute of Banking Personnel Selection (IBPS)",
       "source_url": "https://www.ibps.in/",
       "title": "IBPS Probationary Officer PO 16th Mains Interview Admit Card 2026",
       "category": "ADMIT_CARD",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://www.ibps.in/wp-content/uploads/IMPORTANT-NOTICE_Edit_Window_28.07.26.pdf",
       "action_url": "https://ibpsreg.ibps.in/crppoxvijun26/intcla_nove26/login.php?appid=df2c4d47a33e8a7ef438c4057fe33cc1",
       "extracted_data": {
@@ -219806,18 +220266,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-12-11 11:02:39",
       "qualification_level": "Graduate",
       "sector": "Banking",
-      "state": "All India",
-      "created_at": "2026-12-10 12:00:22"
+      "state": "All India"
     },
     {
-      "id": 66,
+      "id": 11202,
       "source_portal": "Uttar Pradesh Education Service Selection Commission (UPESSC)",
       "source_url": "https://upessc.up.gov.in/",
       "title": "UPESSC UP PGT 2026 Exam City Details",
       "category": "ADMIT_CARD",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://ssc.gov.in/",
       "action_url": "https://apply.upessc.org/login",
       "extracted_data": {
@@ -219828,18 +220288,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-12-11 11:02:39",
       "qualification_level": "Post Graduate",
       "sector": "Teaching",
-      "state": "Uttar Pradesh",
-      "created_at": "2026-12-10 12:00:22"
+      "state": "Uttar Pradesh"
     },
     {
-      "id": 65,
+      "id": 11201,
       "source_portal": "Central Reserve Police Force CRPF",
       "source_url": "https://rect.crpf.gov.in/",
       "title": "CRPF Constable Tradesman PET / PST Admit Card 2026",
       "category": "ADMIT_CARD",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://rect.crpf.gov.in/Upload/Recruitment/Admit_Cards_for_the_post_of_Constable_Tech_&_Tradesmen_and_Pioneer_Examination_2026-174.pdf",
       "action_url": "https://recruitment.crpf.gov.in/login",
       "extracted_data": {
@@ -219850,18 +220310,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-12-11 11:02:39",
       "qualification_level": "10th Pass",
       "sector": "Banking",
-      "state": "All India",
-      "created_at": "2026-12-10 12:00:22"
+      "state": "All India"
     },
     {
-      "id": 64,
+      "id": 11200,
       "source_portal": "CISF Paramedical Staff",
       "source_url": "https://cisfrectt.cisf.gov.in/",
       "title": "CISF Paramedical Staff Recruitment 2026 Exam Date",
       "category": "ADMIT_CARD",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://cisfrectt.cisf.gov.in/file_open.php?fnm=b-040wM7vG7Eu63XHnGrglH81WtV-bbQeQcMliW-1QWJwZSqxAbEVDIhiUCDLa3q1Y30ird4pmSYx1MesstgMib5hqDuDHwLH3fMZphU4ag",
       "action_url": "https://cisfrectt.cisf.gov.in/file_open.php?fnm=b-040wM7vG7Eu63XHnGrglH81WtV-bbQeQcMliW-1QWJwZSqxAbEVDIhiUCDLa3q1Y30ird4pmSYx1MesstgMib5hqDuDHwLH3fMZphU4ag",
       "extracted_data": {
@@ -219872,18 +220332,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-12-11 11:02:39",
       "qualification_level": "Medical / Nursing",
       "sector": "Defence",
-      "state": "All India",
-      "created_at": "2026-12-10 12:00:22"
+      "state": "All India"
     },
     {
-      "id": 63,
+      "id": 11199,
       "source_portal": "Government Recruitment Commission",
       "source_url": "https://www.prsuniv.ac.in/",
       "title": "PRSU Prayagraj Assistant Professor Online Form 2026",
       "category": "LATEST_JOB",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://prsuniv.ac.in/Attachment/General_Intruction%20for%20Teaching%20Positions%202026-new.pdf",
       "action_url": "https://prsunivrec.samarth.edu.in/index.php/site/index",
       "extracted_data": {
@@ -219894,18 +220354,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-12-11 11:02:39",
       "qualification_level": "Graduate",
       "sector": "Teaching",
-      "state": "All India",
-      "created_at": "2026-12-10 12:00:22"
+      "state": "All India"
     },
     {
-      "id": 62,
+      "id": 11198,
       "source_portal": "CSIR Institute of Genomics and Integrative Biology IGIB Delhi",
       "source_url": "https://www.igib.res.in/PermanentPositions",
       "title": "CSIR IGIB Delhi Technician Online Form 2026",
       "category": "LATEST_JOB",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://www.igib.res.in/adv/Technician_1_Final_Advertisement.pdf",
       "action_url": "https://recruitment.igib.res.in/",
       "extracted_data": {
@@ -219916,18 +220376,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-12-11 11:02:39",
       "qualification_level": "ITI / Diploma",
       "sector": "Central Govt",
-      "state": "Delhi",
-      "created_at": "2026-12-10 12:00:22"
+      "state": "Delhi"
     },
     {
-      "id": 61,
+      "id": 11197,
       "source_portal": "National Productivity Council",
       "source_url": "https://npcindia.gov.in/career",
       "title": "NPC Technical Assistant Online Form 2026",
       "category": "LATEST_JOB",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://npcindia.gov.in/api/v1/careers/files/career_20261130063322_c35ee6eeeb0747b6b780383e9ebc8805.pdf",
       "action_url": "https://npcrecruitments.in/",
       "extracted_data": {
@@ -219938,18 +220398,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-12-11 11:02:39",
       "qualification_level": "Graduate",
       "sector": "Central Govt",
-      "state": "All India",
-      "created_at": "2026-12-10 12:00:22"
+      "state": "All India"
     },
     {
-      "id": 60,
+      "id": 11196,
       "source_portal": "Staff Selection Commission (SSC)",
       "source_url": "https://sssc.uk.gov.in/",
       "title": "UKSSSC Sub-Inspector Civil Police Online Form 2026",
       "category": "LATEST_JOB",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://cdnbbsr.s3waas.gov.in/s34ffd0e19d2069412274bd3025b0e176c/uploads/2026/11/202611251036354999.pdf",
       "action_url": "https://ukssscrecruitment.in/",
       "extracted_data": {
@@ -219960,18 +220420,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-12-11 11:02:39",
       "qualification_level": "Graduate",
       "sector": "Banking",
-      "state": "Uttarakhand",
-      "created_at": "2026-12-10 12:00:22"
+      "state": "Uttarakhand"
     },
     {
-      "id": 59,
+      "id": 11195,
       "source_portal": "State Bank of India (SBI)",
       "source_url": "https://sbi.bank.in/web/careers/current-openings",
       "title": "SBI SCO Rajbhasha Adhikari Online Form 2026",
       "category": "LATEST_JOB",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://sbi.bank.in/documents/77530/57941334/30112026_Detail_+ADV_CRPD_SCO_2026_27_32.pdf/d805baf5-13d7-3374-429c-f72596f259b1?t=1796019459598",
       "action_url": "https://ibpsreg.ibps.in/sbirajmoct26/",
       "extracted_data": {
@@ -219982,18 +220442,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-12-11 11:02:39",
       "qualification_level": "Graduate",
       "sector": "Banking",
-      "state": "All India",
-      "created_at": "2026-12-10 12:00:22"
+      "state": "All India"
     },
     {
-      "id": 58,
+      "id": 11194,
       "source_portal": "Bihar Public Service Commission (BPSC)",
       "source_url": "https://bpsc.bihar.gov.in/",
       "title": "BPSC AGEQD Online Form 2026",
       "category": "LATEST_JOB",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/Advertisement-222026-Assistant-Govt.-Sandigdha-lekhya-Parikshak_BPSC-20261127-5vos9t.pdf",
       "action_url": "https://bpsconline.bihar.gov.in/candidate/login",
       "extracted_data": {
@@ -220004,18 +220464,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-12-11 11:02:39",
       "qualification_level": "Graduate",
       "sector": "Banking",
-      "state": "Bihar",
-      "created_at": "2026-12-10 12:00:22"
+      "state": "Bihar"
     },
     {
-      "id": 57,
+      "id": 11193,
       "source_portal": "Government Recruitment Commission",
       "source_url": "https://iiitl.ac.in/",
       "title": "IIIT Lucknow Teaching Non Teaching Various Post Online Form 2026",
       "category": "LATEST_JOB",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://iiitl.ac.in/wp-content/uploads/2026/11/Non-Teaching-Advt.pdf",
       "action_url": "https://iiitlnt.samarth.edu.in/index.php/site/login",
       "extracted_data": {
@@ -220026,18 +220486,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-12-11 11:02:39",
       "qualification_level": "Graduate",
       "sector": "Education / Admission",
-      "state": "Uttar Pradesh",
-      "created_at": "2026-12-10 12:00:22"
+      "state": "Uttar Pradesh"
     },
     {
-      "id": 56,
+      "id": 11192,
       "source_portal": "Government Recruitment Commission",
       "source_url": "https://www.nhmmp.gov.in/",
       "title": "MP NHM Staff Nurse Online Form 2026",
       "category": "LATEST_JOB",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://iforms.mponline.gov.in/Form/ViewDocs?rt=RuleBooks/288",
       "action_url": "https://iforms.mponline.gov.in/",
       "extracted_data": {
@@ -220048,18 +220508,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-12-11 11:02:39",
       "qualification_level": "Graduate",
       "sector": "Medical / Health",
-      "state": "Madhya Pradesh",
-      "created_at": "2026-12-10 12:00:22"
+      "state": "Madhya Pradesh"
     },
     {
-      "id": 55,
+      "id": 11191,
       "source_portal": "Union Public Service Commission (UPSC)",
       "source_url": "https://www.upsc.gov.in/home/",
       "title": "UPSC NDA I Online Form 2027",
       "category": "LATEST_JOB",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://www.india.gov.in/",
       "action_url": "https://upsconline.nic.in/candidate/realms/candidate-portal/protocol/openid-connect/auth?client_id=account&redirect_uri=https%3A%2F%2Fupsconline.nic.in%2Fcandidate%2Frealms%2Fcandidate-portal%2Faccount%2Flogin-redirect&state=0%2F7b19fe4c-2337-23e3-f13b-1becc8f900e7&response_type=code&scope=openid",
       "extracted_data": {
@@ -220070,18 +220530,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-12-11 11:02:39",
       "qualification_level": "12th Pass",
       "sector": "Banking",
-      "state": "Bihar",
-      "created_at": "2026-12-10 12:00:22"
+      "state": "Bihar"
     },
     {
-      "id": 54,
+      "id": 11190,
       "source_portal": "Union Public Service Commission (UPSC)",
       "source_url": "https://www.upsc.gov.in/home/",
       "title": "UPSC CDS I Online Form 2027",
       "category": "LATEST_JOB",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://www.india.gov.in/",
       "action_url": "https://upsconline.nic.in/candidate/realms/candidate-portal/protocol/openid-connect/auth?client_id=account&redirect_uri=https%3A%2F%2Fupsconline.nic.in%2Fcandidate%2Frealms%2Fcandidate-portal%2Faccount%2Flogin-redirect&state=0%2F5c027453-1c54-7a1e-96bd-31d9195e86b3&response_type=code&scope=openid",
       "extracted_data": {
@@ -220092,18 +220552,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-12-11 11:02:39",
       "qualification_level": "Graduate",
       "sector": "Banking",
-      "state": "All India",
-      "created_at": "2026-12-10 12:00:22"
+      "state": "All India"
     },
     {
-      "id": 53,
+      "id": 11189,
       "source_portal": "Delhi State Health Mission (DSHM)",
       "source_url": "https://dshm.delhi.gov.in/default.aspx",
       "title": "Delhi DSHM Medical Officer and Other Post Online Form 2026",
       "category": "LATEST_JOB",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://dshm.delhi.gov.in/PDF/052026_PMABHIM.pdf",
       "action_url": "https://dshm.delhi.gov.in/mis/(S(texyzl0kwumx2v51molyjcm2))/VaccinationSite/RegistrationForm.aspx",
       "extracted_data": {
@@ -220114,18 +220574,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-12-11 11:02:39",
       "qualification_level": "Medical / Nursing",
       "sector": "Medical / Health",
-      "state": "Delhi",
-      "created_at": "2026-12-10 12:00:22"
+      "state": "Delhi"
     },
     {
-      "id": 52,
+      "id": 11188,
       "source_portal": "RRC Prayagraj North Central Railway NCR",
       "source_url": "https://rrcpryj.org/",
       "title": "RRC NCR Group C&D Online Form 2026",
       "category": "LATEST_JOB",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://rrcpryj.org/wp-content/uploads/2026/12/Employment-Notice-No.-S-GQ_03_2026_27.pdf",
       "action_url": "https://rrcweb.tech/scouts",
       "extracted_data": {
@@ -220136,18 +220596,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-12-11 11:02:39",
       "qualification_level": "ITI / Diploma",
       "sector": "Railways",
-      "state": "Uttar Pradesh",
-      "created_at": "2026-12-10 12:00:22"
+      "state": "Uttar Pradesh"
     },
     {
-      "id": 51,
+      "id": 11187,
       "source_portal": "Central Coalfields Limited, Ranchi (CCL)",
       "source_url": "https://www.centralcoalfields.in/ccl/",
       "title": "CCL Central Coalfields Limited Ranchi Apprentices Online Form 2026",
       "category": "LATEST_JOB",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://www.centralcoalfields.in/ccl/dp_val.php?file=MTQwMzE1MzUzMC5wZGY=&token=afa6847eeb6c97a7a28dc2119710edc0c01795e4f238cf4e6ec94835996f8336&yer=MjAyNi0yMDI3",
       "action_url": "https://www.apprenticeshipindia.gov.in/",
       "extracted_data": {
@@ -220158,18 +220618,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-12-11 11:02:39",
       "qualification_level": "10th Pass",
       "sector": "Central Govt",
-      "state": "All India",
-      "created_at": "2026-12-10 12:00:22"
+      "state": "All India"
     },
     {
-      "id": 50,
+      "id": 11186,
       "source_portal": "Government Recruitment Commission",
       "source_url": "https://www.nml.res.in/",
       "title": "CSIR NML Technician Group II Online Form 2026",
       "category": "LATEST_JOB",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://nml.res.in/sites/default/files/Gr%20II%20Advertisement%20Bilingual_0.pdf",
       "action_url": "https://www.nml.res.in/",
       "extracted_data": {
@@ -220180,18 +220640,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-12-11 11:02:39",
       "qualification_level": "ITI / Diploma",
       "sector": "Banking",
-      "state": "Uttar Pradesh",
-      "created_at": "2026-12-10 12:00:22"
+      "state": "Uttar Pradesh"
     },
     {
-      "id": 49,
+      "id": 11185,
       "source_portal": "Reserve Bank of India (RBI)",
       "source_url": "https://rbi.org.in/",
       "title": "RBI Officers Grade A Online Form 2026",
       "category": "LATEST_JOB",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://www.india.gov.in/",
       "action_url": "https://ibpsreg.ibps.in/rbiocsgaug26/",
       "extracted_data": {
@@ -220202,18 +220662,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-12-11 11:02:39",
       "qualification_level": "Graduate",
       "sector": "Banking",
-      "state": "All India",
-      "created_at": "2026-12-10 12:00:22"
+      "state": "All India"
     },
     {
-      "id": 48,
+      "id": 11184,
       "source_portal": "Government Recruitment Commission",
       "source_url": "https://punjabandsind.bank.in/",
       "title": "Punjab And Sind Bank Specialist Officer Online Form 2026",
       "category": "LATEST_JOB",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://punjabandsind.bank.in/system/uploads/recruitment/7932_2026113023010497554.pdf",
       "action_url": "https://ibpsreg.ibps.in/psbltoct26/",
       "extracted_data": {
@@ -220224,18 +220684,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-12-11 11:02:39",
       "qualification_level": "Graduate",
       "sector": "Banking",
-      "state": "Punjab",
-      "created_at": "2026-12-10 12:00:22"
+      "state": "Punjab"
     },
     {
-      "id": 47,
+      "id": 11183,
       "source_portal": "Uttar Pradesh Police Recruitment & Promotion Board UPPRPB",
       "source_url": "https://uppbpb.gov.in/Home/Index",
       "title": "UP Police Sub Inspector SI Online Form 2026",
       "category": "LATEST_JOB",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://uppbpb.gov.in/",
       "action_url": "https://www.upprpb.in/",
       "extracted_data": {
@@ -220246,18 +220706,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-12-11 11:02:39",
       "qualification_level": "Graduate",
       "sector": "Banking",
-      "state": "Uttar Pradesh",
-      "created_at": "2026-12-10 12:00:22"
+      "state": "Uttar Pradesh"
     },
     {
-      "id": 46,
+      "id": 11182,
       "source_portal": "Neyveli Lignite Corporation NLC India Limited",
       "source_url": "https://www.nlcindia.in/website/en/",
       "title": "NLC India Paramedical Various Post Online Form 2026",
       "category": "LATEST_JOB",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://www.nlcindia.in/nlcilapi/cmp/static/downloadfile/99406",
       "action_url": "https://web.nlcindia.in/rec092026/index.php",
       "extracted_data": {
@@ -220268,18 +220728,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-12-11 11:02:39",
       "qualification_level": "Medical / Nursing",
       "sector": "Medical / Health",
-      "state": "All India",
-      "created_at": "2026-12-10 12:00:22"
+      "state": "All India"
     },
     {
-      "id": 45,
+      "id": 11181,
       "source_portal": "Indian Oil Corporation Limited IOCL",
       "source_url": "https://www.iocl.com/",
       "title": "IOCL Panipat Refinery Apprentice Online Form 2026",
       "category": "LATEST_JOB",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://iocl.com/admin/img/Apprenticeships/Files/c69ecbd244a54f77af469dd89ac12bcd.pdf",
       "action_url": "https://www.apprenticeshipindia.gov.in/",
       "extracted_data": {
@@ -220290,18 +220750,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-12-11 11:02:39",
       "qualification_level": "ITI / Diploma",
       "sector": "Central Govt",
-      "state": "All India",
-      "created_at": "2026-12-10 12:00:22"
+      "state": "All India"
     },
     {
-      "id": 44,
+      "id": 11180,
       "source_portal": "Uttar Pradesh Subordinate Service Selection Commission (UPSSSC)",
       "source_url": "http://upsssc.gov.in/Default.aspx",
       "title": "UPSSSC Moharir 2022 Answer Key 2026",
       "category": "ANSWER_KEY",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://drive.google.com/file/d/1MB_o3RV-iAQc0HVtz2mRqxueg6k4fyzm/view?usp=sharing",
       "action_url": "https://upsssc.gov.in/upssscadmitcard/admitCard.aspx?ID=MAIN",
       "extracted_data": {
@@ -220312,18 +220772,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-12-11 11:02:39",
       "qualification_level": "Graduate",
       "sector": "Central Govt",
-      "state": "Uttar Pradesh",
-      "created_at": "2026-12-10 12:00:22"
+      "state": "Uttar Pradesh"
     },
     {
-      "id": 43,
+      "id": 11179,
       "source_portal": "Uttar Pradesh Subordinate Service Selection Commission (UPSSSC)",
       "source_url": "https://upsssc.gov.in//default.aspx",
       "title": "UPSSSC UP Ganna Parvekshak Cane Supervisor Answer Key 2026",
       "category": "ANSWER_KEY",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://drive.google.com/file/d/1yE1uCz2m5C_PWnNLVWEGx-pMts3AFIya/view",
       "action_url": "https://upsssc.gov.in/upssscadmitcard/admitCard.aspx?ID=MAIN",
       "extracted_data": {
@@ -220334,18 +220794,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-12-11 11:02:39",
       "qualification_level": "Graduate",
       "sector": "Central Govt",
-      "state": "Uttar Pradesh",
-      "created_at": "2026-12-10 12:00:22"
+      "state": "Uttar Pradesh"
     },
     {
-      "id": 42,
+      "id": 11178,
       "source_portal": "All India Bar Examination AIBE 22nd",
       "source_url": "https://www.allindiabarexamination.com/",
       "title": "All India Bar Exam AIBE 22nd XXII Answer Key 2026",
       "category": "ANSWER_KEY",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://aibe.digivarsity.online/NoticeFiles/Objection/AIBE-XXII/Provisonal_AnswerKeys.pdf",
       "action_url": "https://aibe.digivarsity.online/WebApp/Forms/UserAuthentication.aspx",
       "extracted_data": {
@@ -220356,18 +220816,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-12-11 11:02:39",
       "qualification_level": "Graduate",
       "sector": "Banking",
-      "state": "All India",
-      "created_at": "2026-12-10 12:00:22"
+      "state": "All India"
     },
     {
-      "id": 41,
+      "id": 11177,
       "source_portal": "IIM Indian Institute of Management IIM",
       "source_url": "https://iimcat.ac.in/",
       "title": "IIM CAT Entrance Answer Key 2026",
       "category": "ANSWER_KEY",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://g03.tcsion.com//per/g03/pub/726/EForms/image/ImageDocUpload/71161/7/2002639871.pdf",
       "action_url": "https://cdn.digialm.com/EForms/configuredHtml/32842/101262/login.html",
       "extracted_data": {
@@ -220378,18 +220838,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-12-11 11:02:39",
       "qualification_level": "Graduate",
       "sector": "Education / Admission",
-      "state": "All India",
-      "created_at": "2026-12-10 12:00:22"
+      "state": "All India"
     },
     {
-      "id": 40,
+      "id": 11176,
       "source_portal": "Uttarakhand Public Service Commission (UKPSC)",
       "source_url": "https://psc.uk.gov.in/",
       "title": "UKPSC Civil Services Pre 2026 Pre Answer Key",
       "category": "ANSWER_KEY",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://psc.uk.gov.in/public/uploads/answerkey/687026138.pdf",
       "action_url": "https://pscuk.net.in/",
       "extracted_data": {
@@ -220400,18 +220860,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-12-11 11:02:39",
       "qualification_level": "Graduate",
       "sector": "Banking",
-      "state": "Uttarakhand",
-      "created_at": "2026-12-10 12:00:22"
+      "state": "Uttarakhand"
     },
     {
-      "id": 39,
+      "id": 11175,
       "source_portal": "Central Industrial Security Force (CISF)",
       "source_url": "https://cisfrectt.in/",
       "title": "CISF Constable / Driver 2024 Answer Key 2026",
       "category": "ANSWER_KEY",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://cisfrectt.cisf.gov.in/file_open.php?fnm=zy59kv5iSNgzpzLTtsnMM_CtF4wAhcAobbHD7X7Qt96ypQpsxRlvpzJ5jG8TL5Z46qtcdNQpHyBsTn4mSQ2Gm6VL_XI4MpPH1HGICx5DZio",
       "action_url": "https://cdn.digialm.com//EForms/configuredHtml/1258/103242/y4tDwHLgKSH0m7qEmL/login.html",
       "extracted_data": {
@@ -220422,18 +220882,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-12-11 11:02:39",
       "qualification_level": "10th Pass",
       "sector": "Defence",
-      "state": "Madhya Pradesh",
-      "created_at": "2026-12-10 12:00:22"
+      "state": "Madhya Pradesh"
     },
     {
-      "id": 38,
+      "id": 11174,
       "source_portal": "Staff Selection Commission SSC",
       "source_url": "https://ssc.gov.in/",
       "title": "SSC Sub Inspector CAPF CPO SI 2025 Answer Key 2026",
       "category": "ANSWER_KEY",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Writeup_tentative_04122026.pdf",
       "action_url": "https://ssc.gov.in/login",
       "extracted_data": {
@@ -220444,18 +220904,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-12-11 11:02:39",
       "qualification_level": "Graduate",
       "sector": "Banking",
-      "state": "Delhi",
-      "created_at": "2026-12-10 12:00:22"
+      "state": "Delhi"
     },
     {
-      "id": 37,
+      "id": 11173,
       "source_portal": "Uttar Pradesh Education Service Selection Commission (UPESSC)",
       "source_url": "https://upessc.up.gov.in/",
       "title": "UPESSC UP Assistant Teacher Primary Super TET Answer Key 2026",
       "category": "ANSWER_KEY",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://www.upessc.up.gov.in/Notice/7d40-9825-44f9-3ff9-66b7.pdf",
       "action_url": "https://www.upessc.net/upesscdec2026supertetQC/NotOpen.aspx",
       "extracted_data": {
@@ -220466,18 +220926,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-12-11 11:02:39",
       "qualification_level": "B.Ed / Teaching",
       "sector": "Teaching",
-      "state": "Uttar Pradesh",
-      "created_at": "2026-12-10 12:00:22"
+      "state": "Uttar Pradesh"
     },
     {
-      "id": 36,
+      "id": 11172,
       "source_portal": "Rajasthan Staff Selection Board (RSSB)",
       "source_url": "https://rssb.rajasthan.gov.in/",
       "title": "Rajasthan RSSB CET Senior Secondary Answer Key 2026",
       "category": "ANSWER_KEY",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://www.india.gov.in/",
       "action_url": "https://rssb.rajasthan.gov.in/news",
       "extracted_data": {
@@ -220488,18 +220948,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-12-11 11:02:39",
       "qualification_level": "12th Pass",
       "sector": "Banking",
-      "state": "Rajasthan",
-      "created_at": "2026-12-10 12:00:22"
+      "state": "Rajasthan"
     },
     {
-      "id": 35,
+      "id": 11171,
       "source_portal": "Bihar School Examination Board (BSEB)",
       "source_url": "https://biharboardonline.com/",
       "title": "Bihar Secondary Teacher Eligibility Test BSEB STET Answer Key 2026",
       "category": "ANSWER_KEY",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://www.india.gov.in/",
       "action_url": "https://stetqrs.cbrt.co.in/",
       "extracted_data": {
@@ -220510,18 +220970,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-12-11 11:02:39",
       "qualification_level": "12th Pass",
       "sector": "Defence",
-      "state": "Bihar",
-      "created_at": "2026-12-10 12:00:22"
+      "state": "Bihar"
     },
     {
-      "id": 34,
+      "id": 11170,
       "source_portal": "Rajasthan Public Service Commission",
       "source_url": "https://rpsc.rajasthan.gov.in/advertisements",
       "title": "Rajasthan RPSC RAS Pre Answer Key 2026",
       "category": "ANSWER_KEY",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://rpsc.rajasthan.gov.in/Static/PreviousQuestionPaper/2D0E8EFA-D5E1-485E-BF68-094C883E46C7.pdf",
       "action_url": "https://rpsc.rajasthan.gov.in/admitcardnew?Pie=RAS_PRE_2026",
       "extracted_data": {
@@ -220532,18 +220992,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-12-11 11:02:39",
       "qualification_level": "Graduate",
       "sector": "Banking",
-      "state": "Madhya Pradesh",
-      "created_at": "2026-12-10 12:00:22"
+      "state": "Madhya Pradesh"
     },
     {
-      "id": 33,
+      "id": 11169,
       "source_portal": "Bihar School Examination Board (BSEB) DELED Admission",
       "source_url": "https://www.bsebdeled.com/login",
-      "title": "BSEB Bihar DELED Admission Online Form 2027",
+      "title": "BSEB Bihar DELED Admission Online Form 2027 | Date Extended",
       "category": "ADMISSION",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://deledregistration.cbrt.co.in./DElEd%202027%20Advt%20English.pdf",
       "action_url": "https://deledregistration.cbrt.co.in./",
       "extracted_data": {
@@ -220554,18 +221014,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-12-11 11:02:39",
       "qualification_level": "Diploma / Engineering",
       "sector": "Banking",
-      "state": "Bihar",
-      "created_at": "2026-12-10 12:00:22"
+      "state": "Bihar"
     },
     {
-      "id": 32,
+      "id": 11168,
       "source_portal": "UP Joint Entrance Examination",
       "source_url": "https://jeecup.admissions.nic.in/",
       "title": "UP Polytechnic JEECUP Admission Online Form 2027",
       "category": "ADMISSION",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://cdnbbsr.s3waas.gov.in/s325db67c5657914454081c6a18e93d6dd/uploads/2026/11/20261130479036053.pdf",
       "action_url": "https://admissions.nic.in/JEECUP/Applicant/root/home.aspx?enc=k5U5Gp8NR6abhZ8Lld4oWhG8zHLvKrrpD40ei4JpQDPbFKvjTuTNZgy9u3Odc1wqJLDZLRjWq7NPpNhpeK+nqw==",
       "extracted_data": {
@@ -220576,18 +221036,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-12-11 11:02:39",
       "qualification_level": "Diploma / Engineering",
       "sector": "Banking",
-      "state": "Uttar Pradesh",
-      "created_at": "2026-12-10 12:00:22"
+      "state": "Uttar Pradesh"
     },
     {
-      "id": 31,
+      "id": 11167,
       "source_portal": "Government Recruitment Commission",
       "source_url": "https://www.india.gov.in/",
       "title": "UP Tablet E KYC Portal 2026",
       "category": "ADMISSION",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://www.india.gov.in/",
       "action_url": "https://www.india.gov.in/",
       "extracted_data": {
@@ -220598,18 +221058,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-12-11 11:02:39",
       "qualification_level": "Graduate",
       "sector": "Central Govt",
-      "state": "Uttar Pradesh",
-      "created_at": "2026-12-10 12:00:22"
+      "state": "Uttar Pradesh"
     },
     {
-      "id": 30,
+      "id": 11166,
       "source_portal": "Government Recruitment Commission",
       "source_url": "https://upcisb.upsdc.gov.in/",
       "title": "UPCISB UP Cooperative Bank Various Post Mains Result 2026",
       "category": "RESULT",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://drive.google.com/file/d/1MjO3a2iZmsCdf7B1Et3bD-dB17Seq8Ih/view",
       "action_url": "https://www.india.gov.in/",
       "extracted_data": {
@@ -220620,18 +221080,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-12-11 11:02:39",
       "qualification_level": "Graduate",
       "sector": "Banking",
-      "state": "Uttar Pradesh",
-      "created_at": "2026-12-10 12:00:22"
+      "state": "Uttar Pradesh"
     },
     {
-      "id": 29,
+      "id": 11165,
       "source_portal": "Shri Krishna Ayush University (SKAU)",
       "source_url": "https://skau.ac.in/",
       "title": "SKAU Kurukshetra Non Teaching Clerk Result 2026",
       "category": "RESULT",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://skau.eapplynow.com/PDFs/DV/01_WT_List_SN.pdf",
       "action_url": "https://skau.eapplynow.com/Pages/AdmitCard01Login7.aspx",
       "extracted_data": {
@@ -220642,18 +221102,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-12-11 11:02:39",
       "qualification_level": "Graduate",
       "sector": "Central Govt",
-      "state": "All India",
-      "created_at": "2026-12-10 12:00:22"
+      "state": "All India"
     },
     {
-      "id": 28,
+      "id": 11164,
       "source_portal": "National Insurance Company Limited NICL",
       "source_url": "https://nationalinsurance.nic.co.in/",
       "title": "National Insurance NICL Administrative Officers AO Pre Result 2026",
       "category": "RESULT",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://nationalinsurance.nic.co.in/sites/default/files/2026-12/LIST%20OF%20ROLL%20NUMBERS%20OF%20PROVISIONALLY%20SHORTLISTED%20CANDIDATES%20FOR%20PHASE%20II%20%28MAIN%29%20EXAMINATION%20-%20%28Administrative%20Officers%202026-27%29.pdf",
       "action_url": "https://ibpsreg.ibps.in/niiclsep26/oecla_oct26/login.php?appid=c602c9b6ca7899f8000a41ac0dba0e41",
       "extracted_data": {
@@ -220664,18 +221124,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-12-11 11:02:39",
       "qualification_level": "Graduate",
       "sector": "Central Govt",
-      "state": "All India",
-      "created_at": "2026-12-10 12:00:22"
+      "state": "All India"
     },
     {
-      "id": 27,
+      "id": 11163,
       "source_portal": "Union Public Service Commission (UPSC)",
       "source_url": "https://upsc.gov.in/whats-new",
       "title": "UPSC IES ISS Final Result 2026",
       "category": "RESULT",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://www.upsc.gov.in/sites/default/files/WR-RollList-IES-Exam-26-Engl-040826.pdf",
       "action_url": "https://www.india.gov.in/",
       "extracted_data": {
@@ -220686,18 +221146,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-12-11 11:02:39",
       "qualification_level": "Graduate",
       "sector": "Banking",
-      "state": "All India",
-      "created_at": "2026-12-10 12:00:22"
+      "state": "All India"
     },
     {
-      "id": 26,
+      "id": 11162,
       "source_portal": "Rajasthan Staff Selection Board (RSSB)",
       "source_url": "https://www.india.gov.in/",
       "title": "Rajasthan RSSB REET Upper Primary Teacher Level 2 Final Result 2026 | Advt. No. 08/2025 & 09/2025",
       "category": "RESULT",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://www.india.gov.in/",
       "action_url": "https://www.india.gov.in/",
       "extracted_data": {
@@ -220708,18 +221168,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-12-11 11:02:39",
       "qualification_level": "B.Ed / Teaching",
       "sector": "Defence",
-      "state": "Rajasthan",
-      "created_at": "2026-12-10 12:00:22"
+      "state": "Rajasthan"
     },
     {
-      "id": 25,
+      "id": 11161,
       "source_portal": "Simultala Awasiya Vidyalaya SAV",
       "source_url": "https://savbihar.ac.in/",
       "title": "Bihar SAV Jamui Class VI 6th Mains Admit Card 2027",
       "category": "ADMIT_CARD",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://api.biharsimultala.com/files/others/simultala-sixth/KV_1038_2026_Dt_28_11_2026.pdf",
       "action_url": "https://www.biharsimultala.com/login",
       "extracted_data": {
@@ -220730,18 +221190,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-12-11 11:02:39",
       "qualification_level": "Graduate",
       "sector": "Banking",
-      "state": "Bihar",
-      "created_at": "2026-12-10 12:00:22"
+      "state": "Bihar"
     },
     {
-      "id": 24,
+      "id": 11160,
       "source_portal": "Bharat Heavy Electrical Limited BHEL",
       "source_url": "https://careers.bhel.in/index.jsp",
       "title": "BHEL Artisan Various Trade Post Admit Card 2026",
       "category": "ADMIT_CARD",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://careers.bhel.in/ar_2027/Artisan_Detailed%20AD.pdf",
       "action_url": "https://cdn.digialm.com/EForms/configuredHtml/33192/102813/o0zKIYO3CqWa8uMPmN/login.html",
       "extracted_data": {
@@ -220752,18 +221212,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-12-11 11:02:39",
       "qualification_level": "ITI / Diploma",
       "sector": "Central Govt",
-      "state": "All India",
-      "created_at": "2026-12-10 12:00:22"
+      "state": "All India"
     },
     {
-      "id": 23,
+      "id": 11159,
       "source_portal": "Uttar Pradesh Public Service Commission (UPPSC)",
       "source_url": "https://uppsc.up.nic.in/",
       "title": "UPPSC Various Post 2024 Exam City 2026",
       "category": "ADMIT_CARD",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://uppsc.up.nic.in/Open_PDF.aspx?I4PnQ0tBagmNKfqXmoSUnj3RSz4YcAsN",
       "action_url": "https://uppsc.up.nic.in/CandidatePages/ExmCityDetails/ExamDistrict_InputPage.aspx?/8bFzGHgwwT1cw3dDFn/LPi6iFEBIeSmhNHlYJQvJcV6Y292SvZ3ps05532+6Zj5NgtQOHs11sQNeXK3V2qF4SfTyGkkuijk2DmXCKFt3+7NrT17I3PcEVgUBYaC3o0S7S3wurOaWytRnGaiD/lFoyEhJ+N3Dnx+qkxjGTNkDGA8t/dRRmeuFgv40Ghov8u5aK7kNDNMTRI=",
       "extracted_data": {
@@ -220774,18 +221234,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-12-11 11:02:39",
       "qualification_level": "Graduate",
       "sector": "Banking",
-      "state": "Uttar Pradesh",
-      "created_at": "2026-12-10 12:00:22"
+      "state": "Uttar Pradesh"
     },
     {
-      "id": 22,
+      "id": 11158,
       "source_portal": "Uttar Pradesh Public Service Commission UPPSC",
       "source_url": "https://uppsc.up.nic.in/",
       "title": "UPPSC Medical Officer and Other Post Exam City 2026",
       "category": "ADMIT_CARD",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://tinyurl.com/4jucnfse",
       "action_url": "https://uppsc.up.nic.in/CandidatePages/ExmCityDetails/ExamDistrict_InputPage.aspx?/8bFzGHgwwRxiCDmIRUj7XBVGL79lLUvFbYPw7nMLE0D7xaU6X9dLVXEiWKfk1SgSPfZPbS12Cq6qYOj7tKw4rjpSYmH06hjmTA0LYTIzoGzEcmSkm2wKk0aO7gjMv4578mGua1vwT9G3pPqZNfZF1JBJciiixm49FGaiGEXAXWqwvTDIZx6FJeh13R96s7qiJZiMnI3a9o=",
       "extracted_data": {
@@ -220796,18 +221256,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-12-11 11:02:39",
       "qualification_level": "Medical / Nursing",
       "sector": "Banking",
-      "state": "Uttar Pradesh",
-      "created_at": "2026-12-10 12:00:22"
+      "state": "Uttar Pradesh"
     },
     {
-      "id": 21,
+      "id": 11157,
       "source_portal": "Union Public Service Commission (UPSC)",
       "source_url": "https://www.upsc.gov.in/",
       "title": "UPSC EPFO Assistant Provident Fund Commissioner APFC Exam Schedule 2026",
       "category": "ADMIT_CARD",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://www.upsc.gov.in/content/extension-last-date-submission-online-application-form-assistant-provident-fund-commissioner",
       "action_url": "https://www.india.gov.in/",
       "extracted_data": {
@@ -220818,18 +221278,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-12-11 11:02:39",
       "qualification_level": "Graduate",
       "sector": "Banking",
-      "state": "All India",
-      "created_at": "2026-12-10 12:00:22"
+      "state": "All India"
     },
     {
-      "id": 20,
+      "id": 11156,
       "source_portal": "Bihar Public Service Commission (BPSC)",
       "source_url": "https://bpsc.bihar.gov.in/",
       "title": "Bihar BPSC District Arts and Culture Officer Online Form 2026",
       "category": "LATEST_JOB",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/Advertisement-262026-District-Art-Culture-Officer-Art-Culture-Dept_BPSC-20261207-t6ar0e.pdf",
       "action_url": "https://bpsconline.bihar.gov.in/candidate/login",
       "extracted_data": {
@@ -220840,18 +221300,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-12-11 11:02:39",
       "qualification_level": "Graduate",
       "sector": "Banking",
-      "state": "Bihar",
-      "created_at": "2026-12-10 12:00:22"
+      "state": "Bihar"
     },
     {
-      "id": 19,
+      "id": 11155,
       "source_portal": "Bihar Public Service Commission (BPSC)",
       "source_url": "https://bpsc.bihar.gov.in/",
       "title": "BPSC Exploration and Excavation Officer Assistant Director Online Form 2026",
       "category": "LATEST_JOB",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/Advertisement-272026-Exploration-Excavation-Officer-Art-Culture-Dept_BPSC-20261207-1oeckq.pdf",
       "action_url": "https://bpsc.bihar.gov.in/",
       "extracted_data": {
@@ -220862,18 +221322,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-12-11 11:02:39",
       "qualification_level": "Graduate",
       "sector": "Banking",
-      "state": "Bihar",
-      "created_at": "2026-12-10 12:00:22"
+      "state": "Bihar"
     },
     {
-      "id": 18,
+      "id": 11154,
       "source_portal": "Join Indian Coast Guard ICG",
       "source_url": "https://joinindiancoastguard.cdac.in/",
       "title": "Indian Coast Guard Assistant Commandant Online Form 2026",
       "category": "LATEST_JOB",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://joinindiancoastguard.cdac.in/",
       "action_url": "https://joinindiancoastguard.cdac.in/",
       "extracted_data": {
@@ -220884,18 +221344,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-12-11 11:02:39",
       "qualification_level": "10th Pass",
       "sector": "Defence",
-      "state": "All India",
-      "created_at": "2026-12-10 12:00:22"
+      "state": "All India"
     },
     {
-      "id": 17,
+      "id": 11153,
       "source_portal": "Bank of Baroda (BOB)",
       "source_url": "https://bankofbaroda.bank.in/career/current-opportunities",
       "title": "Bank of Baroda Manager AI Engineer Company Secretariat Online Form 2026",
       "category": "LATEST_JOB",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://bankofbaroda.bank.in/-/media/Project/BOB/CountryWebsites/India/Career/2026/26-12/Detailed-Advertisement-07-26.pdf",
       "action_url": "https://bankappsweb.bankofbaroda.bank.in/Professional_Recruitment/",
       "extracted_data": {
@@ -220906,18 +221366,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-12-11 11:02:39",
       "qualification_level": "Graduate",
       "sector": "Banking",
-      "state": "All India",
-      "created_at": "2026-12-10 12:00:22"
+      "state": "All India"
     },
     {
-      "id": 16,
+      "id": 11152,
       "source_portal": "Bank of Baroda (BOB)",
       "source_url": "https://bankofbaroda.bank.in/career/current-opportunities",
       "title": "Bank of Baroda Various Post Online Form 2026",
       "category": "LATEST_JOB",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://bankofbaroda.bank.in/-/media/Project/BOB/CountryWebsites/India/Career/2026/26-12/Detailed-Advertisement-07-25.pdf",
       "action_url": "https://bankappsweb.bankofbaroda.bank.in/Prof_Recruit_Cont/",
       "extracted_data": {
@@ -220928,18 +221388,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-12-11 11:02:39",
       "qualification_level": "Graduate",
       "sector": "Banking",
-      "state": "All India",
-      "created_at": "2026-12-10 12:00:22"
+      "state": "All India"
     },
     {
-      "id": 15,
+      "id": 11151,
       "source_portal": "National Seeds Corporation Limited (NSC)",
       "source_url": "https://indiaseeds.com/current-vacancy",
       "title": "National Seeds Corporation NSC Various Post Online Form 2026",
       "category": "LATEST_JOB",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://www.indiaseeds.com/career/2026Rec/RecAdv2026.pdf",
       "action_url": "https://ibpsreg.ibps.in/nseclnove26/",
       "extracted_data": {
@@ -220950,18 +221410,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-12-11 11:02:39",
       "qualification_level": "Graduate",
       "sector": "Central Govt",
-      "state": "All India",
-      "created_at": "2026-12-10 12:00:22"
+      "state": "All India"
     },
     {
-      "id": 14,
+      "id": 11150,
       "source_portal": "Jammu & Kashmir Bank",
       "source_url": "https://jkb.bank.in/career",
       "title": "Jammu and Kashmir Bank Apprentices Online Form 2026",
       "category": "LATEST_JOB",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://jkb.bank.in/sites/default/files/2026-12/Annexure-B.pdf",
       "action_url": "https://www.apprenticeshipindia.gov.in/",
       "extracted_data": {
@@ -220972,18 +221432,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-12-11 11:02:39",
       "qualification_level": "ITI / Diploma",
       "sector": "Banking",
-      "state": "All India",
-      "created_at": "2026-12-10 12:00:22"
+      "state": "All India"
     },
     {
-      "id": 13,
+      "id": 11149,
       "source_portal": "Employees State Insurance Corporation (ESIC)",
       "source_url": "https://esic.gov.in/recruitments",
       "title": "ESIC Insurance Medical Officer Grade-II Application Form 2026",
       "category": "LATEST_JOB",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://esic.gov.in/attachments/recruitmentfile/Advertisement_for_Recruitment_of_Insurance_Medical_Officers_Grade_II_IMO_Gr_II_in_ESI_Corporation_quot_and_quot_Details_of_candidates_of_Combined_Medical_Services_Examination_2025_on_the_PRATIBHA_Setu_portal_of_UPSC_1796709134.pdf",
       "action_url": "https://esic.gov.in/recruitments",
       "extracted_data": {
@@ -220994,18 +221454,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-12-11 11:02:39",
       "qualification_level": "Medical / Nursing",
       "sector": "Banking",
-      "state": "All India",
-      "created_at": "2026-12-10 12:00:22"
+      "state": "All India"
     },
     {
-      "id": 12,
+      "id": 11148,
       "source_portal": "Mishra Dhatu Nigam Limited (MDNL)",
       "source_url": "https://midhani-india.in/",
       "title": "MDNL Various Post Offline Form 2026",
       "category": "LATEST_JOB",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://midhani-india.in/WordPress-content/uploads/2018/11/Detailed-Advertisement_SRD_Final_English.pdf",
       "action_url": "https://midhani-india.in/",
       "extracted_data": {
@@ -221016,18 +221476,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-12-11 11:02:39",
       "qualification_level": "Graduate",
       "sector": "Central Govt",
-      "state": "All India",
-      "created_at": "2026-12-10 12:00:22"
+      "state": "All India"
     },
     {
-      "id": 11,
+      "id": 11147,
       "source_portal": "Uttar Pradesh Police Recruitment & Promotion Board UPPRPB",
       "source_url": "https://uppbpb.gov.in/Home/Index",
       "title": "UP Police Constable Online Form 2026",
       "category": "LATEST_JOB",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://uppbpb.gov.in/",
       "action_url": "https://www.upprpb.in/",
       "extracted_data": {
@@ -221038,18 +221498,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-12-11 11:02:39",
       "qualification_level": "10th Pass",
       "sector": "Banking",
-      "state": "Uttar Pradesh",
-      "created_at": "2026-12-10 12:00:22"
+      "state": "Uttar Pradesh"
     },
     {
-      "id": 10,
+      "id": 11146,
       "source_portal": "Border Security Force (BSF)",
       "source_url": "https://rectt.bsf.gov.in/login",
       "title": "BSF Constable Tradesman CBT Answer Key 2026",
       "category": "ANSWER_KEY",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://d3t79nicn48uzj.cloudfront.net/bsf/custom/1794303046.pdf",
       "action_url": "https://cdn.digialm.com//EForms/configuredHtml/1258/103205/ZgEtN2KGsExrcV0Lqd/login.html",
       "extracted_data": {
@@ -221060,18 +221520,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-12-11 11:02:39",
       "qualification_level": "10th Pass",
       "sector": "Defence",
-      "state": "All India",
-      "created_at": "2026-12-10 12:00:22"
+      "state": "All India"
     },
     {
-      "id": 9,
+      "id": 11145,
       "source_portal": "National Capital Region Transport Corporation (NCRTC)",
       "source_url": "https://ncrtc.in/elementor-39298/",
       "title": "NCRTC Operations & Maintenance Staff Various Post Answer key 2026",
       "category": "ANSWER_KEY",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://ncrtc.in/wp-content/uploads/2026/12/Objection-Management-Note.pdf",
       "action_url": "https://cdn.digialm.com/EForms/configuredHtml/1258/102029/login.html",
       "extracted_data": {
@@ -221082,18 +221542,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-12-11 11:02:39",
       "qualification_level": "Graduate",
       "sector": "Central Govt",
-      "state": "All India",
-      "created_at": "2026-12-10 12:00:22"
+      "state": "All India"
     },
     {
-      "id": 8,
+      "id": 11144,
       "source_portal": "Supreme Court of India SCI",
       "source_url": "https://www.sci.gov.in/",
       "title": "Supreme Court of India Junior Court Assistant JCA Revised Answer Key 2026",
       "category": "ANSWER_KEY",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://cdnbbsr.s3waas.gov.in/s3ec0490f1f4972d133619a60c30f3559e/uploads/2026/12/2026120763.pdf",
       "action_url": "https://cdn3.digialm.com/EForms/configuredHtml/32912/100521/login.html",
       "extracted_data": {
@@ -221104,18 +221564,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-12-11 11:02:39",
       "qualification_level": "Graduate",
       "sector": "Judiciary",
-      "state": "All India",
-      "created_at": "2026-12-10 12:00:22"
+      "state": "All India"
     },
     {
-      "id": 7,
+      "id": 11143,
       "source_portal": "Northern Coalfield Limited NCL",
       "source_url": "https://www.nclcil.in/",
       "title": "NCL HEMM Operator, Staff Nurse, Final Answer Key 2026",
       "category": "ANSWER_KEY",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://www.nclcil.in/media/documents/Adobe_Scan_15_Jun_2026.pdf",
       "action_url": "https://www.nclcil.in/data-listing/pages/recruitment",
       "extracted_data": {
@@ -221126,18 +221586,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-12-11 11:02:39",
       "qualification_level": "Medical / Nursing",
       "sector": "Medical / Health",
-      "state": "All India",
-      "created_at": "2026-12-10 12:00:22"
+      "state": "All India"
     },
     {
-      "id": 6,
+      "id": 11142,
       "source_portal": "Railway Recruitment Boards (RRB)",
       "source_url": "https://indianrailways.gov.in/",
       "title": "Railway RRB Paramedical CEN 05/2026 Answer Key",
       "category": "ANSWER_KEY",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://www.india.gov.in/",
       "action_url": "https://rrb.digialm.com//EForms/configuredHtml/33244/103377/VCEkJmRHV2o6qDNSV4/login.html",
       "extracted_data": {
@@ -221148,18 +221608,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-12-11 11:02:39",
       "qualification_level": "Medical / Nursing",
       "sector": "Railways",
-      "state": "All India",
-      "created_at": "2026-12-10 12:00:22"
+      "state": "All India"
     },
     {
-      "id": 5,
+      "id": 11141,
       "source_portal": "Government Institute of Medical Sciences (GIMS)",
       "source_url": "https://www.gims.ac.in/recruitment.html",
       "title": "GIMS Staff Nurse Answer Key 2026",
       "category": "ANSWER_KEY",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://www.india.gov.in/",
       "action_url": "https://cdn3.digialm.com/EForms/configuredHtml/31586/101679/login.html",
       "extracted_data": {
@@ -221170,18 +221630,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-12-11 11:02:39",
       "qualification_level": "Medical / Nursing",
       "sector": "Medical / Health",
-      "state": "All India",
-      "created_at": "2026-12-10 12:00:22"
+      "state": "All India"
     },
     {
-      "id": 4,
+      "id": 11140,
       "source_portal": "National Fertilizer Limited NFL",
       "source_url": "https://www.nationalfertilizers.com/index.php?option=com_content&view=article&id=344&Itemid=123",
       "title": "NFL Management Trainee MT Answer Key 2026",
       "category": "ANSWER_KEY",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://careers.nfl.co.in/uploads/upload_datails_doc/01-NFL2026-13.05.2026-management_trainee.pdf",
       "action_url": "https://nflreg.com/",
       "extracted_data": {
@@ -221192,18 +221652,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-12-11 11:02:39",
       "qualification_level": "Graduate",
       "sector": "Central Govt",
-      "state": "All India",
-      "created_at": "2026-12-10 12:00:22"
+      "state": "All India"
     },
     {
-      "id": 3,
+      "id": 11139,
       "source_portal": "Consortium of National Law Universities",
       "source_url": "https://consortiumofnlus.ac.in/",
       "title": "CLAT 2027 Admission Answer Key 2026",
       "category": "ANSWER_KEY",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://s3.ap-south-1.amazonaws.com/files2027.consortiumofnlus.ac.in/sites/consortiumofnlus.ac.in/entity-uploads/notification/attachment/Attachment_e45ec3b79ed04b9889e77c41536e429c_84196.pdf",
       "action_url": "https://consortiumofnlus.ac.in/clat-2027/",
       "extracted_data": {
@@ -221214,18 +221674,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-12-11 11:02:39",
       "qualification_level": "ITI / Diploma",
       "sector": "Banking",
-      "state": "All India",
-      "created_at": "2026-12-10 12:00:22"
+      "state": "All India"
     },
     {
-      "id": 2,
+      "id": 11138,
       "source_portal": "Rajasthan Public Service Commission (RPSC)",
       "source_url": "https://rpsc.rajasthan.gov.in/news",
       "title": "RPSC AAE Assistant Agriculture Engineer Marks / Merit List 2026",
       "category": "RESULT",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://rpsc.rajasthan.gov.in/Static/Result/ED163D5FEE7C49D8866167D1C00CE0C0.pdf",
       "action_url": "https://sso.rajasthan.gov.in/",
       "extracted_data": {
@@ -221236,18 +221696,18 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-12-11 11:02:39",
       "qualification_level": "Graduate",
       "sector": "Banking",
-      "state": "Rajasthan",
-      "created_at": "2026-12-10 12:00:22"
+      "state": "Rajasthan"
     },
     {
-      "id": 1,
+      "id": 11137,
       "source_portal": "Rajasthan Public Service Commission (RPSC)",
       "source_url": "https://rpsc.rajasthan.gov.in/news",
       "title": "RPSC AAE Assistant Agriculture Engineer Final Answer Key 2026",
       "category": "ANSWER_KEY",
-      "detected_date": "2026-12-10",
+      "detected_date": "2026-12-11",
       "pdf_url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/5E5D728E-CF01-4EC1-B2CD-90BB089CA685.pdf",
       "action_url": "https://sso.rajasthan.gov.in/",
       "extracted_data": {
@@ -221258,10 +221718,32 @@ window.PORTAL_DATA = {
       },
       "status": "APPROVED",
       "confidence_score": 0.99,
+      "created_at": "2026-12-11 11:02:39",
       "qualification_level": "Graduate",
       "sector": "Banking",
-      "state": "Rajasthan",
-      "created_at": "2026-12-10 12:00:22"
+      "state": "Rajasthan"
+    },
+    {
+      "id": 11136,
+      "source_portal": "Rajasthan Staff Selection Board RSSB RSMSSB",
+      "source_url": "https://rssb.rajasthan.gov.in/",
+      "title": "Rajasthan RSSB LDC / Junior Assistant Typing Test Exam Schedule 2026",
+      "category": "ADMIT_CARD",
+      "detected_date": "2026-12-11",
+      "pdf_url": "https://rssb.rajasthan.gov.in/storage/advertisement_item/1768228435.pdf",
+      "action_url": "https://recruitment.rajasthan.gov.in/",
+      "extracted_data": {
+        "education": "Graduate",
+        "last_date": "Active 2026",
+        "registration_url": "https://sso.rajasthan.gov.in/",
+        "login_url": "https://recruitment.rajasthan.gov.in/"
+      },
+      "status": "APPROVED",
+      "confidence_score": 0.99,
+      "created_at": "2026-12-11 11:02:39",
+      "qualification_level": "Graduate",
+      "sector": "Defence",
+      "state": "Rajasthan"
     }
   ]
 };
